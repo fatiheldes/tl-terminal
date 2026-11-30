@@ -4892,7 +4892,8 @@ window.FI = (function () {
       const PF = ['portcalls', 'portcalls_tanker', 'portcalls_container', 'portcalls_dry_bulk', 'portcalls_general_cargo', 'portcalls_roro', 'import', 'export', 'import_tanker', 'export_tanker', 'export_container', 'import_container'];
       const trP = q('Daily_Ports_Data', { where: `ISO3='TUR' AND date >= DATE '${d0}'`, groupByFieldsForStatistics: 'date', outStatistics: sum(PF), orderByFields: 'date' });
       const chkW = `portid IN (${CHOKE.map((c) => "'" + c[0] + "'").join(',')}) AND date >= DATE '${c0}'`;
-      const chkP = Promise.all([0, 1000, 2000, 3000, 4000].map((o) => q('Daily_Chokepoints_Data', { where: chkW, outFields: 'date,portid,n_total,n_tanker,n_cargo,n_container,n_dry_bulk,capacity', orderByFields: 'ObjectId', resultOffset: o, resultRecordCount: 1000 })));
+      const chkP = Promise.all([0, 1000, 2000, 3000, 4000].map((o) => q('Daily_Chokepoints_Data', { where: chkW, outFields: 'date,portid,n_total,n_tanker,n_cargo,n_container,n_dry_bulk,capacity', orderByFields: 'ObjectId', resultOffset: o, resultRecordCount: 1000 })))
+        .then((ps) => ({ rows: ps.flatMap((p) => p.rows) }), (e) => ({ err: String(e.message || e) })); // chokepoints are optional: a failure here must not blank the port panels
       const tr = (await trP).rows;
       // dense daily Türkiye series
       const by = new Map(tr.map((r) => [dkey(r.date), r]));
@@ -4908,7 +4909,8 @@ window.FI = (function () {
       S.ports = p1.rows.map((r) => { const b = prev.get(r.portname) || {}; return { name: r.portname, calls: r.portcalls, calls_y: pch(r.portcalls, b.portcalls), imp: r.import, exp: r.export, ton_y: pch((r.import || 0) + (r.export || 0), (b.import || 0) + (b.export || 0)), tank: r.portcalls ? r.portcalls_tanker / r.portcalls * 100 : null, cont: r.portcalls ? r.portcalls_container / r.portcalls * 100 : null }; })
         .filter((r) => r.calls > 0).sort((a, b) => b.calls - a.calls);
       // chokepoints
-      const ch = (await chkP).flatMap((p) => p.rows);
+      const chr = await chkP; S.chkErr = chr.err || ''; if (chr.err) console.warn('ship chokepoints', chr.err);
+      const ch = chr.rows || [];
       S.chk = CHOKE.map(([id, name, color]) => {
         const m = new Map(ch.filter((r) => r.portid === id).map((r) => [dkey(r.date), r]));
         const ks = Array.from(m.keys()).sort(); if (!ks.length) return null;
@@ -4937,6 +4939,9 @@ window.FI = (function () {
   const TRL = () => S.tr[S.tr.length - 1], TRY = () => S.tr.find((x) => x.t === TRL().t - 364 * DAY);
   const CK = (id) => (S.chk || []).find((c) => c.id === id);
   const D = (s) => TT.parseD(s);
+  // chokepoint panels: say why they are empty when that one PortWatch layer failed
+  const noChk = (el, cols) => { if (S.chk && S.chk.length) return false; el.replaceChildren(); const t = 'Geçiş noktası verisi alınamadı (PortWatch): ' + (S.chkErr || 'veri yok');
+    if (cols) { const td = el.insertRow().insertCell(); td.colSpan = cols; td.className = 'mu'; td.textContent = t; } else { const p = document.createElement('div'); p.className = 'tt-empty'; p.textContent = t; el.appendChild(p); } return true; };
 
   // KPIs
   kv('sh-k-calls', () => ({ text: N(TRL().portcalls_7, 0) + '/gün' }));
@@ -4969,15 +4974,15 @@ window.FI = (function () {
 
   // CHKP: chokepoints
   draw('sh-chk', (tb) => {
-    tb.replaceChildren();
+    if (noChk(tb, 8)) return; tb.replaceChildren();
     S.chk.forEach((r) => { const tr = tb.insertRow(); const c = (t, cls) => { const td = tr.insertCell(); td.textContent = t; if (cls) td.className = cls; return td; };
       const nm = c(r.name, 'hi'); nm.style.color = r.color; c(N(r.n7, 0), 'r yl'); c(N(r.n30, 0), 'r'); c(N(r.n7y, 0), 'r mu'); tone(c(PC(r.yoy), 'r'), r.yoy); c(N(r.tank, 0) + '%', 'r'); c(N(r.cap7 / 1e6, 2) + ' mn', 'r'); c(TT.dt(r.last), 'mu'); });
   });
-  draw('sh-chk-yoy', (el) => { TT.hbars(el, S.chk.filter((r) => isN(r.yoy)).sort((a, b) => b.yoy - a.yoy).map((r) => ({ label: r.name, v: r.yoy, hl: r.id === 'chokepoint3' })), { lw: 130, rh: 20, fmt: (v) => PC(v) }); });
-  draw('sh-bos', (el) => { const c = CK('chokepoint3'); if (!c) return; const d = c.d.filter((x) => x.t >= Date.parse(c.last) - 365 * DAY);
+  draw('sh-chk-yoy', (el) => { if (noChk(el)) return; TT.hbars(el, S.chk.filter((r) => isN(r.yoy)).sort((a, b) => b.yoy - a.yoy).map((r) => ({ label: r.name, v: r.yoy, hl: r.id === 'chokepoint3' })), { lw: 130, rh: 20, fmt: (v) => PC(v) }); });
+  draw('sh-bos', (el) => { if (noChk(el)) return; const c = CK('chokepoint3'); if (!c) return; const d = c.d.filter((x) => x.t >= Date.parse(c.last) - 365 * DAY);
     TT.chart(el, [{ name: 'Toplam (7G)', color: '#ff4545', width: 2.4, values: d.map((x) => ({ x: D(x.date), y: x.n_7 })) }, { name: 'Tanker', color: '#ffa028', width: 1.6, values: d.map((x) => ({ x: D(x.date), y: x.tank_7 })) }, { name: 'Kargo', color: '#3cc8f0', width: 1.6, values: d.map((x) => ({ x: D(x.date), y: x.cargo_7 })) },
       { name: 'Toplam, 1Y önce', color: '#ff4545', dash: true, width: 1, values: d.map((x) => { const y = c.d.find((z) => z.t === x.t - 364 * DAY); return { x: D(x.date), y: y ? y.n_7 : null }; }) }], { height: 240, yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1) + ' gemi' }); });
-  draw('sh-red', (el) => { const ids = ['chokepoint1', 'chokepoint4', 'chokepoint6', 'chokepoint7']; TT.chart(el, ids.map(CK).filter(Boolean).map((c) => ({ name: c.name, color: c.color, width: 1.8, values: c.d.filter((x) => x.n_7 != null).map((x) => ({ x: D(x.date), y: x.n_7 })) })), { height: 240, yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1) + ' gemi/gün' }); });
+  draw('sh-red', (el) => { if (noChk(el)) return; const ids = ['chokepoint1', 'chokepoint4', 'chokepoint6', 'chokepoint7']; TT.chart(el, ids.map(CK).filter(Boolean).map((c) => ({ name: c.name, color: c.color, width: 1.8, values: c.d.filter((x) => x.n_7 != null).map((x) => ({ x: D(x.date), y: x.n_7 })) })), { height: 240, yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1) + ' gemi/gün' }); });
 
   // DTIC: monthly seaborne trade + EVDS external balance
   draw('sh-mon-exp', (el) => TT.bars(el, S.mon.filter((x) => isN(x.exp_y)).map((x) => ({ x: D(x.m + '-01'), y: x.exp_y })), { label: 'Deniz yolu ihracat tonajı, yıllık %', signColor: true, height: 150, yFmt: (v) => N(v, 0) + '%', tipFmt: (v) => PC(v) }));
