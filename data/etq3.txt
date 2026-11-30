@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: XLRE, SMH, IBIT, GLD, SLV, USO, VUG, VTV, SCHD, MTUM
-timestamp: 2026-11-30T06:46:37.275128
+timestamp: 2026-11-30T10:42:23.323691
 source: yfinance
 successful_count: 10
 failed_count: 0

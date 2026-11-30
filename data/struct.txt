@@ -1,17 +1,17 @@
 ## metadata
 market: us
 symbols: ZQ=F, SR3=F, ZF=F, UB=F, MBB, VMBS, JAAA, CMBS, BKLN, FLOT
-timestamp: 2026-11-30T06:44:24.105352
+timestamp: 2026-11-30T10:40:56.439705
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume	dividend_yield
-ZQ=F	ZQ=F	us	USD	95.845	2541	96.3825	96.1075	63865
-SR3=F	SR3=F	us	USD	95.7175	35817	95.7275	95.7175	37
-ZF=F	ZF=F	us	USD	104.6328	137755	110.2188	103.0312	1359291
-UB=F	UB=F	us	USD	108.5	43222	122.9062	102.0312	443768
+ZQ=F	ZQ=F	us	USD	95.62	6380	96.3825	96.1075
+SR3=F	SR3=F	us	USD	95.7175	70915	95.7275	95.7175	37
+ZF=F	ZF=F	us	USD	104.7031	280874	110.2188	103.0312	1359291
+UB=F	UB=F	us	USD	108.9688	87252	122.9062	102.0312
 MBB	iShares MBS ETF	us	USD	91.77	1287300	96.97	88.58	5737192	4.43
 VMBS	Vanguard Mortgage-Backed Securities Index Fund ETF Shares	us	USD	45.48	885200	47.9	43.95	2292066	4.32
 JAAA	Janus Henderson AAA CLO ETF	us	USD	50.69	3608800	50.82	50.32	7469015	5.26

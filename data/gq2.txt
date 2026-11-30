@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: LQD, BWX, BNDX, TIP, AGG, IGOV, JNK, VWOB, DX-Y.NYB, ^VIX
-timestamp: 2026-11-30T06:42:51.997947
+timestamp: 2026-11-30T10:40:49.134205
 source: yfinance
 successful_count: 10
 failed_count: 0
@@ -16,6 +16,6 @@ AGG	iShares Core U.S. Aggregate Bond ETF	us	USD	96.24	5231100	122.76	0.83	4.11	1
 IGOV	iShares International Treasury Bond ETF	us	USD	39.66	21300			1.46	43.12	39.23	241892
 JNK	State Street SPDR Bloomberg High Yield Bond ETF	us	USD	91.9	756100	19.25	0.85	6.83	98.03	91.3	4024365
 VWOB	Vanguard Emerging Markets Government Bond Index Fund ETF Shares	us	USD	63.36	252700			6.07	68.41	62.42	626501
-DX-Y.NYB	US Dollar Index	us	USD	104.203	0				104.53	95.55	0
-^VIX	CBOE Volatility Index	us	USD	23.81	0				40.03	13.38	0
+DX-Y.NYB	US Dollar Index	us	USD	104.311	0				104.53	95.55	0
+^VIX	CBOE Volatility Index	us	USD	23.56	0				40.03	13.38	0
 ```
