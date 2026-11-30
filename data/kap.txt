@@ -1,9 +1,22 @@
 ## metadata
 source: KAP bildirimleri, haber sitelerinin KAP derlemelerinden (özetler kendi ifademizle)
-updated: 2026-11-28 23:30 Istanbul
+updated: 2026-11-30 09:43 Istanbul
 ## data
 ```tsv
 date	code	type	summary	source	url
+2026-11-27	EFOR	Yeni iş	Bağlı ortaklık Efor Global Madencilik 17 milyon $'lık iş aldı	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	GARAN	Satış	1,5 milyar TL takipteki alacak varlık yönetim şirketlerine 58 milyon TL'ye satıldı	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	GARAN	Geri alım	134,00–139,30 TL aralığından yaklaşık 3,0 milyon pay geri alındı	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	GENIL	Yatırım	Selada Biyogaz Enerji payları 5,0 milyar TL karşılığında satın alındı	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	ISFIN	Finansman	364 gün vadeli 1 milyar TL tutarında bono ihraç edildi	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	SKBNK	Finansman	10 milyar TL'ye kadar borçlanma aracı ihracı için karar alındı	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	TTKOM	Finansman	2029 vadeli Eurobond'dan 5 milyon $ nominal 101,00 fiyatla geri alındı	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	ONCSM	Sermaye	%1.200 bedelsiz artırıma SPK onayı; sermaye 310,1 milyon TL'ye çıkacak	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	PSDTC	Sermaye	%100 bedelsiz sermaye artırımı SPK'dan onay aldı; sermaye 14,9 milyon TL olacak	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	DESA	Temettü	Pay başına brüt 0,0960 TL nakit temettü; ödeme 30 Kasım'da	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	AKSEN	Yatırım	2027'de 4 depolamalı GES/RES santrali YEKDEM'den dolar bazlı satış yapacak (75/61 $/MWs)	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	KAREL	Finansal	JCR Eurasia uzun vadeli ulusal notu A(tr)'den BBB+(tr)'ye indirdi	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
+2026-11-27	PASEU	Yeni iş	Pasifik Vagon, banliyö trenleri için pantograf projesine iş ortaklığıyla girdi	hisse.net	https://www.hisse.net/haber/borsa-istanbul-da-bugun-sirket-haberleri-temettuler-ve-piyasa-gundemi-109423
 2026-11-27	TKNSA	Sermaye	4,5 milyar TL hasılat hedefli tahsisli bedelli sermaye artırımı kararı	hisse.net	https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
 2026-11-27	REEDR	Sermaye	%300 bedelsiz sermaye artırımı başvurusu SPK'dan geri çekildi	hisse.net	https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
 2026-11-27	OZATD	Birleşme	Özata Tersanecilik'in devralınması planından vazgeçildi	hisse.net	https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
@@ -31,9 +44,4 @@ date	code	type	summary	source	url
 2026-11-24	GEREL	Sermaye	1,75 milyar TL pay alım taahhüdü için nihai sözleşme	hisse.net	https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
 2026-11-24	ARDYZ	Yeni iş	Yapay zeka destekli proje için 1,6 milyon € sipariş	hisse.net	https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
 2026-11-24	CUSAN	Yeni iş	Bakü projesi için 2,4 milyon € tedarik sözleşmesi	hisse.net	https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
-2026-11-23	ISCTR	Finansman	EBRD ile 151,5 milyon € kredi anlaşması	hisse.net	https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
-2026-11-23	DOFRB	Yeni iş	Orlando fuarında 12,3 milyon $ satış anlaşması	hisse.net	https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
-2026-11-23	OZYSR	Yeni iş	Yurt içinden 2,3 milyon $, yurt dışından 3,1 milyon € sipariş	hisse.net	https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
-2026-11-23	CWENE	Yeni iş	ABD bağlı ortaklığı 1,68 milyon $ güneş paneli satışı	hisse.net	https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
-2026-11-23	BETAE	Yeni iş	Almanya batarya projesi için 899 bin € transformatör sözleşmesi	hisse.net	https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
 ```

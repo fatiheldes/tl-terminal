@@ -1,26 +1,27 @@
 ## metadata
 source: haber siteleri, başlıklar kendi ifademizle özetlendi
-updated: 2026-11-28 23:30 Istanbul
+updated: 2026-11-30 09:43 Istanbul
 ## data
 ```tsv
 date	category	headline	source	url
-2026-11-27	Ekonomi	2027 bütçesi TBMM Plan ve Bütçe Komisyonu'nda kabul edildi	Bloomberg HT	https://www.bloomberght.com/sondakika
-2026-11-27	Ekonomi	BIST 100 Cuma'yı %2,18 yükselişle 10.977 puandan kapattı	Bloomberg HT	https://www.bloomberght.com/sondakika
-2026-11-27	Ekonomi	BDDK Başkanlığına Yusuf Kenan Bağır atandı (Resmi Gazete)	Bloomberg HT	https://www.bloomberght.com/resmi-gazete-de-bugun-27112026-3795863
-2026-11-27	Ekonomi	Kamu alacaklarında gecikme zammı %3,2'ye, tecil faizi %29'a indirildi	Bloomberg HT	https://www.bloomberght.com/resmi-gazete-de-bugun-27112026-3795863
-2026-11-27	Ekonomi	TÜİK kasım ekonomik güven endeksini açıkladı; endeks yükseldi	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-27-kasim-2026-3795862
-2026-11-26	Ekonomi	TCMB bir hafta vadeli repo ihalelerine geçici ara verdi; TL zorunlu karşılık oranı %90'a çıktı	Midas	https://getmidas.com/midasin-kulaklari/haftanin-mansetleri-yeni-gumruk-vergisi-onerisi-sp-500-duzeltmeye-girdi-tcmb-repo-ihalelerine-ara-verdi-p-942673
-2026-11-27	Politika	Cevdet Yılmaz 2027 Cumhurbaşkanlığı bütçesini Plan ve Bütçe Komisyonu'na sundu	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-27-kasim-2026-3795862
-2026-11-27	Politika	Türkiye–Pakistan–Suudi Arabistan ortak savunma (Mekke) anlaşması onaylandı	Bloomberg HT	https://www.bloomberght.com/resmi-gazete-de-bugun-27112026-3795863
-2026-11-27	Politika	Osmaneli–Bursa hızlı tren hattında test sürüşü yapıldı	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-27-kasim-2026-3795862
-2026-11-27	Dünya	Almanya bütçesi 210 milyar € yeni borçlanmayla onaylandı	Bloomberg HT	https://www.bloomberght.com/sondakika
-2026-11-27	Dünya	ABD–İran gerilimi ve Yemen'deki çatışmalar izleniyor	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-27-kasim-2026-3795862
-2026-11-27	Dünya	S&P 500 günü %1,6, Nasdaq 100 %2,6 yükselişle kapattı	Bloomberg HT	https://www.bloomberght.com/sondakika
-2026-11-27	Dünya	Rusya jet yakıtı ihracat yasağını Mart'a kadar uzattı; Brent 97,5 $'ı aştı	Bloomberg HT	https://www.bloomberght.com/resmi-gazete-de-bugun-27112026-3795863
-2026-11-26	Dünya	ABD 14 ticaret ortağına yeni gümrük vergisi önerdi; S&P 500 düzeltme bölgesinde	Midas	https://getmidas.com/midasin-kulaklari/haftanin-mansetleri-yeni-gumruk-vergisi-onerisi-sp-500-duzeltmeye-girdi-tcmb-repo-ihalelerine-ara-verdi-p-942673
-2026-11-28	Spor	Süper Lig'de lider Galatasaray 31 puanla zirvede; Trabzonspor 28, Amedspor 26	Türkiye Gazetesi	https://www.turkiyegazetesi.com.tr/spor?O=12
-2026-11-28	Spor	Okan Buruk Beşiktaş derbisinin ilk 11'ini belirledi	Türkiye Gazetesi	https://www.turkiyegazetesi.com.tr/spor?O=12
-2026-11-28	Spor	Fenerbahçe'de Ake ve Oosterwolde antrenmana döndü	Türkiye Gazetesi	https://www.turkiyegazetesi.com.tr/spor?O=12
-2026-11-28	Spor	Bodrum FK, Sivasspor'u farklı yendi	Türkiye Gazetesi	https://www.turkiyegazetesi.com.tr/spor?O=12
-2026-11-29	Spor	Fenerbahçe–Erzurumspor maçı Pazar 21:00'de Chobani Stadyumu'nda	Sporx	https://www.sporx.com/fenerbahce-erzurumspor-fk-maci-canli-5904818
+2026-11-28	Politika	Erdoğan, Yunanistan Cumhurbaşkanı Tasulas'ı Dolmabahçe'de ağırladı; Ege için barış vurgusu	Euronews	https://tr.euronews.com/2026/11/29/erdogandan-tasulas-ile-gorusmesinde-ege-ve-dogu-akdeniz-icin-baris-mesaji
+2026-11-29	Politika	Emine Erdoğan, 29 Kasım Dayanışma Günü'nde Gazze için kalıcı ateşkes istedi	Sabah	https://www.sabah.com.tr/gundem/2026/11/30/emine-erdogandan-29-kasim-mesaji-gazzede-kalici-ateskes-saglanmali
+2026-11-29	Politika	COP31'de siyasi uzlaşı sağlanamadı; Türkiye çok sayıda anlaşmaya imza attı	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003
+2026-11-30	Politika	İYİ Parti Genel Başkanı Dervişoğlu bugün HAK-İŞ Başkanı Arslan'a ziyarette bulunacak	En Son Dakika	https://www.ensondakika.com.tr/gundem-ozeti-30-kasim-2026/751296/
+2026-11-30	Ekonomi	TÜİK bugün ekim ayı işgücü ve dış ticaret istatistiklerini yayımlıyor	En Son Dakika	https://www.ensondakika.com.tr/gundem-ozeti-30-kasim-2026/751296/
+2026-11-30	Ekonomi	Yoğun veri haftası: Salı 3. çeyrek büyümesi, Perşembe kasım enflasyonu açıklanacak	Ticaret Gazetesi	https://ticaretgazetesi.com.tr/2026/11/30/ekonomide-haftanin-kritik-gundemi-buyume-enflasyon-ve-istihdam/
+2026-11-29	Ekonomi	TCMB Başkanı Karahan Londra'da yatırımcılara dezenflasyon kararlılığını anlattı	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003
+2026-11-29	Ekonomi	SPK, 26 yatırım fonunun yeniden işlem görmesine onay verdi	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003
+2026-11-29	Ekonomi	Konaklama vergisinde uygulanan indirimli oran uzatıldı	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003
+2026-11-29	Ekonomi	TCMB bir elektronik para kuruluşunun faaliyet iznini iptal etti	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003
+2026-11-29	Dünya	Lula'nın maliye bakanlığına Trabuco'yu getirmesiyle Brezilya reali %3,3 yükseldi	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003
+2026-11-29	Dünya	ECB'den Nagel: Faizler daha da artabilir, enflasyon 2027'de de zorlayacak	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003
+2026-11-29	Dünya	Çin Merkez Bankası belirsizliğin arttığını, yuan istikrarının korunacağını belirtti	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003
+2026-11-29	Dünya	FT'ye göre OpenAI, ticari sırlarını çaldığı iddiasıyla Apple'ı mahkemeye verdi	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003
+2026-11-29	Dünya	İran, ablukaya denizde ve havada karşılık verebileceği uyarısında bulundu	Bloomberg HT	https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003
+2026-11-29	Spor	Fenerbahçe, Kadıköy'de Erzurumspor FK'yı 3-0 mağlup etti	Hürriyet	https://www.hurriyet.com.tr/sporarena/fenerbahce-3-0-erzurumspor-fk-super-lig-maci-ozeti-43395023
+2026-11-29	Spor	Süper Lig'de Fenerbahçe 23 puana çıktı; Galatasaray 31 puanla zirvede	Takvim	https://www.takvim.com.tr/galeri/spor/super-lig-puan-durumu-13-hafta
+2026-11-29	Spor	12 Dev Adam, Dünya Kupası elemelerinde İzlanda'yı 101-83 yendi	NTV	https://www.ntv.com.tr/sporskor/dunya-kupasi-elemelerinde-turkiye-izlanda-karsisinda-101-83-kazandi-1753184
+2026-11-30	Spor	13. hafta bu akşam Göztepe–Trabzonspor (19:00) ve Beşiktaş–Galatasaray (21:00) ile tamamlanıyor	En Son Dakika	https://www.ensondakika.com.tr/gundem-ozeti-30-kasim-2026/751296/
+2026-11-30	Spor	TFF, 2027-28'den başlayan 5 sezonluk yayın hakları için bugün ihale yapıyor	En Son Dakika	https://www.ensondakika.com.tr/gundem-ozeti-30-kasim-2026/751296/
 ```

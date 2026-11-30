@@ -1,15 +1,15 @@
 ## metadata
 market: us
 symbols: BX, KKR, APO, ARES, CG, TPG, BAM, OWL, III.L, PGHN.SW
-timestamp: 2026-11-28T19:53:08.017775
+timestamp: 2026-11-30T06:50:27.030000
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	market_cap	pe_ratio	pb_ratio	roe	dividend_yield	week_52_high	week_52_low	avg_volume	beta
-BX	Blackstone Inc.	us	USD	121.96	2182800	96432702784.5406	27.16	11.04	0.3238	4.15	165.14	101.73	4928936	1.534
-KKR	KKR & Co. Inc.	us	USD	95.78	1846300	85449123477.4825	28.09	3.1	0.0632	0.81	144.84	82.67	4851104	1.715
+BX	Blackstone Inc.	us	USD	121.96	2182800	96432702784.5406	26.51	11.04	0.3238	4.15	165.14	101.73	4928936	1.534
+KKR	KKR & Co. Inc.	us	USD	95.78	1846300	85449123477.4825	27.6	3.1	0.0632	0.81	144.84	82.67	4851104	1.715
 APO	Apollo Global Management, Inc.	us	USD	122.97	1772100	72605495575.2229		4.55	0.0189	1.83	153.29	99.56	3362706	1.495
 ARES	Ares Management Corporation	us	USD	136.46	593900	31062110357.1238	110.05	13.1	0.1106	3.96	181.19	95.8	2219988	1.507
 CG	The Carlyle Group Inc.	us	USD	40.7	1788400	14404330269.4155	41.53	2.88	0.0523	3.44	67.3	35.41	3402923	1.83
