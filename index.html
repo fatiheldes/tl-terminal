@@ -4874,12 +4874,19 @@ window.FI = (function () {
   const pch = (a, b) => isN(a) && isN(b) && b ? (a / b - 1) * 100 : null;
   const S = { st: 'idle', err: '' };
 
-  async function q(layer, params) {
+  async function q1(layer, params) {
     // POST (form body, no preflight): the grouped daily query is ~2000 characters as a GET URL, which ArcGIS can reject as "Invalid URL"
     const body = new URLSearchParams(Object.assign({ f: 'json', returnGeometry: 'false' }, params));
-    const r = await fetch(BASE + layer + '/FeatureServer/0/query', { method: 'POST', body }); if (!r.ok) throw new Error(layer + ': HTTP ' + r.status);
-    const j = await r.json(); if (j.error) throw new Error(layer + ': ' + (j.error.message || 'ArcGIS error') + (j.error.details && j.error.details.length ? ' (' + j.error.details.join('; ') + ')' : ''));
+    const r = await fetch(BASE + layer + '/FeatureServer/0/query', { method: 'POST', body }); if (!r.ok) { const e = new Error(layer + ': HTTP ' + r.status); e.retry = r.status >= 500; throw e; }
+    const j = await r.json(); if (j.error) { const e = new Error(layer + ': ' + (j.error.message || 'ArcGIS error') + (j.error.details && j.error.details.length ? ' (' + j.error.details.join('; ') + ')' : '')); e.retry = true; throw e; }
     return { rows: (j.features || []).map((f) => f.attributes), more: !!j.exceededTransferLimit };
+  }
+  // PortWatch's hosted tables fail intermittently: the same query answers "Invalid URL" or "Object reference not set…" on one call and data on the next.
+  // So retry ArcGIS-side errors a few times with a growing pause before giving up.
+  async function q(layer, params) {
+    for (let i = 0; ; i++) {
+      try { return await q1(layer, params); } catch (e) { if (!e.retry || i >= 5) throw e; await new Promise((ok) => setTimeout(ok, 800 * (i + 1))); }
+    }
   }
   const sum = (fields) => JSON.stringify(fields.map((f) => ({ statisticType: 'sum', onStatisticField: f, outStatisticFieldName: f })));
   // trailing n-day mean over a dense daily series
@@ -4892,8 +4899,9 @@ window.FI = (function () {
       const PF = ['portcalls', 'portcalls_tanker', 'portcalls_container', 'portcalls_dry_bulk', 'portcalls_general_cargo', 'portcalls_roro', 'import', 'export', 'import_tanker', 'export_tanker', 'export_container', 'import_container'];
       const trP = q('Daily_Ports_Data', { where: `ISO3='TUR' AND date >= DATE '${d0}'`, groupByFieldsForStatistics: 'date', outStatistics: sum(PF), orderByFields: 'date' });
       const chkW = `portid IN (${CHOKE.map((c) => "'" + c[0] + "'").join(',')}) AND date >= DATE '${c0}'`;
-      const chkP = Promise.all([0, 1000, 2000, 3000, 4000].map((o) => q('Daily_Chokepoints_Data', { where: chkW, outFields: 'date,portid,n_total,n_tanker,n_cargo,n_container,n_dry_bulk,capacity', orderByFields: 'ObjectId', resultOffset: o, resultRecordCount: 1000 })))
-        .then((ps) => ({ rows: ps.flatMap((p) => p.rows) }), (e) => ({ err: String(e.message || e) })); // chokepoints are optional: a failure here must not blank the port panels
+      // one request (9 chokepoints × ~440 days ≈ 4,000 rows, the table allows 10,000): fewer calls, fewer intermittent failures; paging by ObjectId offset also errored
+      const chkP = q('Daily_Chokepoints_Data', { where: chkW, outFields: 'date,portid,n_total,n_tanker,n_cargo,n_container,n_dry_bulk,capacity', orderByFields: 'date', resultRecordCount: 10000 })
+        .then((p) => ({ rows: p.rows }), (e) => ({ err: String(e.message || e) })); // chokepoints are optional: a failure here must not blank the port panels
       const tr = (await trP).rows;
       // dense daily Türkiye series
       const by = new Map(tr.map((r) => [dkey(r.date), r]));
