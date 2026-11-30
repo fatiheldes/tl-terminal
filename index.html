@@ -4875,9 +4875,10 @@ window.FI = (function () {
   const S = { st: 'idle', err: '' };
 
   async function q(layer, params) {
-    const u = BASE + layer + '/FeatureServer/0/query?' + new URLSearchParams(Object.assign({ f: 'json', returnGeometry: 'false' }, params));
-    const r = await fetch(u); if (!r.ok) throw new Error('HTTP ' + r.status);
-    const j = await r.json(); if (j.error) throw new Error(j.error.message || 'ArcGIS error');
+    // POST (form body, no preflight): the grouped daily query is ~2000 characters as a GET URL, which ArcGIS can reject as "Invalid URL"
+    const body = new URLSearchParams(Object.assign({ f: 'json', returnGeometry: 'false' }, params));
+    const r = await fetch(BASE + layer + '/FeatureServer/0/query', { method: 'POST', body }); if (!r.ok) throw new Error(layer + ': HTTP ' + r.status);
+    const j = await r.json(); if (j.error) throw new Error(layer + ': ' + (j.error.message || 'ArcGIS error') + (j.error.details && j.error.details.length ? ' (' + j.error.details.join('; ') + ')' : ''));
     return { rows: (j.features || []).map((f) => f.attributes), more: !!j.exceededTransferLimit };
   }
   const sum = (fields) => JSON.stringify(fields.map((f) => ({ statisticType: 'sum', onStatisticField: f, outStatisticFieldName: f })));
