@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-11-30T10:47:54.174072
+timestamp: 2026-11-30T14:39:46.159740
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -11,7 +11,7 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-BTCIM	BTCIM	1.88	3.3	155477171	{}
-BINHO	BINHO	3.92	7.4	13526566	{}
+AHGAZ	AHGAZ	43.56	3.17	5453431	{}
+BINHO	BINHO	4.01	9.86	23270174	{}
 ```
 total_count: 2

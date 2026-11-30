@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ZQX26.CBT, ZQZ26.CBT, ZQF27.CBT, ZQG27.CBT, ZQH27.CBT, ZQJ27.CBT, ZQK27.CBT, ZQM27.CBT, ZQN27.CBT, ZQQ27.CBT
-timestamp: 2026-11-30T10:40:52.947954
+timestamp: 2026-11-30T14:40:34.927955
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume
-ZQX26.CBT	30 Day Federal Funds Futures,No	us	USD	96.12	772	96.98	95.925	161169
-ZQZ26.CBT	30 Day Federal Funds Futures,De	us	USD	95.9425	3925	97.01	95.785	44304
-ZQF27.CBT	30 Day Federal Funds Futures,Ja	us	USD	95.845	8855	97.04	95.71	125397
-ZQG27.CBT	30 Day Federal Funds Futures,Fe	us	USD	95.695	3413	97.04	95.585	79142
-ZQH27.CBT	30 Day Federal Funds Futures,Ma	us	USD	95.62	6370	97.045	95.5	16590
-ZQJ27.CBT	30 Day Federal Funds Futures,Ap	us	USD	95.535	2358	97.08	95.395	36068
-ZQK27.CBT	30 Day Federal Funds Futures,Ma	us	USD	95.475	1261	97.085	95.3	18245
-ZQM27.CBT	30 Day Federal Funds Futures,Ju	us	USD	95.42	446	97.085	95.225	4633
-ZQN27.CBT	30 Day Federal Funds Futures,Ju	us	USD	95.395	723	97.115	95.19	8774
-ZQQ27.CBT	30 Day Federal Funds Futures,Au	us	USD	95.39	369	97.09	95.155	6018
+ZQX26.CBT	30 Day Federal Funds Futures,No	us	USD	96.12	19423	96.98	95.925	161169
+ZQZ26.CBT	30 Day Federal Funds Futures,De	us	USD	95.935	77561	97.01	95.785	44304
+ZQF27.CBT	30 Day Federal Funds Futures,Ja	us	USD	95.84	60667	97.04	95.71	125397
+ZQG27.CBT	30 Day Federal Funds Futures,Fe	us	USD	95.685	37378	97.04	95.585	79142
+ZQH27.CBT	30 Day Federal Funds Futures,Ma	us	USD	95.615	11859	97.045	95.5	16590
+ZQJ27.CBT	30 Day Federal Funds Futures,Ap	us	USD	95.52	10740	97.08	95.395	36068
+ZQK27.CBT	30 Day Federal Funds Futures,Ma	us	USD	95.455	6319	97.085	95.3	18245
+ZQM27.CBT	30 Day Federal Funds Futures,Ju	us	USD	95.395	833	97.085	95.225	4633
+ZQN27.CBT	30 Day Federal Funds Futures,Ju	us	USD	95.37	3818	97.115	95.19	8774
+ZQQ27.CBT	30 Day Federal Funds Futures,Au	us	USD	95.365	2714	97.09	95.155	6018
 ```
