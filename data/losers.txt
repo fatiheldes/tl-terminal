@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-01T10:41:24.374266
+timestamp: 2026-12-01T15:10:17.366693
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -11,7 +11,8 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-EREGL	EREGL	30.84	-5.57	86276768	{}
-BTCIM	BTCIM	1.63	-8.94	114541061	{}
+EREGL	EREGL	30.66	-6.12	187751362	{}
+GLYHO	GLYHO	14.24	-3.85	7278551	{}
+BTCIM	BTCIM	1.67	-6.7	195182001	{}
 ```
-total_count: 2
+total_count: 3
