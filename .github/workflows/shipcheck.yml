@@ -1,5 +1,9 @@
 name: Ship check
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      tab: { default: ship, type: string }
+      fns: { default: 'TRPT,CHKP,DTIC,NAVL,AIS', type: string }
 permissions:
   contents: write
 jobs:
@@ -12,6 +16,8 @@ jobs:
       - run: node fetch/shipcheck.mjs
         env:
           PAGE_URL: https://fatiheldes.github.io/tl-terminal/
+          TAB: ${{ inputs.tab }}
+          FNS: ${{ inputs.fns }}
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -q --orphan shots && git rm -rq --cached . && git add -f shots && git commit -q -m shots && git push -q -f origin shots
