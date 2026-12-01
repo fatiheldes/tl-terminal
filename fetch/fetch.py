@@ -29,7 +29,7 @@ TODAY = NOW.date()
 MCODES = 'FGHJKMNQUVXZ'
 LOG = []  # (file, status, note)
 DRY = False
-SEM = asyncio.Semaphore(4)
+SEM = asyncio.Semaphore(3)
 
 
 # ---------------------------------------------------------------- helpers
@@ -98,9 +98,12 @@ async def call(client, tool, args, tries=3):
     last = ''
     for i in range(tries):
         try:
-            async with SEM:
-                res = await client.call_tool(tool, args, timeout=180)
+            async with SEM:  # a fresh session per call: a 503 then only costs this call, not the whole run
+                async with Client(URL, timeout=180) as c:
+                    res = await c.call_tool(tool, args, timeout=180, raise_on_error=False)
             t = text_of(res)
+            if getattr(res, 'is_error', False):
+                raise RuntimeError('tool error: ' + t[:200])
             if not t.strip():
                 last = 'empty answer'
             elif re.search(r'service unavailable|internal server error|rate limit', t, re.I) and '```tsv' not in t:
@@ -380,7 +383,8 @@ async def heatmap(client, name, code, market):
 async def run(morning):
     t0 = TODAY
     d = lambda n: t0 - dt.timedelta(days=n)  # noqa: E731
-    async with Client(URL, timeout=180) as c:
+    c = None  # each call opens its own session
+    if True:
         bills = await refresh_bill_list(c, morning)
 
         # --- critical EVDS first; stop if they fail
