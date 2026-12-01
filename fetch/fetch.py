@@ -29,7 +29,9 @@ TODAY = NOW.date()
 MCODES = 'FGHJKMNQUVXZ'
 LOG = []  # (file, status, note)
 DRY = False
-SEM = asyncio.Semaphore(3)
+SEM = asyncio.Semaphore(2)
+RETRY = []  # calls to try once more at the end of the run
+SECOND_PASS = False
 
 
 # ---------------------------------------------------------------- helpers
@@ -94,7 +96,7 @@ def replace_tsv(text, head, rows):
     return re.sub(r'```tsv\s*\n[\s\S]*?```', lambda _: '```tsv\n' + body + '\n```', text, count=1)
 
 
-async def call(client, tool, args, tries=3):
+async def call(client, tool, args, tries=4):
     last = ''
     for i in range(tries):
         try:
@@ -112,7 +114,8 @@ async def call(client, tool, args, tries=3):
                 return t
         except Exception as e:  # noqa: BLE001
             last = f'{type(e).__name__}: {e}'
-        await asyncio.sleep(10 * (i + 1))
+        if i < tries - 1:
+            await asyncio.sleep(15 * 2 ** i)
     raise RuntimeError(last)
 
 
@@ -126,6 +129,8 @@ async def borsa(client, name, tool, args, check=ok_quote, post=None):
         t = await call(client, tool, args)
     except Exception as e:  # noqa: BLE001
         keep(name, str(e))
+        if not SECOND_PASS:
+            RETRY.append((name, lambda: borsa(client, name, tool, args, check, post)))
         return None
     if check and not check(t):
         keep(name, 'tool returned no data: ' + t[:120])
@@ -206,13 +211,15 @@ def parse_evds(t):
 async def evds(client, name, codes, start, kind, freq=None):
     freq = freq or {'d': 'workday', 'w': 'weekly', 'm': 'monthly', 'q': 'quarterly', 'a': 'annual'}[kind]
     args = {'action': 'multi_series', 'series_codes': codes, 'start_date': iso(start), 'end_date': iso(TODAY),
-            'frequency': freq, 'limit': 5000}
+            'frequency': freq, 'limit': 5000, 'decimals': 6}
     if kind == 'w':
         args['aggregation'] = 'last'
     try:
         t = await call(client, 'get_evds_data', args)
     except Exception as e:  # noqa: BLE001
         keep(name, str(e))
+        if not SECOND_PASS:
+            RETRY.append((name, lambda: evds(client, name, codes, start, kind, freq)))
         return None
     head, rows = parse_evds(t)
     if not head or not rows:
@@ -244,7 +251,7 @@ async def evds(client, name, codes, start, kind, freq=None):
                 continue
             v = r[idx[c]].strip() if idx[c] < len(r) else ''
             vals.append('' if v.lower() in ('nan', 'none', 'null', '') else v)
-        if kind in ('m', 'q', 'a') and not any(vals):
+        if not any(vals) and kind != 'd':
             continue
         cells = [label] + ([f'{d.isocalendar()[0]}-{d.isocalendar()[1]}'] if kind == 'w' else []) + vals
         out.append('| ' + ' | '.join(cells) + ' |')
@@ -350,6 +357,8 @@ async def heatmap(client, name, code, market):
         t = await call(client, 'get_index_data', {'code': code, 'market': market, 'include_components': True})
     except Exception as e:  # noqa: BLE001
         keep(name, str(e))
+        if not SECOND_PASS:
+            RETRY.append((name, lambda: heatmap(client, name, code, market)))
         return
     comps = components(t)
     if len(comps) < 20:  # fall back to the universe already in the file
@@ -413,7 +422,11 @@ async def run(morning):
             evds(c, 'bonds', ['TP.TRT100227T13', 'TP.TRT131027T36', 'TP.TRT150328T24', 'TP.TRT081128T15', 'TP.TRT120929T12',
                               'TP.TRT021030T18', 'TP.TRT160431T35', 'TP.TRT051033T12', 'TP.TRT270934T18'], d(37), 'd'))
         if not all(crit):
-            return False
+            await asyncio.sleep(120)
+            crit = [x for x in crit if x] + [await f() for n, f in RETRY if n in ('rates', 'bills', 'bonds')]
+            RETRY[:] = [(n, f) for n, f in RETRY if n not in ('rates', 'bills', 'bonds')]
+            if len([x for x in crit if x]) < 3:
+                return False
 
         jobs = [
             evds(c, 'coupons1', ['TP.TRT100227T13.ORAN', 'TP.TRT131027T36.ORAN', 'TP.TRT150328T24.ORAN', 'TP.TRT081128T15.ORAN',
@@ -591,6 +604,13 @@ async def run(morning):
                 heatmap(c, 'heat_ndx', 'QQQ', 'us'),
             ]
         await asyncio.gather(*jobs)
+        if RETRY:
+            global SECOND_PASS
+            SECOND_PASS = True
+            await asyncio.sleep(120)
+            names = {n for n, _ in RETRY}
+            LOG[:] = [x for x in LOG if not (x[1] == 'KEPT' and x[0] in names)]
+            await asyncio.gather(*[f() for _, f in RETRY])
     return True
 
 
@@ -602,6 +622,8 @@ async def bsa(c, name, syms, s):
             t = await call(c, 'get_historical_data', {'symbol': syms, 'market': 'bist', 'start_date': iso(a), 'end_date': iso(s)})
         except Exception as e:  # noqa: BLE001
             keep(name, str(e))
+            if not SECOND_PASS:
+                RETRY.append((name, lambda: bsa(c, name, syms, s)))
             return
         head, rows = tsv_block(t)
         if head and 'data_points' in head:
