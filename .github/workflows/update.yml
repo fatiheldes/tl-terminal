@@ -46,13 +46,12 @@ jobs:
             if (bad) process.exit(1); console.log(i, "scripts OK");'
       - name: Show changes
         run: git diff --stat | tail -3
-      - name: Keep fetched data (dry runs)
+      - name: Keep fetched data on the dry-run branch
         if: ${{ inputs.dry_run }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: data
-          path: data/
-          retention-days: 2
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b dry-run && git add -A data index.html && git commit -q -m "dry run" && git push -q -f origin dry-run
       - name: Commit and push
         if: ${{ !inputs.dry_run }}
         run: |
