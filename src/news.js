@@ -22,7 +22,7 @@
     ['gainers', 'losers'].forEach((id) => rows(id).forEach((r) => { if (r.symbol && typeof r.close === 'number') m[r.symbol] = Object.assign(m[r.symbol] || {}, { px: r.close, ch: r.change }); }));
     return m;
   };
-  const TYPE_COL = { 'Yeni iş': '#2ee66b', Sermaye: '#ffa028', Temettü: '#3cc8f0', 'Geri alım': '#c86bff', Satış: '#ff6b9a', Yönetim: '#ff4545', Birleşme: '#ff6b9a', Finansman: '#3cc8f0', Yatırım: '#2ee66b', 'Halka arz': '#ffd23c', Finansal: '#e8e8e8', Derecelendirme: '#ffd23c', Diğer: '#8a8a8a' };
+  const TYPE_COL = { 'Yeni iş': '#2ee66b', Sermaye: '#ffa028', Temettü: '#3cc8f0', 'Geri alım': '#c86bff', Satış: '#ff6b9a', Yönetim: '#ff4545', Birleşme: '#ff6b9a', Finansman: '#3cc8f0', Yatırım: '#2ee66b', 'Halka arz': '#ffd23c', Finansal: '#e8e8e8', Derecelendirme: '#ffd23c', 'Genel kurul': '#8a8aff', 'Pay işlemi': '#c86bff', Diğer: '#8a8a8a' };
   const CAT_COL = { Politika: '#ff6b6b', Ekonomi: '#ffa028', Dünya: '#3cc8f0', Spor: '#2ee66b' };
   let kapFilter = '', kapType = '', catFilter = '';
 

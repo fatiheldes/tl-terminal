@@ -86,7 +86,7 @@ def gundem(now, per_cat=12, days=3):
 
 
 # ---------------------------------------------------------------- KAP-related headlines
-TYPES = [('Temettü', r'temett|kâr payı|kar payı'), ('Geri alım', r'geri al'), ('Derecelendirme', r'derecelendirme|rating|not(unu)? (teyit|yükselt|düşür)'),
+TYPES = [('Genel kurul', r'genel kurul'), ('Pay işlemi', r'pay alım satım|içeriden'), ('Temettü', r'temett|kâr payı|kar payı'), ('Geri alım', r'geri al'), ('Derecelendirme', r'derecelendirme|rating|not(unu)? (teyit|yükselt|düşür)'),
          ('Finansman', r'pay dışında sermaye piyasası|borçlanma aracı|tahvil|bono|sukuk|kira sertifika'), ('Diğer', r'varant|sertifika'),
          ('Sermaye', r'sermaye|bedelsiz|bedelli|pay bölünme'),
          ('Halka arz', r'halka arz'), ('Birleşme', r'birleşme|devral'), ('Yönetim', r'atandı|atama|genel müdür|istifa|yönetim kurulu|ceo'),
@@ -132,6 +132,8 @@ def kap(now, names, days=5, limit=40):
         # relayed KAP feed: "KAP *** COMPANY *** CODE[,CODE] *** Disclosure title" — the code is explicit, any company qualifies
         m = re.match(r'^KAP\s*\*+\s*(.+?)\s*\*+\s*([A-Z0-9,\s]+?)\s*\*+\s*(.+)$', t)
         if m:
+            if re.search(r'\bFON(U)?\b|SERBEST FON|PORTFÖY YÖNETİMİ', m.group(1).upper()) or re.search(r'portföy dağılım|fon ', tr_lower(m.group(3))):
+                continue  # investment-fund reports, not company news
             codes = [c.strip() for c in m.group(2).split(',') if c.strip()]
             code = next((c for c in codes if c in names), None) or max(codes, key=len)
             t = m.group(3).strip() + ' · ' + tr_title(m.group(1).strip())
@@ -143,7 +145,7 @@ def kap(now, names, days=5, limit=40):
             if not code:
                 continue
         seen.add(k)
-        rows.append([x['when'].strftime('%Y-%m-%d'), x['when'].strftime('%H:%M'), code, kind(t), t, x['source'] or 'Google Haberler', x['url']])
+        rows.append([x['when'].strftime('%Y-%m-%d'), x['when'].strftime('%H:%M'), code, kind(t.split(' · ')[0]), t, x['source'] or 'Google Haberler', x['url']])
         if len(rows) >= limit:
             break
     if len(rows) < 5:
