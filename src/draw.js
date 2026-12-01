@@ -250,25 +250,11 @@
     const refs = []; if (t && t.sma20) refs.push({ y: t.sma20, label: 'SMA20 ' + N(t.sma20, 0), color: C[1] }); if (t && t.ema50) refs.push({ y: t.ema50, label: 'EMA50 ' + N(t.ema50, 0), color: C[3] });
     TT.candles(el, r.map((x) => ({ x: TT.parseD(x.date), o: x.open, h: x.high, l: x.low, c: x.close, v: x.volume })), { height: 320, refs });
   });
-  dash.draw('gauges', (el) => {
-    el.replaceChildren();
-    rows('teknik_tablo').filter((r) => r.rsi != null).forEach((r) => { const d = document.createElement('div'); el.appendChild(d); TT.gauge(d, r.rsi, { label: r.symbol + ' RSI' }); });
-  });
-  dash.draw('t-teknik', (tb) => {
-    tb.replaceChildren();
-    rows('teknik_tablo').forEach((r) => {
-      const tr = tb.insertRow(); cell(tr, r.symbol, 'hi'); cell(tr, N(r.son, 2), 'r');
-      const td = tr.insertCell(); const s = document.createElement('span'); s.className = 'rsi'; const i = document.createElement('i'); i.style.left = Math.max(0, Math.min(100, r.rsi || 0)) + '%'; s.appendChild(i); td.appendChild(s);
-      const rc = cell(tr, N(r.rsi, 1), 'r'); if (r.rsi < 30) rc.className = 'r up'; else if (r.rsi > 70) rc.className = 'r dn';
-      tone(cell(tr, P(r.vs_sma20), 'r'), r.vs_sma20); tone(cell(tr, P(r.vs_ema50), 'r'), r.vs_ema50); tone(cell(tr, N(r.macd_h, 2), 'r'), r.macd_h);
-      cell(tr, (r.rsi < 30 ? 'RSI oversold' : r.rsi > 70 ? 'RSI overbought' : (r.macd_h < 0 ? 'MACD below signal (bearish)' : 'MACD above signal (bullish)')) + (r.trend === 'yatay' ? ' · trend sideways' : r.trend ? ' · trend ' + r.trend : ''), 'mu');
-    });
-  });
   dash.draw('ch-gainers', (el) => {
     d3.select(el).selectAll('*').remove();
     const g = rows('gainers').filter((r) => typeof r.change === 'number').sort((a, b) => b.change - a.change).slice(0, 12);
     if (!g.length) return fail(el, 'The scan returned no stocks.');
-    const W = Math.max(280, el.clientWidth), bh = 18, H = g.length * (bh + 4) + 10, ml = 64, mr = 70;
+    const W = Math.max(280, el.clientWidth), bh = 18, H = g.length * (bh + 4) + 10, ml = 64, mr = 120;
     const x = d3.scaleLinear().domain([0, d3.max(g, (r) => r.change)]).range([0, W - ml - mr]);
     const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Top gainers today');
     const row = svg.selectAll('g').data(g).join('g').attr('transform', (r, i) => `translate(0,${i * (bh + 4) + 4})`);

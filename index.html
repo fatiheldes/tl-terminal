@@ -109,8 +109,6 @@ html, body { margin: 0; background: #000; }
 .al-items { display: flex; gap: 14px; overflow-x: auto; white-space: nowrap; flex: 1 1 auto; scrollbar-width: none; }
 .al-it b { margin-right: 4px; } .al-it.high b { color: var(--dn); } .al-it.medium b { color: var(--am); } .al-it.low b { color: var(--cy); }
 .al-bell { font: inherit; font-size: 10.5px; background: #161616; color: var(--mu); border: 1px solid var(--ln); padding: 1px 6px; cursor: pointer; flex: 0 0 auto; }
-.ht-tab { color: #7dffa8 !important; }
-.tabs .ht-tab[aria-selected="true"] { color: #000 !important; }
 .ht-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 3px; }
 .ht-tile { padding: 5px 4px; min-height: 46px; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff; font-size: 10px; line-height: 1.25; cursor: default; border: 1px solid rgba(0,0,0,.4); }
 .ht-tile b { font-size: 11.5px; letter-spacing: .02em; } .ht-tile span { opacity: .9; } .ht-tile i { font-style: normal; opacity: .75; font-size: 9.5px; }
@@ -289,11 +287,10 @@ window.TT_RAW = {"rates": "Bugünün tarihi: 01-12-2026\n\n| Tarih | TP_BISTTLRE
     <button role="tab" data-tab="credit"><span class="k">9</span>CREDIT</button>
     <button role="tab" data-tab="private"><span class="k">P</span>PRIVATE</button>
     <button role="tab" data-tab="ship" class="sh-tab"><span class="k">T</span>SHIPPING</button>
-    <button role="tab" data-tab="heat" class="ht-tab"><span class="k">H</span>ISI HARİTASI</button>
     <button role="tab" data-tab="news" class="nw-tab"><span class="k">N</span>HABER</button>
     <button class="mon" type="button" aria-pressed="false" title="Rotates through the tabs every 15 seconds">▶ MONITOR<i></i></button>
   </nav>
-  <div class="cmdline"><label for="cmd">&lt;GO&gt;</label><input id="cmd" type="text" autocomplete="off" spellcheck="false" placeholder="Type a function and press Enter: BTMM, WB, OIS, WCDS, YAS, ECO …   ( / to focus · 0–9, P, T, H, N, K tabs · [ ] functions · M monitor )" aria-label="Command line"></div>
+  <div class="cmdline"><label for="cmd">&lt;GO&gt;</label><input id="cmd" type="text" autocomplete="off" spellcheck="false" placeholder="Type a function and press Enter: BTMM, WB, OIS, WCDS, YAS, ECO …   ( / to focus · 0–9, P, T, N tabs · [ ] functions · M monitor )" aria-label="Command line"></div>
   <div class="al-strip" data-draw="al-strip" aria-live="polite"></div>
 
   <!-- 0 MARKETS -->
@@ -388,9 +385,9 @@ window.TT_RAW = {"rates": "Bugünün tarihi: 01-12-2026\n\n| Tarih | TP_BISTTLRE
 <div style="margin-top:4px"><div class="pn"><h2><span class="n">IMAP 4</span>BIST 30 constituents<span class="s">price returns in TRY · multiples · weight in BIST 30 market cap</span></h2><div class="bd"><div class="tw"><table class="tb sticky"><thead><tr><th>Stock</th><th>Sector</th><th class="r">Last</th><th class="r">1W</th><th class="r">1M</th><th class="r">YTD</th><th class="r">P/E</th><th class="r">P/B</th><th class="r">Div. yld</th><th class="r">Mkt cap bn</th><th class="r">Weight</th><th>52W range</th><th class="r">From high</th></tr></thead><tbody data-draw="im-table"></tbody></table></div><p class="note">Weights are each stock's share of the 30 members' total market cap, not the official free-float index weights. Returns exclude dividends, so high payers (e.g. FROTO, TOASO) look weaker than their total return.</p></div></div></div>
 </div>
 <div class="fsub" data-fn="BSEC" hidden>
-<div class="g w2" style="margin-top:4px">
+<div style="margin-top:4px">
 <div class="pn"><h2><span class="n">BSEC 1</span>BIST sector indices<span class="s">price return · dashed line: BIST 100</span></h2><div class="bd"><div class="seg" style="margin-bottom:4px"><button data-bsp="1w" aria-pressed="false">1W</button><button data-bsp="1m" aria-pressed="true">1M</button><button data-bsp="ytd" aria-pressed="false">YTD</button></div><div data-draw="bs-bars" aria-label="Sector index returns"></div></div></div>
-<div class="pn"><h2><span class="n">BSEC 2</span>Relative performance<span class="s">vs BIST 100 · sorted by YTD relative</span></h2><div class="bd"><div class="tw"><table class="tb sticky"><thead><tr><th>Index</th><th>Sector</th><th class="r">Last</th><th class="r">1W</th><th class="r">1M</th><th class="r">YTD</th><th class="r">Rel 1W</th><th class="r">Rel 1M</th><th class="r">Rel YTD</th><th>52W range</th><th class="r">From high</th></tr></thead><tbody data-draw="bs-table"></tbody></table></div><p class="note">Sector index closes from TradingView and Yahoo Finance via Borsa. Relative = (1 + sector return) ÷ (1 + BIST 100 return) − 1. The leasing &amp; factoring index (XFINK) is left out because its history in the source shows a structural break.</p></div></div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">BSEC 2</span>Relative performance<span class="s">vs BIST 100 · sorted by YTD relative</span></h2><div class="bd"><div class="tw"><table class="tb sticky"><thead><tr><th>Index</th><th>Sector</th><th class="r">Last</th><th class="r">1W</th><th class="r">1M</th><th class="r">YTD</th><th class="r">Rel 1W</th><th class="r">Rel 1M</th><th class="r">Rel YTD</th><th>52W range</th><th class="r">From high</th></tr></thead><tbody data-draw="bs-table"></tbody></table></div><p class="note">Sector index closes from TradingView and Yahoo Finance via Borsa. Relative = (1 + sector return) ÷ (1 + BIST 100 return) − 1. The leasing &amp; factoring index (XFINK) is left out because its history in the source shows a structural break.</p></div></div>
 </div>
 </div>
 <div class="fsub" data-fn="EQS" hidden>
@@ -402,18 +399,26 @@ window.TT_RAW = {"rates": "Bugünün tarihi: 01-12-2026\n\n| Tarih | TP_BISTTLRE
   
 </div>
 <div class="fsub" data-fn="TECH" hidden>
-
-    <div class="g w2">
-      <div class="pn"><h2><span class="n">7.1</span>BIST 100 candlesticks<span class="s">daily · 1 month · SMA20 / EMA50</span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ch-candle" aria-label="BIST 100 candlesticks"></div></div></div>
-      <div class="pn"><h2><span class="n">7.2</span>RSI gauges<span class="s">14-day · below 30 oversold, above 70 overbought</span></h2><div class="bd"><div class="gauges" data-draw="gauges"></div></div></div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">TECH 1</span>Technical dashboard<span class="s" data-draw="tc-sub">—</span></h2><div class="bd"><div class="nw-bar" data-draw="tc-ctl"></div>
+<div class="kv" style="margin:2px 0 6px">
+      <div><div class="l">ADVANCERS / DECLINERS</div><div class="v" data-draw="tc-k-adv">—</div><div class="c" data-draw="tc-k-adv-c">—</div></div>
+      <div><div class="l">ABOVE SMA50</div><div class="v" data-draw="tc-k-ma">—</div><div class="c" data-draw="tc-k-ma-c">—</div></div>
+      <div><div class="l">GOLDEN-CROSS REGIME</div><div class="v" data-draw="tc-k-gc">—</div><div class="c" data-draw="tc-k-gc-c">—</div></div>
+      <div><div class="l">NEAR 52W HIGH / LOW</div><div class="v" data-draw="tc-k-hl">—</div><div class="c" data-draw="tc-k-hl-c">—</div></div>
+      <div><div class="l">TREND STRENGTH</div><div class="v" data-draw="tc-k-adx">—</div><div class="c" data-draw="tc-k-adx-c">—</div></div>
+      <div><div class="l">AVERAGE RATING</div><div class="v" data-draw="tc-k-rt">—</div><div class="c" data-draw="tc-k-rt-c">—</div></div>
     </div>
-    <div class="pn" style="margin-top:4px"><h2><span class="n">7.3</span>Technical scan<span class="s">daily · moving averages and MACD</span></h2>
-      <div class="bd"><div class="tw"><table class="tb"><thead><tr><th>Ticker</th><th class="r">Last</th><th>RSI</th><th class="r">RSI</th><th class="r">vs SMA20</th><th class="r">vs EMA50</th><th class="r">MACD hist.</th><th>Signal</th></tr></thead><tbody data-draw="t-teknik"></tbody></table></div></div></div>
-    <div class="g w2" style="margin-top:4px">
-      <div class="pn"><h2><span class="n">7.4</span>Top gainers<span class="s">BIST 100 · above 3%</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="ch-gainers" aria-label="Top gainers"></div></div></div>
-      <div class="pn"><h2><span class="n">7.5</span>Top losers<span class="s">BIST 100 · more than 3% down</span></h2><div class="bd"><div class="tw"><table class="tb"><thead><tr><th>Stock</th><th class="r">Close</th><th class="r">Change</th><th class="r">Volume (mn)</th></tr></thead><tbody data-draw="t-losers"></tbody></table></div><div data-draw="t-losers-bos"></div></div></div>
-    </div>
-  
+<div class="ht-grid" data-draw="tc-grid" aria-label="Technical heatmap"></div><div class="ht-legend" data-draw="tc-leg"></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">TECH 2</span>Rating distribution<span class="s">number of stocks per technical rating</span></h2><div class="bd"><div data-draw="tc-dist" aria-label="Rating distribution"></div></div></div>
+<div class="pn"><h2><span class="n">TECH 3</span>Market breadth<span class="s">share of stocks meeting each condition · line: 50%</span></h2><div class="bd"><div data-draw="tc-breadth" aria-label="Market breadth"></div></div></div>
+</div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">TECH 4</span>Technical screener<span class="s">click a column header to sort · screen and search above apply</span></h2><div class="bd"><div class="tw" style="max-height:620px;overflow:auto" data-draw="tc-tbl"></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">TECH 5</span>BIST 100 index<span class="s">daily candles · 1 month · SMA20 / EMA50</span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ch-candle" aria-label="BIST 100 candlesticks"></div></div></div>
+<div class="pn"><h2><span class="n">TECH 6</span>Today's big movers<span class="s">BIST 100 · moves above 3% · intraday, every 30 min</span></h2><div class="bd"><div class="tt-chart" style="min-height:200px" data-draw="ch-gainers" aria-label="Top gainers"></div><div class="tw" style="margin-top:6px"><table class="tb"><thead><tr><th>Decliner</th><th class="r">Close</th><th class="r">Change</th><th class="r">Volume (mn)</th></tr></thead><tbody data-draw="t-losers"></tbody></table></div><div data-draw="t-losers-bos"></div></div></div>
+</div>
+<p class="note" style="margin-top:4px">Indicators are computed in the morning update from end-of-day bars (Borsa: borsapy for BIST, Yahoo Finance for US): about three months of daily OHLCV plus one year of weekly bars, with the same formulas for both markets. SMA20/50 are daily simple averages; SMA200 uses 40 weekly closes (≈200 sessions). MACD(12,26,9) is shown as MACD − signal, with ↑/↓ marking a signal-line cross in the last 5 sessions. RSI(14), ADX/±DI(14) and ATR(14) use Wilder smoothing; Stochastic is the slow 14,3,3; CCI(20); Bollinger %B and band width use 20 days and 2σ; volume × compares the last session with its 20-day average; 52W position = where the price sits between the 52-week low (0%) and high (100%). <b>Rating</b> (−1…+1) = ⅔ trend group (price vs SMA20/50/200, SMA50 vs SMA200, MACD vs signal, +DI vs −DI when ADX ≥ 20) + ⅓ oscillator group (RSI below 30 / above 70, Stochastic turning in its 20/80 zones, CCI beyond ±100, read as mean-reversion signals); ≥ 0.5 strong bullish, ≥ 0.15 bullish, ≤ −0.15 bearish, ≤ −0.5 strong bearish. Trend: price &gt; SMA20 &gt; SMA50 &gt; SMA200 = strong up, price &gt; SMA50 &gt; SMA200 = up (mirror for down), otherwise range. A summary of indicators, not investment advice.</p>
 </div>
   </section>
   <!-- 2 FIXED INCOME -->
@@ -1032,37 +1037,6 @@ window.TT_RAW = {"rates": "Bugünün tarihi: 01-12-2026\n\n| Tarih | TP_BISTTLRE
 <p class="note">Harita VesselFinder'ın ücretsiz gömme aracıdır (kıyı AIS kapsamı). Görünmüyorsa tarayıcı eklentisi üçüncü taraf içeriği engelliyor olabilir.</p></div></div>
 </div>
 <p class="note" style="margin-top:4px">Kaynak: IMF PortWatch (sayfa açılınca tarayıcıdan canlı çekilir), VesselFinder, TCMB EVDS.</p>
-  </section>
-
-  <section class="page" id="heat" hidden>
-<div class="fnbar" role="tablist"><button data-fn="BIST" aria-selected="true"><b>BIST</b>BIST 100</button><button data-fn="NDX" aria-selected="false"><b>NDX</b>Nasdaq-100</button></div>
-<div class="fsub" data-fn="BIST">
-<div class="kv" style="margin-top:4px">
-      <div><div class="l">HİSSE</div><div class="v" data-draw="hb-k-n">—</div><div class="c" data-draw="hb-k-n-c">—</div></div>
-      <div><div class="l">POZİTİF / NEGATİF</div><div class="v" data-draw="hb-k-pos">—</div><div class="c" data-draw="hb-k-pos-c">—</div></div>
-      <div><div class="l">ORTALAMA RSI</div><div class="v" data-draw="hb-k-rsi">—</div><div class="c" data-draw="hb-k-rsi-c">—</div></div>
-      <div><div class="l">20G ÜSTÜNDE</div><div class="v" data-draw="hb-k-a20">—</div><div class="c" data-draw="hb-k-a20-c">—</div></div>
-      <div><div class="l">AŞIRI SATIM</div><div class="v up" data-draw="hb-k-os">—</div><div class="c" data-draw="hb-k-os-c">—</div></div>
-      <div><div class="l">AŞIRI ALIM</div><div class="v dn" data-draw="hb-k-ob">—</div><div class="c" data-draw="hb-k-ob-c">—</div></div>
-    </div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">BIST 1</span>BIST 100 teknik ısı haritası<span class="s">son kapanış · renk: skor ya da 1G/5G değişim · üzerine gel: ayrıntı</span></h2><div class="bd"><div class="nw-bar" data-draw="hb-ctl"></div><div class="ht-grid" data-draw="hb-grid" aria-label="BIST 100 ısı haritası"></div>
-<div class="ht-legend" data-draw="hb-leg"></div></div></div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">BIST 2</span>Ayrıntılı tablo<span class="s">sıralama ve filtre yukarıdaki düğmelerle</span></h2><div class="bd"><div class="tw" style="max-height:560px;overflow:auto"><table class="tb sticky"><thead><tr><th>Kod</th><th>Şirket</th><th class="r">Fiyat</th><th class="r">1G</th><th class="r">5G</th><th class="r">1A</th><th class="r">RSI(14)</th><th class="r">20G farkı</th><th class="r">50G farkı</th><th class="r">MACD hist.</th><th>Trend</th><th class="r">Skor</th></tr></thead><tbody data-draw="hb-tbl"></tbody></table></div></div></div>
-</div>
-<div class="fsub" data-fn="NDX" hidden>
-<div class="kv" style="margin-top:4px">
-      <div><div class="l">HİSSE</div><div class="v" data-draw="hn-k-n">—</div><div class="c" data-draw="hn-k-n-c">—</div></div>
-      <div><div class="l">POZİTİF / NEGATİF</div><div class="v" data-draw="hn-k-pos">—</div><div class="c" data-draw="hn-k-pos-c">—</div></div>
-      <div><div class="l">ORTALAMA RSI</div><div class="v" data-draw="hn-k-rsi">—</div><div class="c" data-draw="hn-k-rsi-c">—</div></div>
-      <div><div class="l">20G ÜSTÜNDE</div><div class="v" data-draw="hn-k-a20">—</div><div class="c" data-draw="hn-k-a20-c">—</div></div>
-      <div><div class="l">AŞIRI SATIM</div><div class="v up" data-draw="hn-k-os">—</div><div class="c" data-draw="hn-k-os-c">—</div></div>
-      <div><div class="l">AŞIRI ALIM</div><div class="v dn" data-draw="hn-k-ob">—</div><div class="c" data-draw="hn-k-ob-c">—</div></div>
-    </div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">NDX 1</span>Nasdaq-100 teknik ısı haritası<span class="s">son kapanış · renk: skor ya da 1G/5G değişim · üzerine gel: ayrıntı</span></h2><div class="bd"><div class="nw-bar" data-draw="hn-ctl"></div><div class="ht-grid" data-draw="hn-grid" aria-label="Nasdaq-100 ısı haritası"></div>
-<div class="ht-legend" data-draw="hn-leg"></div></div></div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">NDX 2</span>Ayrıntılı tablo<span class="s">sıralama ve filtre yukarıdaki düğmelerle</span></h2><div class="bd"><div class="tw" style="max-height:560px;overflow:auto"><table class="tb sticky"><thead><tr><th>Kod</th><th>Şirket</th><th class="r">Fiyat</th><th class="r">1G</th><th class="r">5G</th><th class="r">1A</th><th class="r">RSI(14)</th><th class="r">20G farkı</th><th class="r">50G farkı</th><th class="r">MACD hist.</th><th>Trend</th><th class="r">Skor</th></tr></thead><tbody data-draw="hn-tbl"></tbody></table></div></div></div>
-</div>
-<p class="note" style="margin-top:4px">Skor −4…+4: fiyat 20 ve 50 günlük basit ortalamanın üstünde/altında (±1, ±1), MACD(12,26,9) histogramı pozitif/negatif (±1), RSI(14) ≥ 55 / ≤ 45 (±1). Trend: fiyat &gt; 20G &gt; 50G ise yükseliş, tersi düşüş, diğerleri yatay. Göstergeler iki piyasada da aynı yöntemle, son ~3 ayın (≈60 işlem günü) günlük kapanışlarından hesaplanır (Borsa MCP; BIST: borsapy, ABD: Yahoo Finance). Bir momentum özetidir; al-sat önerisi değildir.</p>
   </section>
 
   <section class="page" id="news" hidden>
@@ -1819,25 +1793,11 @@ C('uyarilar', ['ozet', 'fiyatlama', 'teknik_tablo', 'bist_tablo', 'makro_ozet', 
     const refs = []; if (t && t.sma20) refs.push({ y: t.sma20, label: 'SMA20 ' + N(t.sma20, 0), color: C[1] }); if (t && t.ema50) refs.push({ y: t.ema50, label: 'EMA50 ' + N(t.ema50, 0), color: C[3] });
     TT.candles(el, r.map((x) => ({ x: TT.parseD(x.date), o: x.open, h: x.high, l: x.low, c: x.close, v: x.volume })), { height: 320, refs });
   });
-  dash.draw('gauges', (el) => {
-    el.replaceChildren();
-    rows('teknik_tablo').filter((r) => r.rsi != null).forEach((r) => { const d = document.createElement('div'); el.appendChild(d); TT.gauge(d, r.rsi, { label: r.symbol + ' RSI' }); });
-  });
-  dash.draw('t-teknik', (tb) => {
-    tb.replaceChildren();
-    rows('teknik_tablo').forEach((r) => {
-      const tr = tb.insertRow(); cell(tr, r.symbol, 'hi'); cell(tr, N(r.son, 2), 'r');
-      const td = tr.insertCell(); const s = document.createElement('span'); s.className = 'rsi'; const i = document.createElement('i'); i.style.left = Math.max(0, Math.min(100, r.rsi || 0)) + '%'; s.appendChild(i); td.appendChild(s);
-      const rc = cell(tr, N(r.rsi, 1), 'r'); if (r.rsi < 30) rc.className = 'r up'; else if (r.rsi > 70) rc.className = 'r dn';
-      tone(cell(tr, P(r.vs_sma20), 'r'), r.vs_sma20); tone(cell(tr, P(r.vs_ema50), 'r'), r.vs_ema50); tone(cell(tr, N(r.macd_h, 2), 'r'), r.macd_h);
-      cell(tr, (r.rsi < 30 ? 'RSI oversold' : r.rsi > 70 ? 'RSI overbought' : (r.macd_h < 0 ? 'MACD below signal (bearish)' : 'MACD above signal (bullish)')) + (r.trend === 'yatay' ? ' · trend sideways' : r.trend ? ' · trend ' + r.trend : ''), 'mu');
-    });
-  });
   dash.draw('ch-gainers', (el) => {
     d3.select(el).selectAll('*').remove();
     const g = rows('gainers').filter((r) => typeof r.change === 'number').sort((a, b) => b.change - a.change).slice(0, 12);
     if (!g.length) return fail(el, 'The scan returned no stocks.');
-    const W = Math.max(280, el.clientWidth), bh = 18, H = g.length * (bh + 4) + 10, ml = 64, mr = 70;
+    const W = Math.max(280, el.clientWidth), bh = 18, H = g.length * (bh + 4) + 10, ml = 64, mr = 120;
     const x = d3.scaleLinear().domain([0, d3.max(g, (r) => r.change)]).range([0, W - ml - mr]);
     const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Top gainers today');
     const row = svg.selectAll('g').data(g).join('g').attr('transform', (r, i) => `translate(0,${i * (bh + 4) + 4})`);
@@ -5262,106 +5222,176 @@ window.FI = (function () {
   });
 })();
 </script>
-<script>// H · ISI HARİTASI: technical heatmap for BIST 100 (data/heat_bist.txt) and Nasdaq-100 (data/heat_ndx.txt).
-// File format (written by the scheduled update from Borsa MCP get_technical_analysis, 1d):
-//   ```tsv  symbol name price chg1d chg5d chg1m rsi macd macd_signal macd_hist ma20 ma50 trend   (indicators computed by fetch/fetch.py from daily closes)
-// Score is computed here: price vs MA20, price vs MA50, MACD histogram sign, RSI zone → −4…+4. It is a momentum read, not advice.
+<script>// 1 · EQUITIES › TECH: technical analysis for BIST 100 and Nasdaq-100 (data/heat_bist.txt, data/heat_ndx.txt).
+// The morning update computes the indicators from ~3 months of daily OHLCV and one year of weekly bars (fetch/fetch.py):
+//   SMA 20/50/200, MACD(12,26,9) and its last signal cross, RSI(14), slow Stochastic(14,3,3), ADX/DMI(14), CCI(20), ATR(14), Bollinger(20,2),
+//   volume vs its 20-day average, 52-week high/low, 1D/1W/1M/3M/1Y change.
+// The rating combines a trend group (price vs SMA20/50/200, SMA50 vs SMA200, MACD vs signal, DMI direction when ADX ≥ 20) with an
+// oscillator group (RSI, Stochastic, CCI extremes), 2:1. It summarises the indicators; it is not a recommendation.
 (function () {
   const P = window.TTparse;
   const opt = (f) => (a) => (typeof a.answer === 'string' && !a.answer.trim()) ? [] : f(a);
   ['heat_bist', 'heat_ndx'].forEach((id) => dash.loader(id, { description: '', fn: opt(P.tsv) }));
   const isN = (v) => typeof v === 'number' && isFinite(v);
-  const L = d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['', ''] });
+  const L = d3.formatLocale({ decimal: '.', thousands: ',', grouping: [3], currency: ['', ''] });
   const N = (v, d) => isN(v) ? L.format(',.' + (d == null ? 2 : d) + 'f')(v) : '—';
-  const PC = (v) => isN(v) ? (v > 0 ? '+' : v < 0 ? '−' : '') + N(Math.abs(v), 1) + '%' : '—';
-  const TREND = { bullish: 'yükseliş', bearish: 'düşüş', neutral: 'yatay', yukselis: 'yükseliş', 'yükseliş': 'yükseliş', 'düşüş': 'düşüş', dusus: 'düşüş', yatay: 'yatay' };
-  function score(r) {
-    let s = 0; const px = r.price;
-    if (isN(px) && isN(r.ma20)) s += px > r.ma20 ? 1 : -1;
-    if (isN(px) && isN(r.ma50)) s += px > r.ma50 ? 1 : -1;
-    if (isN(r.macd_hist)) s += r.macd_hist > 0 ? 1 : r.macd_hist < 0 ? -1 : 0;
-    if (isN(r.rsi)) s += r.rsi >= 55 ? 1 : r.rsi <= 45 ? -1 : 0;
-    return s;
+  const PC = (v, d) => isN(v) ? (v > 0 ? '+' : v < 0 ? '−' : '') + N(Math.abs(v), d == null ? 1 : d) + '%' : '—';
+  const UNI = { heat_bist: 'BIST 100', heat_ndx: 'Nasdaq-100' };
+  const st = { u: 'heat_bist', color: 'rating', screen: '', q: '', qRaw: '', sort: 'rating', dir: -1 };
+  try { const s = JSON.parse(localStorage.getItem('tl-tech') || '{}'); if (UNI[s.u]) st.u = s.u; if (s.color) st.color = s.color; } catch (e) { /* ignore */ }
+  const save = () => { try { localStorage.setItem('tl-tech', JSON.stringify({ u: st.u, color: st.color })); } catch (e) { /* ignore */ } };
+
+  // ---- per-stock derived fields
+  const sgn = (b) => (b ? 1 : -1);
+  function derive(r) {
+    const o = Object.assign({}, r), px = r.price;
+    const ma = [];
+    if (isN(r.sma20)) ma.push(sgn(px > r.sma20));
+    if (isN(r.sma50)) ma.push(sgn(px > r.sma50));
+    if (isN(r.sma200)) ma.push(sgn(px > r.sma200));
+    if (isN(r.sma50) && isN(r.sma200)) ma.push(sgn(r.sma50 > r.sma200));
+    if (isN(r.macd) && isN(r.macd_signal)) ma.push(r.macd > r.macd_signal ? 1 : r.macd < r.macd_signal ? -1 : 0);
+    if (isN(r.adx) && isN(r.pdi) && isN(r.mdi)) ma.push(r.adx >= 20 ? sgn(r.pdi > r.mdi) : 0);
+    const osc = [];
+    if (isN(r.rsi)) osc.push(r.rsi < 30 ? 1 : r.rsi > 70 ? -1 : 0);
+    if (isN(r.stoch_k) && isN(r.stoch_d)) osc.push(r.stoch_k < 20 && r.stoch_k > r.stoch_d ? 1 : r.stoch_k > 80 && r.stoch_k < r.stoch_d ? -1 : 0);
+    if (isN(r.cci)) osc.push(r.cci < -100 ? 1 : r.cci > 100 ? -1 : 0);
+    const avg = (a) => (a.length ? d3.mean(a) : 0);
+    o.ma_r = avg(ma); o.osc_r = avg(osc); o.rating = ma.length ? (2 * o.ma_r + o.osc_r) / 3 : null;
+    o.vs50 = isN(r.sma50) ? (px / r.sma50 - 1) * 100 : null; o.vs200 = isN(r.sma200) ? (px / r.sma200 - 1) * 100 : null;
+    o.pos52 = isN(r.hi52) && isN(r.lo52) && r.hi52 > r.lo52 ? (px - r.lo52) / (r.hi52 - r.lo52) * 100 : null;
+    const up = (a, b) => isN(a) && isN(b) && a > b;
+    o.trend = up(px, r.sma20) && up(r.sma20, r.sma50) && up(r.sma50, r.sma200) ? 'Strong up' : up(px, r.sma50) && up(r.sma50, r.sma200) ? 'Up'
+      : up(r.sma20, px) && up(r.sma50, r.sma20) && up(r.sma200, r.sma50) ? 'Strong down' : up(r.sma50, px) && up(r.sma200, r.sma50) ? 'Down' : 'Range';
+    return o;
   }
-  const LABEL = (s) => s >= 3 ? 'Güçlü pozitif' : s >= 1 ? 'Pozitif' : s <= -3 ? 'Güçlü negatif' : s <= -1 ? 'Negatif' : 'Nötr';
-  // change colouring: same palette, one step per 1% (1G) or 2.5% (5G)
-  const CSTEP = { d1: ['chg1d', 1], d5: ['chg5d', 2.5] };
-  const bucket = (x, mode) => { if (mode === 'score') return x.score; const [k, st] = CSTEP[mode]; return isN(x[k]) ? Math.round(x[k] / st) : 0; };
-  const COLOR = (s) => ({ 4: '#0f7a35', 3: '#159a45', 2: '#1f6b3c', 1: '#244d34', 0: '#3a3a3a', '-1': '#5a2a2a', '-2': '#7a2a2a', '-3': '#a12a2a', '-4': '#c42020' })[String(Math.max(-4, Math.min(4, s)))];
-  const prep = (id) => {
-    const d = dash.data(id); if (d.status !== 'ok' || !Array.isArray(d.data)) return [];
-    return d.data.filter((r) => r.symbol && isN(r.price)).map((r) => {
-      const o = Object.assign({}, r); o.score = score(r); o.vs20 = isN(r.ma20) && r.ma20 ? (r.price / r.ma20 - 1) * 100 : null; o.vs50 = isN(r.ma50) && r.ma50 ? (r.price / r.ma50 - 1) * 100 : null;
-      o.trendTr = TREND[String(r.trend || '').toLowerCase()] || (r.trend || '—'); ['chg1d', 'chg5d', 'chg1m'].forEach((k) => { if (!isN(o[k])) o[k] = null; }); o.zone = isN(r.rsi) ? (r.rsi >= 70 ? 'aşırı alım' : r.rsi <= 30 ? 'aşırı satım' : '') : ''; return o;
-    });
-  };
-  const meta = (id) => { const t = (window.TT_RAW && window.TT_RAW[id]) || ''; const m = /updated:\s*(\d{4})-(\d\d)-(\d\d) (\d\d:\d\d)/.exec(t); return m ? m[3] + '.' + m[2] + ' ' + m[4] : ''; };
-  const state = { heat_bist: { sort: 'score', filter: '', color: 'score', q: '' }, heat_ndx: { sort: 'score', filter: '', color: 'score', q: '' } };
+  const LABEL = (v) => !isN(v) ? '—' : v >= 0.5 ? 'Strong bullish' : v >= 0.15 ? 'Bullish' : v > -0.15 ? 'Neutral' : v > -0.5 ? 'Bearish' : 'Strong bearish';
+  const PAL = { 4: '#0f7a35', 3: '#159a45', 2: '#1f6b3c', 1: '#244d34', 0: '#3a3a3a', '-1': '#5a2a2a', '-2': '#7a2a2a', '-3': '#a12a2a', '-4': '#c42020' };
+  const CM = { rating: ['rating', 0.25, 'Rating'], d1: ['chg1d', 1, '1D %'], w1: ['chg5d', 2.5, '1W %'], m1: ['chg1m', 5, '1M %'] };
+  const bucket = (x) => { const [k, step] = CM[st.color]; return isN(x[k]) ? Math.max(-4, Math.min(4, Math.round(x[k] / step))) : 0; };
+  const data = (id) => { const d = dash.data(id || st.u); return d.status === 'ok' && Array.isArray(d.data) ? d.data.filter((r) => r.symbol && isN(r.price)).map(derive) : []; };
+  const meta = (id) => { const t = (window.TT_RAW && window.TT_RAW[id || st.u]) || ''; const m = /updated:\s*(\d{4})-(\d\d)-(\d\d) (\d\d:\d\d)/.exec(t); return m ? m[3] + '.' + m[2] + ' ' + m[4] : ''; };
 
-  ['heat_bist', 'heat_ndx'].forEach((id) => {
-    const k = id === 'heat_bist' ? 'hb' : 'hn';
-    const kv = (name, fn) => dash.draw(name, (el) => { const r = prep(id); el.textContent = r.length ? fn(r) : '—'; });
-    kv(k + '-k-n', (r) => String(r.length));
-    kv(k + '-k-n-c', () => { const u = meta(id); return 'hisse · ' + (u ? 'veri ' + u : 'günlük kapanış'); });
-    kv(k + '-k-pos', (r) => r.filter((x) => x.score >= 1).length + ' / ' + r.filter((x) => x.score <= -1).length);
-    kv(k + '-k-pos-c', (r) => { const c = r.filter((x) => isN(x.chg1d)); return (c.length ? '1G ↑' + c.filter((x) => x.chg1d > 0).length + ' ↓' + c.filter((x) => x.chg1d < 0).length + ' · ' : '') + 'skor nötr ' + r.filter((x) => x.score === 0).length; });
-    kv(k + '-k-rsi', (r) => N(d3.mean(r.filter((x) => isN(x.rsi)), (x) => x.rsi), 1));
-    kv(k + '-k-rsi-c', (r) => 'ortalama RSI(14) · medyan ' + N(d3.median(r.filter((x) => isN(x.rsi)), (x) => x.rsi), 1));
-    kv(k + '-k-os', (r) => String(r.filter((x) => isN(x.rsi) && x.rsi <= 30).length));
-    kv(k + '-k-os-c', (r) => 'aşırı satım (RSI ≤ 30) · ' + (r.filter((x) => isN(x.rsi) && x.rsi <= 30).map((x) => x.symbol).slice(0, 5).join(', ') || 'yok'));
-    kv(k + '-k-ob', (r) => String(r.filter((x) => isN(x.rsi) && x.rsi >= 70).length));
-    kv(k + '-k-ob-c', (r) => 'aşırı alım (RSI ≥ 70) · ' + (r.filter((x) => isN(x.rsi) && x.rsi >= 70).map((x) => x.symbol).slice(0, 5).join(', ') || 'yok'));
-    kv(k + '-k-a20', (r) => '%' + N(r.filter((x) => isN(x.vs20) && x.vs20 > 0).length / r.length * 100, 0));
-    kv(k + '-k-a20-c', (r) => '20 günlük ortalamanın üstünde · 50G: %' + N(r.filter((x) => isN(x.vs50) && x.vs50 > 0).length / r.length * 100, 0));
+  const SCREENS = [['', 'All stocks'], ['bull', 'Rating bullish'], ['bear', 'Rating bearish'], ['above', 'Above SMA20, 50 and 200'], ['below', 'Below SMA20, 50 and 200'],
+    ['golden', 'SMA50 above SMA200'], ['death', 'SMA50 below SMA200'], ['macdup', 'MACD bullish cross (≤5 days)'], ['macddn', 'MACD bearish cross (≤5 days)'],
+    ['trend', 'Strong trend (ADX ≥ 25)'], ['ob', 'Overbought (RSI ≥ 70 or Stoch ≥ 80)'], ['os', 'Oversold (RSI ≤ 30 or Stoch ≤ 20)'],
+    ['nearhi', 'Within 3% of 52-week high'], ['nearlo', 'Within 3% of 52-week low'], ['vol', 'Volume ≥ 2× 20-day average'], ['squeeze', 'Bollinger squeeze (narrowest 10%)']];
+  function screened() {
+    let r = data(); const s = st.screen;
+    const sq = s === 'squeeze' ? d3.quantile(r.map((x) => x.bb_width).filter(isN).sort(d3.ascending), 0.1) : null;
+    const f = { bull: (x) => x.rating >= 0.15, bear: (x) => x.rating <= -0.15, above: (x) => x.price > x.sma20 && x.price > x.sma50 && x.price > x.sma200,
+      below: (x) => x.price < x.sma20 && x.price < x.sma50 && x.price < x.sma200, golden: (x) => x.sma50 > x.sma200, death: (x) => x.sma50 < x.sma200,
+      macdup: (x) => x.macd_cross > 0, macddn: (x) => x.macd_cross < 0, trend: (x) => x.adx >= 25, ob: (x) => x.rsi >= 70 || x.stoch_k >= 80,
+      os: (x) => x.rsi <= 30 || x.stoch_k <= 20, nearhi: (x) => x.price >= 0.97 * x.hi52, nearlo: (x) => x.price <= 1.03 * x.lo52, vol: (x) => x.vol_ratio >= 2,
+      squeeze: (x) => isN(x.bb_width) && x.bb_width <= sq }[s];
+    if (f) r = r.filter(f);
+    if (st.q) r = r.filter((x) => (x.symbol + ' ' + (x.name || '')).toLocaleUpperCase('tr').includes(st.q));
+    const k = st.sort;
+    if (k === 'symbol' || k === 'name' || k === 'trend') return r.sort((a, b) => st.dir * String(a[k] || '').localeCompare(String(b[k] || ''), 'tr'));
+    return r.sort((a, b) => (isN(a[k]) ? (isN(b[k]) ? st.dir * (a[k] - b[k]) : -1) : (isN(b[k]) ? 1 : 0))); // dir −1 = descending; blanks last
+  }
+  document.addEventListener('tt-universe', (e) => { if (UNI[e.detail]) { st.u = e.detail; save(); } });
+  const redraw = () => ['tc-ctl', 'tc-grid', 'tc-leg', 'tc-tbl', 'tc-dist', 'tc-breadth', 'tc-k-adv', 'tc-k-adv-c', 'tc-k-ma', 'tc-k-ma-c', 'tc-k-gc', 'tc-k-gc-c', 'tc-k-hl', 'tc-k-hl-c', 'tc-k-adx', 'tc-k-adx-c', 'tc-k-rt', 'tc-k-rt-c', 'tc-sub'].forEach((n) => window.TTredraw && window.TTredraw(n));
 
-    dash.draw(k + '-ctl', (el) => {
-      if (el.childElementCount) return; const st = state[id];
-      const mk = (label, key, val) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.dataset.k = key; b.dataset.v = val; b.setAttribute('aria-pressed', String(st[key] === val));
-        b.addEventListener('click', () => { st[key] = val; el.querySelectorAll('button[data-k="' + key + '"]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.v === val))); window.TTredraw(k + '-grid'); window.TTredraw(k + '-tbl'); window.TTredraw(k + '-leg'); }); el.appendChild(b); };
-      const lab = (t) => { const s = document.createElement('span'); s.className = 'mu'; s.textContent = t; s.style.margin = '0 4px 0 8px'; el.appendChild(s); };
-      lab('Renk:'); mk('Skor', 'color', 'score'); mk('1G %', 'color', 'd1'); mk('5G %', 'color', 'd5');
-      lab('Sırala:'); mk('Skor', 'sort', 'score'); mk('1G', 'sort', 'chg1d'); mk('5G', 'sort', 'chg5d'); mk('RSI', 'sort', 'rsi'); mk('20G farkı', 'sort', 'vs20'); mk('A–Z', 'sort', 'az');
-      lab('Göster:'); mk('Tümü', 'filter', ''); mk('Pozitif', 'filter', 'pos'); mk('Negatif', 'filter', 'neg'); mk('Aşırı satım', 'filter', 'os'); mk('Aşırı alım', 'filter', 'ob');
-      const q = document.createElement('input'); q.type = 'search'; q.placeholder = 'ara: kod / şirket'; q.className = 'ht-q'; q.setAttribute('aria-label', 'Hisse ara');
-      q.addEventListener('input', () => { st.q = q.value.trim().toLocaleUpperCase('tr'); window.TTredraw(k + '-grid'); window.TTredraw(k + '-tbl'); }); el.appendChild(q);
+  // ---- controls
+  dash.draw('tc-ctl', (el) => {
+    el.replaceChildren();
+    const lab = (t) => { const s = document.createElement('span'); s.className = 'mu'; s.textContent = t; s.style.margin = '0 4px 0 8px'; el.appendChild(s); };
+    const btn = (label, on, fn) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.setAttribute('aria-pressed', String(on)); b.addEventListener('click', fn); el.appendChild(b); };
+    lab('Universe:'); Object.entries(UNI).forEach(([k, v]) => btn(v, st.u === k, () => { st.u = k; save(); redraw(); }));
+    lab('Colour:'); Object.entries(CM).forEach(([k, v]) => btn(v[2], st.color === k, () => { st.color = k; save(); redraw(); }));
+    lab('Screen:');
+    const sel = document.createElement('select'); sel.className = 'ht-q'; sel.setAttribute('aria-label', 'Technical screen'); sel.style.width = '230px';
+    SCREENS.forEach(([k, v]) => { const o = document.createElement('option'); o.value = k; o.textContent = v; o.selected = st.screen === k; sel.appendChild(o); });
+    sel.addEventListener('change', () => { st.screen = sel.value; ['tc-grid', 'tc-tbl', 'tc-sub'].forEach((n) => window.TTredraw(n)); }); el.appendChild(sel);
+    const q = document.createElement('input'); q.type = 'search'; q.placeholder = 'search symbol / name'; q.className = 'ht-q'; q.value = st.qRaw; q.setAttribute('aria-label', 'Search stocks');
+    q.addEventListener('input', () => { st.qRaw = q.value; st.q = q.value.trim().toLocaleUpperCase('tr'); ['tc-grid', 'tc-tbl', 'tc-sub'].forEach((n) => window.TTredraw(n)); }); el.appendChild(q);
+  });
+  dash.draw('tc-sub', (el) => { const r = data(), s = screened(); const u = meta(); el.textContent = UNI[st.u] + ' · ' + (s.length === r.length ? r.length + ' stocks' : s.length + ' of ' + r.length + ' stocks') + (u ? ' · data ' + u : ''); });
+
+  // ---- breadth KPIs
+  const share = (r, f) => (r.length ? r.filter(f).length / r.length * 100 : null);
+  const kv = (name, fn) => dash.draw(name, (el) => { const r = data(); el.textContent = r.length ? fn(r) : '—'; });
+  kv('tc-k-adv', (r) => r.filter((x) => x.chg1d > 0).length + ' / ' + r.filter((x) => x.chg1d < 0).length);
+  kv('tc-k-adv-c', (r) => 'advancers / decliners · ' + UNI[st.u] + ' · median 1D ' + PC(d3.median(r, (x) => x.chg1d)));
+  kv('tc-k-ma', (r) => N(share(r, (x) => x.price > x.sma50), 0) + '%');
+  kv('tc-k-ma-c', (r) => 'above SMA50 · SMA20 ' + N(share(r, (x) => x.price > x.sma20), 0) + '% · SMA200 ' + N(share(r, (x) => x.price > x.sma200), 0) + '%');
+  kv('tc-k-gc', (r) => N(share(r, (x) => x.sma50 > x.sma200), 0) + '%');
+  kv('tc-k-gc-c', (r) => 'SMA50 above SMA200 · MACD crosses ≤5d ↑' + r.filter((x) => x.macd_cross > 0).length + ' ↓' + r.filter((x) => x.macd_cross < 0).length);
+  kv('tc-k-hl', (r) => r.filter((x) => x.price >= 0.97 * x.hi52).length + ' / ' + r.filter((x) => x.price <= 1.03 * x.lo52).length);
+  kv('tc-k-hl-c', () => 'within 3% of 52W high / low');
+  kv('tc-k-adx', (r) => N(d3.median(r, (x) => x.adx), 1));
+  kv('tc-k-adx-c', (r) => 'median ADX · trending (≥25) up ' + r.filter((x) => x.adx >= 25 && x.pdi > x.mdi).length + ' · down ' + r.filter((x) => x.adx >= 25 && x.mdi > x.pdi).length);
+  kv('tc-k-rt', (r) => { const m = d3.mean(r, (x) => x.rating); return (m > 0 ? '+' : '') + N(m, 2); });
+  kv('tc-k-rt-c', (r) => LABEL(d3.mean(r, (x) => x.rating)) + ' on average · bullish ' + r.filter((x) => x.rating >= 0.15).length + ' · bearish ' + r.filter((x) => x.rating <= -0.15).length);
+
+  // ---- heatmap tiles
+  dash.draw('tc-grid', (el) => {
+    el.replaceChildren(); const all = data();
+    if (!all.length) { const p = document.createElement('div'); p.className = 'tt-empty'; p.textContent = 'No technical data yet: it arrives with the 09:35 weekday update (data/' + st.u + '.txt).'; el.appendChild(p); return; }
+    const r = screened().slice().sort((a, b) => (isN(b.rating) ? b.rating : -9) - (isN(a.rating) ? a.rating : -9));
+    if (!r.length) { const p = document.createElement('div'); p.className = 'tt-empty'; p.textContent = 'No stock matches this screen.'; el.appendChild(p); return; }
+    r.forEach((x) => {
+      const t = document.createElement('div'); t.className = 'ht-tile'; t.style.background = PAL[String(bucket(x))];
+      t.title = x.symbol + (x.name ? ' · ' + x.name : '') + '\nLast ' + N(x.price) + ' · 1D ' + PC(x.chg1d) + ' · 1W ' + PC(x.chg5d) + ' · 1M ' + PC(x.chg1m) + ' · 1Y ' + PC(x.chg1y)
+        + '\nRating ' + N(x.rating, 2) + ' (' + LABEL(x.rating) + ') · trend ' + x.trend
+        + '\nvs SMA50 ' + PC(x.vs50) + ' · vs SMA200 ' + PC(x.vs200) + '\nMACD hist ' + N(x.macd_hist, 3) + (x.macd_cross ? ' · ' + (x.macd_cross > 0 ? 'bullish' : 'bearish') + ' cross ' + Math.abs(x.macd_cross) + 'd ago' : '')
+        + '\nADX ' + N(x.adx, 1) + ' (+DI ' + N(x.pdi, 1) + ' / −DI ' + N(x.mdi, 1) + ') · RSI ' + N(x.rsi, 1) + ' · Stoch ' + N(x.stoch_k, 0) + '/' + N(x.stoch_d, 0) + ' · CCI ' + N(x.cci, 0)
+        + '\nATR ' + N(x.atr_pct, 1) + '% · Bollinger %B ' + N(x.bb_pctb, 2) + ' · volume ' + N(x.vol_ratio, 1) + '× · 52W range ' + N(x.pos52, 0) + '%';
+      const s = document.createElement('b'); s.textContent = x.symbol;
+      const v = document.createElement('span'); v.textContent = st.color === 'rating' ? (isN(x.rating) ? (x.rating > 0 ? '+' : '') + N(x.rating, 2) : '—') : PC(x[CM[st.color][0]]);
+      const z = document.createElement('i'); z.textContent = st.color === 'rating' ? '1D ' + PC(x.chg1d) : x.trend;
+      t.append(s, v, z); el.appendChild(t);
     });
-    dash.draw(k + '-leg', (el) => { const st = state[id]; el.replaceChildren();
-      const items = st.color === 'score' ? [['#0f7a35', 'Güçlü pozitif (+3/+4)'], ['#1f6b3c', 'Pozitif'], ['#3a3a3a', 'Nötr'], ['#7a2a2a', 'Negatif'], ['#c42020', 'Güçlü negatif (−3/−4)']]
-        : (() => { const u = CSTEP[st.color][1]; const f = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + N(Math.abs(v), 1) + '%'; return [['#0f7a35', '≥ ' + f(3.5 * u)], ['#1f6b3c', f(1.5 * u) + ' … ' + f(2.5 * u)], ['#3a3a3a', '±' + N(u / 2, 1) + '%'], ['#7a2a2a', f(-2.5 * u) + ' … ' + f(-1.5 * u)], ['#c42020', '≤ ' + f(-3.5 * u)]]; })();
-      items.concat([['#222', 'RSI ≥ 70', '#ffd23c'], ['#222', 'RSI ≤ 30', '#3cc8f0']]).forEach(([c, t, ring]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = c; if (ring) i.style.boxShadow = 'inset 0 0 0 2px ' + ring; s.append(i, document.createTextNode(t)); el.appendChild(s); });
-    });
-    const view = () => {
-      const st = state[id]; let r = prep(id);
-      if (st.filter === 'pos') r = r.filter((x) => x.score >= 1); else if (st.filter === 'neg') r = r.filter((x) => x.score <= -1);
-      else if (st.filter === 'os') r = r.filter((x) => isN(x.rsi) && x.rsi <= 30); else if (st.filter === 'ob') r = r.filter((x) => isN(x.rsi) && x.rsi >= 70);
-      if (st.q) r = r.filter((x) => x.symbol.toLocaleUpperCase('tr').includes(st.q) || String(x.name || '').toLocaleUpperCase('tr').includes(st.q));
-      const by = { score: (a, b) => b.score - a.score || (b.rsi || 0) - (a.rsi || 0), rsi: (a, b) => (b.rsi || 0) - (a.rsi || 0), vs20: (a, b) => (isN(b.vs20) ? b.vs20 : -999) - (isN(a.vs20) ? a.vs20 : -999), chg1d: (a, b) => (isN(b.chg1d) ? b.chg1d : -999) - (isN(a.chg1d) ? a.chg1d : -999), chg5d: (a, b) => (isN(b.chg5d) ? b.chg5d : -999) - (isN(a.chg5d) ? a.chg5d : -999), az: (a, b) => a.symbol.localeCompare(b.symbol) }[st.sort];
-      return r.sort(by);
-    };
-    dash.draw(k + '-grid', (el) => {
-      el.replaceChildren(); const r = view();
-      if (!prep(id).length) { const p = document.createElement('div'); p.className = 'tt-empty'; p.textContent = 'Isı haritası verisi henüz yok: her iş günü 09:35 güncellemesinde gelir (data/' + id + '.txt).'; el.appendChild(p); return; }
-      if (!r.length) { const p = document.createElement('div'); p.className = 'tt-empty'; p.textContent = 'Bu filtreye uyan hisse yok.'; el.appendChild(p); return; }
-      r.forEach((x) => {
-        const t = document.createElement('div'); t.className = 'ht-tile'; t.style.background = COLOR(bucket(x, state[id].color));
-        t.title = x.symbol + (x.name ? ' · ' + x.name : '') + '\nFiyat ' + N(x.price) + ' · 1G ' + PC(x.chg1d) + ' · 5G ' + PC(x.chg5d) + ' · 1A ' + PC(x.chg1m) + '\n' + ' · RSI ' + N(x.rsi, 1) + (x.zone ? ' (' + x.zone + ')' : '') + '\n20G ort. farkı ' + PC(x.vs20) + ' · 50G ' + PC(x.vs50) + '\nMACD histogram ' + N(x.macd_hist, 3) + ' · trend ' + x.trendTr + '\nSkor ' + (x.score > 0 ? '+' : '') + x.score + ' · ' + LABEL(x.score);
-        const s = document.createElement('b'); s.textContent = x.symbol;
-        const v = document.createElement('span'); v.textContent = 'RSI ' + N(x.rsi, 0);
-        const z = document.createElement('i'); const cm = state[id].color; z.textContent = cm === 'd5' ? '5G ' + PC(x.chg5d) : isN(x.chg1d) ? '1G ' + PC(x.chg1d) : PC(x.vs20);
-        t.append(s, v, z); if (x.zone) t.classList.add(x.rsi >= 70 ? 'ob' : 'os'); el.appendChild(t);
-      });
-    });
-    dash.draw(k + '-tbl', (tb) => {
-      tb.replaceChildren();
-      view().forEach((x) => { const tr = tb.insertRow(); const c = (t, cls) => { const td = tr.insertCell(); td.textContent = t; if (cls) td.className = cls; return td; };
-        const s = c(x.symbol, 'hi'); s.style.fontWeight = 700; c(x.name || '', 'mu').style.fontSize = '10.5px'; c(N(x.price), 'r yl');
-        ['chg1d', 'chg5d', 'chg1m'].forEach((kk) => { const d = c(PC(x[kk]), 'r'); d.classList.toggle('up', x[kk] > 0); d.classList.toggle('dn', x[kk] < 0); });
-        const rs = c(N(x.rsi, 1), 'r'); if (isN(x.rsi)) rs.classList.add(x.rsi >= 70 ? 'dn' : x.rsi <= 30 ? 'up' : 'x');
-        const a = c(PC(x.vs20), 'r'); a.classList.toggle('up', x.vs20 > 0); a.classList.toggle('dn', x.vs20 < 0);
-        const b = c(PC(x.vs50), 'r'); b.classList.toggle('up', x.vs50 > 0); b.classList.toggle('dn', x.vs50 < 0);
-        const m = c(N(x.macd_hist, 3), 'r'); m.classList.toggle('up', x.macd_hist > 0); m.classList.toggle('dn', x.macd_hist < 0);
-        c(x.trendTr, 'mu'); const sc = c((x.score > 0 ? '+' : '') + x.score + ' ' + LABEL(x.score), 'r'); sc.style.color = x.score > 0 ? 'var(--up)' : x.score < 0 ? 'var(--dn)' : 'var(--mu)'; });
-    });
+  });
+  dash.draw('tc-leg', (el) => {
+    el.replaceChildren(); const [, step] = CM[st.color];
+    const f = (v) => st.color === 'rating' ? (v > 0 ? '+' : '') + N(v, 2) : PC(v, step < 2 ? 1 : 1);
+    [['4', '≥ ' + f(3.5 * step)], ['2', f(1.5 * step) + ' … ' + f(2.5 * step)], ['0', '± ' + (st.color === 'rating' ? N(step / 2, 2) : N(step / 2, 1) + '%')], ['-2', f(-2.5 * step) + ' … ' + f(-1.5 * step)], ['-4', '≤ ' + f(-3.5 * step)]]
+      .forEach(([k, t]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = PAL[k]; s.append(i, document.createTextNode(t)); el.appendChild(s); });
+    const s = document.createElement('span'); s.textContent = st.color === 'rating' ? '· tiles sorted by rating · hover for all indicators' : '· tiles sorted by rating'; el.appendChild(s);
+  });
+
+  // ---- distribution and breadth bars
+  dash.draw('tc-dist', (el) => {
+    const r = data(); if (!r.length) { el.replaceChildren(); return; }
+    const B = [['Strong bullish', (v) => v >= 0.5], ['Bullish', (v) => v >= 0.15 && v < 0.5], ['Neutral', (v) => v > -0.15 && v < 0.15], ['Bearish', (v) => v > -0.5 && v <= -0.15], ['Strong bearish', (v) => v <= -0.5]];
+    TT.hbars(el, B.map(([l, f]) => ({ label: l, v: r.filter((x) => isN(x.rating) && f(x.rating)).length })), { lw: 110, rh: 22, fmt: (v) => N(v, 0) + ' stocks' });
+  });
+  dash.draw('tc-breadth', (el) => {
+    const r = data(); if (!r.length) { el.replaceChildren(); return; }
+    const items = [['Price > SMA20', (x) => x.price > x.sma20], ['Price > SMA50', (x) => x.price > x.sma50], ['Price > SMA200', (x) => x.price > x.sma200], ['SMA50 > SMA200', (x) => x.sma50 > x.sma200],
+      ['MACD > signal', (x) => x.macd > x.macd_signal], ['+DI > −DI', (x) => x.pdi > x.mdi], ['RSI > 50', (x) => x.rsi > 50], ['Stochastic %K > 50', (x) => x.stoch_k > 50]];
+    TT.hbars(el, items.map(([l, f]) => ({ label: l, v: share(r, f) - 50 })), { lw: 130, rh: 20, fmt: (v) => N(v + 50, 0) + '%', refs: [{ v: 0, label: '50%', color: '#888' }] });
+  });
+
+  // ---- screener table (click a header to sort)
+  const COLS = [['symbol', 'Symbol', 's'], ['name', 'Name', 's'], ['price', 'Last', 'n'], ['chg1d', '1D', 'p'], ['chg5d', '1W', 'p'], ['chg1m', '1M', 'p'], ['chg3m', '3M', 'p'], ['chg1y', '1Y', 'p'],
+    ['rating', 'Rating', 'r'], ['trend', 'Trend', 's'], ['vs50', 'vs SMA50', 'p'], ['vs200', 'vs SMA200', 'p'], ['macd_hist', 'MACD', 'm'], ['rsi', 'RSI', 'o'], ['stoch_k', 'Stoch %K', 'o'],
+    ['adx', 'ADX', 'a'], ['cci', 'CCI', 'c'], ['atr_pct', 'ATR %', 'n1'], ['bb_pctb', 'BB %B', 'b'], ['vol_ratio', 'Vol ×', 'v'], ['pos52', '52W pos.', 'w']];
+  dash.draw('tc-tbl', (el) => {
+    el.replaceChildren(); const r = screened(); if (!data().length) return;
+    const tb = document.createElement('table'); tb.className = 'tb sticky tc-tb'; const th = tb.createTHead().insertRow();
+    COLS.forEach(([k, t, ty]) => { const c = document.createElement('th'); c.textContent = t + (st.sort === k ? (st.dir < 0 ? ' ▼' : ' ▲') : ''); if (ty !== 's') c.className = 'r'; c.style.cursor = 'pointer'; c.title = 'Sort by ' + t;
+      c.addEventListener('click', () => { if (st.sort === k) st.dir *= -1; else { st.sort = k; st.dir = ty === 's' ? 1 : -1; } window.TTredraw('tc-tbl'); }); th.appendChild(c); });
+    const body = tb.createTBody();
+    r.forEach((x) => { const tr = body.insertRow(); COLS.forEach(([k, , ty]) => { const td = tr.insertCell(); const v = x[k];
+      if (ty === 's') { td.textContent = v || ''; td.className = k === 'symbol' ? 'hi' : 'mu'; if (k === 'symbol') td.style.fontWeight = 700; if (k === 'name') { td.style.fontSize = '10.5px'; td.style.maxWidth = '210px'; td.style.overflow = 'hidden'; td.style.textOverflow = 'ellipsis'; td.style.whiteSpace = 'nowrap'; td.title = v || ''; }
+        if (k === 'trend') td.className = /up/i.test(v) ? 'up' : /down/i.test(v) ? 'dn' : 'mu'; return; }
+      td.className = 'r';
+      if (ty === 'n') { td.textContent = N(v); td.classList.add('yl'); }
+      else if (ty === 'n1') td.textContent = N(v, 1);
+      else if (ty === 'p') { td.textContent = PC(v); td.classList.toggle('up', v > 0); td.classList.toggle('dn', v < 0); }
+      else if (ty === 'r') { td.textContent = isN(v) ? (v > 0 ? '+' : '') + N(v, 2) + ' ' + LABEL(v) : '—'; td.style.color = v >= 0.15 ? 'var(--up)' : v <= -0.15 ? 'var(--dn)' : 'var(--mu)'; td.style.whiteSpace = 'nowrap'; }
+      else if (ty === 'm') { td.textContent = N(v, isN(v) && Math.abs(v) < 1 ? 3 : 2) + (x.macd_cross ? (x.macd_cross > 0 ? ' ↑' : ' ↓') + Math.abs(x.macd_cross) + 'd' : ''); td.classList.toggle('up', v > 0); td.classList.toggle('dn', v < 0); td.title = 'MACD − signal; ↑/↓ = signal-line cross n days ago'; }
+      else if (ty === 'o') { td.textContent = N(v, 0); const hi = k === 'rsi' ? 70 : 80, lo = k === 'rsi' ? 30 : 20; if (v >= hi) td.classList.add('dn'); else if (v <= lo) td.classList.add('up'); }
+      else if (ty === 'a') { td.textContent = N(v, 0) + (isN(x.pdi) && isN(x.mdi) ? (x.pdi > x.mdi ? ' ▲' : ' ▼') : ''); if (v >= 25) td.classList.add(x.pdi > x.mdi ? 'up' : 'dn'); td.title = '+DI ' + N(x.pdi, 1) + ' / −DI ' + N(x.mdi, 1); }
+      else if (ty === 'c') { td.textContent = N(v, 0); if (v >= 100) td.classList.add('dn'); else if (v <= -100) td.classList.add('up'); }
+      else if (ty === 'b') { td.textContent = N(v, 2); if (v > 1) td.classList.add('dn'); else if (v < 0) td.classList.add('up'); }
+      else if (ty === 'v') { td.textContent = isN(v) ? N(v, 1) + '×' : '—'; if (v >= 2) td.classList.add('yl'); }
+      else if (ty === 'w') { td.textContent = isN(v) ? N(v, 0) + '%' : '—'; }
+    }); });
+    el.appendChild(tb);
   });
 })();
 </script>
@@ -5415,8 +5445,8 @@ window.FI = (function () {
 <script>// Navigation: 11 top-level tabs, Bloomberg-style function bars inside each tab, a global command line,
 // deep links (#page/FUNCTION), keyboard shortcuts and monitor mode.
 (function () {
-  const PAGES = ['piyasa', 'equity', 'fixed', 'fx', 'cmdty', 'deriv', 'mm', 'eco', 'funds', 'credit', 'private', 'ship', 'heat', 'news'];
-  const KEYS = { '0': 'piyasa', '1': 'equity', '2': 'fixed', '3': 'fx', '4': 'cmdty', '5': 'deriv', '6': 'mm', '7': 'eco', '8': 'funds', '9': 'credit', 'p': 'private', 'P': 'private', 't': 'ship', 'T': 'ship', 'n': 'news', 'N': 'news', 'h': 'heat', 'H': 'heat' };
+  const PAGES = ['piyasa', 'equity', 'fixed', 'fx', 'cmdty', 'deriv', 'mm', 'eco', 'funds', 'credit', 'private', 'ship', 'news'];
+  const KEYS = { '0': 'piyasa', '1': 'equity', '2': 'fixed', '3': 'fx', '4': 'cmdty', '5': 'deriv', '6': 'mm', '7': 'eco', '8': 'funds', '9': 'credit', 'p': 'private', 'P': 'private', 't': 'ship', 'T': 'ship', 'n': 'news', 'N': 'news' };
   const MON_MS = 15000;
   let cur = 'piyasa', monTimer = null;
   const fnOf = {}; // page -> current function
@@ -5476,7 +5506,7 @@ window.FI = (function () {
     MM: ['mm'], MONEY: ['mm'], BTMM: ['mm', 'BTMM'], MMR: ['mm', 'BTMM'], LIQ: ['mm', 'LIQ'], CP: ['mm', 'CP'], USMM: ['mm', 'USMM'], WIRP: ['mm', 'USMM'], FEDS: ['mm', 'USMM'],
     ECO: ['eco', 'ECO'], ECST: ['eco', 'ECST'], ECFC: ['eco', 'ECST'], INFL: ['eco', 'INFL'], CPI: ['eco', 'INFL'], GDP: ['eco', 'GDP'], ACT: ['eco', 'ACT'], IP: ['eco', 'ACT'], BOP: ['eco', 'BOP'], CA: ['eco', 'BOP'], BUDG: ['eco', 'BOP'], ECON: ['eco'], ECFC: ['eco', 'ECO'], CAL: ['eco', 'CAL'], ECOC: ['eco', 'CAL'], CB: ['eco', 'CB'], WIR: ['eco', 'CB'], CENB: ['eco', 'CB'],
     FUNDS: ['funds'], FUND: ['funds', 'FUND'], TEFAS: ['funds', 'FUND'], FSRC: ['funds', 'FSRT'], FSRT: ['funds', 'FSRT'], FDES: ['funds', 'FDES'], ETF: ['funds', 'ETF'], ETFS: ['funds', 'ETF'], ETFR: ['funds', 'ETFR'], RRG: ['funds', 'ETFR'], BETF: ['funds', 'BETF'], CREDIT: ['credit'], TRCR: ['credit', 'TRCR'], LOANR: ['credit', 'TRCR'], LOAN: ['credit', 'LOAN'], NPL: ['credit', 'LOAN'], CRPR: ['credit', 'CRPR'], WCDS: ['credit', 'CRPR'], SOVR: ['credit', 'CRPR'], RATC: ['credit', 'CRPR'], CDSW: ['credit', 'CRPR'], CORP: ['credit', 'CORP'], IGHY: ['credit', 'CORP'],
-    PRIVATE: ['private'], SHIP: ['ship'], HABER: ['news'], HEAT: ['heat'], ISI: ['heat'], HMAP: ['heat'], NDX: ['heat', 'NDX'], NASDAQ: ['heat', 'NDX'], BISTHEAT: ['heat', 'BIST'], NEWSN: ['news'], KAP: ['news', 'KAP'], GNDM: ['news', 'GNDM'], GUNDEM: ['news', 'GNDM'], SPOR: ['news', 'GNDM'], LIG: ['news', 'GNDM'], NAVL: ['ship', 'NAVL'], FRGT: ['ship', 'NAVL'], BDI: ['ship', 'NAVL'], BDRY: ['ship', 'NAVL'], FLOW: ['fx', 'FLOW'], FUND_FLOW: ['fx', 'FLOW'], RES: ['fx', 'FLOW'], REZERV: ['fx', 'FLOW'], AKIS: ['fx', 'FLOW'], ALERT: ['piyasa'], SHIPPING: ['ship'], GEMI: ['ship'], TRADE: ['ship', 'DTIC'], PORT: ['ship', 'TRPT'], PORTS: ['ship', 'TRPT'], LIMAN: ['ship', 'TRPT'], BOGAZ: ['ship', 'CHKP'], SUEZ: ['ship', 'CHKP'], HORMUZ: ['ship', 'CHKP'], MAP: ['ship', 'AIS'], VSL: ['ship', 'AIS'], PE: ['private', 'ALTS'], PREQ: ['private', 'ALTS'], ALTS: ['private', 'ALTS'], PCRD: ['private', 'PCRD'], BDC: ['private', 'PCRD'], RLAS: ['private', 'RLAS'], REIT: ['private', 'RLAS'], TRPM: ['private', 'TRPM'], GYO: ['private', 'TRPM'], HOUS: ['private', 'TRPM'], TECH: ['equity', 'TECH'], EQS: ['equity', 'EQS'], NIM: ['fixed', 'NIM'], NEWS: ['fixed', 'NEWS'], TOP: ['fixed', 'NEWS'], UST: ['fixed', 'UST'], WB: ['fixed', 'WB'], YAS: ['fixed', 'YAS'], STRC: ['deriv', 'STRC'], MTGE: ['deriv', 'STRC']
+    PRIVATE: ['private'], SHIP: ['ship'], HABER: ['news'], HEAT: ['equity', 'TECH'], ISI: ['equity', 'TECH'], HMAP: ['equity', 'TECH'], NDX: ['equity', 'TECH', 'heat_ndx'], NASDAQ: ['equity', 'TECH', 'heat_ndx'], BISTHEAT: ['equity', 'TECH', 'heat_bist'], XU100: ['equity', 'TECH', 'heat_bist'], TA: ['equity', 'TECH'], TEKNIK: ['equity', 'TECH'], SCRN: ['equity', 'TECH'], EQSC: ['equity', 'TECH'], NEWSN: ['news'], KAP: ['news', 'KAP'], GNDM: ['news', 'GNDM'], GUNDEM: ['news', 'GNDM'], SPOR: ['news', 'GNDM'], LIG: ['news', 'GNDM'], NAVL: ['ship', 'NAVL'], FRGT: ['ship', 'NAVL'], BDI: ['ship', 'NAVL'], BDRY: ['ship', 'NAVL'], FLOW: ['fx', 'FLOW'], FUND_FLOW: ['fx', 'FLOW'], RES: ['fx', 'FLOW'], REZERV: ['fx', 'FLOW'], AKIS: ['fx', 'FLOW'], ALERT: ['piyasa'], SHIPPING: ['ship'], GEMI: ['ship'], TRADE: ['ship', 'DTIC'], PORT: ['ship', 'TRPT'], PORTS: ['ship', 'TRPT'], LIMAN: ['ship', 'TRPT'], BOGAZ: ['ship', 'CHKP'], SUEZ: ['ship', 'CHKP'], HORMUZ: ['ship', 'CHKP'], MAP: ['ship', 'AIS'], VSL: ['ship', 'AIS'], PE: ['private', 'ALTS'], PREQ: ['private', 'ALTS'], ALTS: ['private', 'ALTS'], PCRD: ['private', 'PCRD'], BDC: ['private', 'PCRD'], RLAS: ['private', 'RLAS'], REIT: ['private', 'RLAS'], TRPM: ['private', 'TRPM'], GYO: ['private', 'TRPM'], HOUS: ['private', 'TRPM'], TECH: ['equity', 'TECH'], EQS: ['equity', 'EQS'], NIM: ['fixed', 'NIM'], NEWS: ['fixed', 'NEWS'], TOP: ['fixed', 'NEWS'], UST: ['fixed', 'UST'], WB: ['fixed', 'WB'], YAS: ['fixed', 'YAS'], STRC: ['deriv', 'STRC'], MTGE: ['deriv', 'STRC']
   };
   function go(text) {
     const v = String(text || '').trim().toUpperCase().replace(/\s*<?GO>?$/, '');
@@ -5484,6 +5514,7 @@ window.FI = (function () {
     let t = ALIAS[v];
     if (!t) { for (const p of PAGES) if (fnsIn(p).includes(v)) { t = [p, v]; break; } }
     if (!t) return false;
+    if (t[2]) document.dispatchEvent(new CustomEvent('tt-universe', { detail: t[2] })); // e.g. NDX opens TECH on the Nasdaq-100
     show(t[0], t[1]); if (monTimer) monitor(true);
     return true;
   }
@@ -5509,7 +5540,7 @@ window.FI = (function () {
       if (e.key === '/' && cmd) { e.preventDefault(); cmd.focus(); }
     });
     const h = (location.hash || '#piyasa').slice(1).split('/');
-    const legacy = { faiz: ['deriv', 'OIS'], makro: ['eco', 'ECO'], hisse: ['equity', 'EQS'], takvim: ['eco', 'CAL'], teknik: ['equity', 'TECH'] };
+    const legacy = { faiz: ['deriv', 'OIS'], makro: ['eco', 'ECO'], hisse: ['equity', 'EQS'], takvim: ['eco', 'CAL'], teknik: ['equity', 'TECH'], heat: ['equity', 'TECH'] };
     if (legacy[h[0]]) show(legacy[h[0]][0], legacy[h[0]][1]); else show(h[0], h[1] && h[1].toUpperCase());
     let saved = null; try { saved = localStorage.getItem('tlft-monitor'); } catch (e) { /* ignore */ }
     if (saved === '1') monitor(true);

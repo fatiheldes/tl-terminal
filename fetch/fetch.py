@@ -380,62 +380,72 @@ async def heatmap(client, name, code, market):
     syms = list(dict.fromkeys(s for s, _ in comps))
     # Indicators are computed here from ~3 months of daily closes, the same way for BIST and Nasdaq: the tool's own
     # technical output had a flat MACD signal for US stocks and a constant "yatay" trend for BIST.
-    # The server returns daily bars only for windows of at most 30 days (longer ones are resampled to weekly),
-    # so ~3 months of closes come from three 29-day windows.
-    wins = [(TODAY - dt.timedelta(days=a), TODAY - dt.timedelta(days=b)) for a, b in ((89, 60), (59, 30), (29, 0))]
+    # The server returns daily bars only for windows of at most 30 days (31-180 days come back weekly, longer monthly):
+    # ~3 months of daily OHLCV from three 29-day windows, one year of weekly bars from two 179-day windows.
+    dwins = [(TODAY - dt.timedelta(days=a), TODAY - dt.timedelta(days=b)) for a, b in ((89, 60), (59, 30), (29, 0))]
+    wwins = [(TODAY - dt.timedelta(days=a), TODAY - dt.timedelta(days=b)) for a, b in ((358, 180), (179, 0))]
     why = []
-    got = {}
+    daily, weekly = {}, {}
 
-    def parse_bars(t, batch):
+    def parse_bars(t, batch, want):
         head, rows = tsv_block(t)
         res = {}
         if not head:
             why.append('no table: ' + t[:160].replace('\n', ' | '))
             return res
+
+        def bar(b):
+            f = lambda k: float(b[k]) if b.get(k) not in (None, '', 'nan') else None  # noqa: E731
+            return (f('open'), f('high'), f('low'), f('close'), f('volume'))
         if 'data' in head:  # multi-symbol layout: one row per symbol, bars as JSON
             for r in rows:
                 rec = dict(zip(head, r))
-                if rec.get('bar_interval', 'daily') not in ('', 'daily', '1d'):
-                    why.append('bar_interval=' + rec.get('bar_interval', ''))
+                iv = rec.get('bar_interval', '') or 'daily'
+                if (want == 'daily') != (iv in ('daily', '1d')):
+                    why.append(f'{want} wanted, got {iv}')
                     continue
                 try:
-                    res[rec.get('symbol', '').strip()] = {str(b['date'])[:10]: float(b['close']) for b in json.loads(rec['data']) if b.get('close') is not None}
+                    res[rec.get('symbol', '').strip()] = {str(b['date'])[:10]: bar(b) for b in json.loads(rec['data']) if b.get('close') is not None}
                 except Exception:  # noqa: BLE001
                     pass
         elif 'date' in head and 'close' in head and len(batch) == 1:  # single-symbol layout
-            di, ci = head.index('date'), head.index('close')
-            res[batch[0]] = {r[di][:10]: float(r[ci]) for r in rows if len(r) > ci and r[ci].strip() not in ('', 'nan')}
+            res[batch[0]] = {r[head.index('date')][:10]: bar(dict(zip(head, r))) for r in rows if len(r) == len(head) and r[head.index('close')].strip() not in ('', 'nan')}
         return res
 
-    async def fetch_batch(batch):
+    async def fetch_batch(batch, wins, want, store):
         for a, b in wins:
             try:
                 t = await call(client, 'get_historical_data', {'symbol': batch, 'market': market, 'start_date': iso(a), 'end_date': iso(b)})
             except Exception as e:  # noqa: BLE001
                 why.append(str(e)[:120])
                 continue
-            for sym, bars in parse_bars(t, batch).items():
-                got.setdefault(sym, {}).update(bars)
+            for sym, bars in parse_bars(t, batch, want).items():
+                store.setdefault(sym, {}).update(bars)
 
-    await asyncio.gather(*[fetch_batch(syms[i:i + 10]) for i in range(0, len(syms), 10)])
-    short = [x for x in syms if len(got.get(x, {})) < 52]
+    B = [syms[i:i + 10] for i in range(0, len(syms), 10)]
+    await asyncio.gather(*[fetch_batch(b, dwins, 'daily', daily) for b in B], *[fetch_batch(b, wwins, 'weekly', weekly) for b in B])
+    short = [x for x in syms if len(daily.get(x, {})) < 52]
     if short and len(short) <= 20:  # a batch that failed: try those symbols one by one
-        await asyncio.gather(*[fetch_batch([x]) for x in short])
+        await asyncio.gather(*[fetch_batch([x], dwins, 'daily', daily) for x in short])
     out = []
     for sym in syms:
-        c = [v for _, v in sorted(got.get(sym, {}).items())]
-        if len(c) < 52:
+        d = [v for _, v in sorted(daily.get(sym, {}).items()) if v[3] is not None]
+        if len(d) < 52:
             continue
-        ind = indicators(c)
-        out.append([sym, names.get(sym, '')] + [n4(ind[k]) for k in ('price', 'chg1d', 'chg5d', 'chg1m', 'rsi', 'macd', 'macd_signal', 'macd_hist', 'ma20', 'ma50')] + [ind['trend']])
+        w = [v for _, v in sorted(weekly.get(sym, {}).items()) if v[3] is not None]
+        ind = indicators(d, w)
+        out.append([sym, names.get(sym, '')] + [n4(ind[k]) for k in COLS])
     if len(out) < len(syms) * 0.6:
-        keep(name, f'daily closes for only {len(out)}/{len(syms)} symbols; ' + ' / '.join(sorted(set(why))[:3]))
+        keep(name, f'daily bars for only {len(out)}/{len(syms)} symbols; ' + ' / '.join(sorted(set(why))[:3]))
         return
-    text = ('## metadata\nsource: Borsa MCP get_historical_data (daily closes); indicators computed in fetch/fetch.py\n'
+    text = ('## metadata\nsource: Borsa MCP get_historical_data (daily OHLCV ~3 months + weekly 1 year); indicators computed in fetch/fetch.py\n'
             f'updated: {NOW.strftime("%Y-%m-%d %H:%M")} Istanbul\n## data\n```tsv\n'
-            'symbol\tname\tprice\tchg1d\tchg5d\tchg1m\trsi\tmacd\tmacd_signal\tmacd_hist\tma20\tma50\ttrend\n'
-            + '\n'.join('\t'.join(r) for r in out) + '\n```\n')
+            + '\t'.join(['symbol', 'name'] + COLS) + '\n' + '\n'.join('\t'.join(r) for r in out) + '\n```\n')
     save(name, text, f'{len(out)}/{len(syms)} symbols')
+
+
+COLS = ['price', 'chg1d', 'chg5d', 'chg1m', 'chg3m', 'chg1y', 'sma20', 'sma50', 'sma200', 'rsi', 'macd', 'macd_signal', 'macd_hist', 'macd_cross',
+        'stoch_k', 'stoch_d', 'adx', 'pdi', 'mdi', 'cci', 'atr_pct', 'bb_pctb', 'bb_width', 'vol_ratio', 'hi52', 'lo52']
 
 
 def ema(xs, n):
@@ -446,22 +456,84 @@ def ema(xs, n):
     return out
 
 
-def indicators(c):
-    """RSI(14, Wilder), SMA20/50, MACD(12,26,9), 1D/5D/1M % change and a simple MA trend from daily closes."""
+def sma(xs, n):
+    return sum(xs[-n:]) / n if len(xs) >= n else None
+
+
+def wilder(xs, n):
+    """Wilder smoothing (RMA) of a series; returns the full smoothed list (None before n values)."""
+    out, a = [], None
+    for i, x in enumerate(xs):
+        if i < n - 1:
+            out.append(None)
+        elif i == n - 1:
+            a = sum(xs[:n]) / n
+            out.append(a)
+        else:
+            a = (a * (n - 1) + x) / n
+            out.append(a)
+    return out
+
+
+def indicators(d, w):
+    """d: daily bars (o, h, l, c, v) oldest first, ~60; w: weekly bars, ~1 year.
+    Standard definitions: RSI(14) and ADX/DMI(14) and ATR(14) with Wilder smoothing, MACD(12,26,9), slow Stochastic(14,3,3),
+    CCI(20), Bollinger(20,2), volume vs 20-day average. SMA200 uses 40 weekly closes (≈200 trading days)."""
+    c = [b[3] for b in d]
+    h = [b[1] if b[1] is not None else b[3] for b in d]
+    l_ = [b[2] if b[2] is not None else b[3] for b in d]
+    v = [b[4] for b in d]
     last = c[-1]
+    pct = lambda a, b: (a / b - 1) * 100 if a is not None and b else None  # noqa: E731
+    wc = [b[3] for b in w]
+    # RSI
     g = [max(b - a, 0) for a, b in zip(c, c[1:])]
-    l_ = [max(a - b, 0) for a, b in zip(c, c[1:])]
-    ag, al = sum(g[:14]) / 14, sum(l_[:14]) / 14
-    for x, y in zip(g[14:], l_[14:]):
-        ag, al = (ag * 13 + x) / 14, (al * 13 + y) / 14
-    rsi = 100.0 if al == 0 else 100 - 100 / (1 + ag / al)
+    ls = [max(a - b, 0) for a, b in zip(c, c[1:])]
+    ag, al = wilder(g, 14)[-1], wilder(ls, 14)[-1]
+    rsi = 100.0 if not al else 100 - 100 / (1 + ag / al)
+    # MACD and the last signal-line cross (signed: +n = bullish cross n bars ago, within 5 bars)
     macd = [a - b for a, b in zip(ema(c, 12), ema(c, 26))]
     sig = ema(macd, 9)
-    ma20, ma50 = sum(c[-20:]) / 20, sum(c[-50:]) / 50
-    pct = lambda k: (last / c[-1 - k] - 1) * 100 if len(c) > k and c[-1 - k] else None  # noqa: E731
-    trend = 'yükseliş' if last > ma20 > ma50 else 'düşüş' if last < ma20 < ma50 else 'yatay'
-    return {'price': last, 'chg1d': pct(1), 'chg5d': pct(5), 'chg1m': pct(21), 'rsi': rsi, 'macd': macd[-1], 'macd_signal': sig[-1],
-            'macd_hist': macd[-1] - sig[-1], 'ma20': ma20, 'ma50': ma50, 'trend': trend}
+    hist = [a - b for a, b in zip(macd, sig)]
+    cross = 0
+    for k in range(1, 6):
+        if hist[-k] * hist[-k - 1] < 0:
+            cross = k if hist[-k] > 0 else -k
+            break
+    # slow stochastic 14,3,3
+    raw = [100 * (c[i] - min(l_[i - 13:i + 1])) / (max(h[i - 13:i + 1]) - min(l_[i - 13:i + 1])) if max(h[i - 13:i + 1]) > min(l_[i - 13:i + 1]) else 50
+           for i in range(13, len(c))]
+    k_ = [sum(raw[i - 2:i + 1]) / 3 for i in range(2, len(raw))]
+    stoch_k, stoch_d = k_[-1], sum(k_[-3:]) / 3
+    # ADX / DMI 14, ATR 14
+    tr = [max(h[i] - l_[i], abs(h[i] - c[i - 1]), abs(l_[i] - c[i - 1])) for i in range(1, len(c))]
+    pdm = [max(h[i] - h[i - 1], 0) if h[i] - h[i - 1] > l_[i - 1] - l_[i] else 0 for i in range(1, len(c))]
+    mdm = [max(l_[i - 1] - l_[i], 0) if l_[i - 1] - l_[i] > h[i] - h[i - 1] else 0 for i in range(1, len(c))]
+    atr_s, pdm_s, mdm_s = wilder(tr, 14), wilder(pdm, 14), wilder(mdm, 14)
+    pdi_s = [100 * p / a if p is not None and a else None for p, a in zip(pdm_s, atr_s)]
+    mdi_s = [100 * m / a if m is not None and a else None for m, a in zip(mdm_s, atr_s)]
+    dx = [100 * abs(p - m) / (p + m) if p is not None and m is not None and p + m else 0 for p, m in zip(pdi_s, mdi_s) if p is not None]
+    adx = wilder(dx, 14)[-1] if len(dx) >= 14 else None
+    # CCI 20
+    tp = [(a + b + x) / 3 for a, b, x in zip(h, l_, c)]
+    m20 = sum(tp[-20:]) / 20
+    md = sum(abs(x - m20) for x in tp[-20:]) / 20
+    cci = (tp[-1] - m20) / (0.015 * md) if md else None
+    # Bollinger 20, 2
+    ma = sum(c[-20:]) / 20
+    sd = (sum((x - ma) ** 2 for x in c[-20:]) / 20) ** 0.5
+    vol_ratio = None
+    if v[-1] and all(x is not None for x in v[-21:-1]) and sum(v[-21:-1]):
+        vol_ratio = v[-1] / (sum(v[-21:-1]) / 20)
+    hi52 = max([b[1] for b in w if b[1] is not None] + h[-60:]) if w else max(h)
+    lo52 = min([b[2] for b in w if b[2] is not None] + l_[-60:]) if w else min(l_)
+    return {'price': last, 'chg1d': pct(last, c[-2]), 'chg5d': pct(last, c[-6]), 'chg1m': pct(last, c[-22] if len(c) > 21 else None),
+            'chg3m': pct(last, wc[-14] if len(wc) > 13 else c[0]), 'chg1y': pct(last, wc[0] if len(wc) >= 48 else None),
+            'sma20': ma, 'sma50': sma(c, 50), 'sma200': sma(wc, 40),
+            'rsi': rsi, 'macd': macd[-1], 'macd_signal': sig[-1], 'macd_hist': hist[-1], 'macd_cross': cross,
+            'stoch_k': stoch_k, 'stoch_d': stoch_d, 'adx': adx, 'pdi': pdi_s[-1], 'mdi': mdi_s[-1], 'cci': cci,
+            'atr_pct': atr_s[-1] / last * 100 if atr_s[-1] else None, 'bb_pctb': (last - (ma - 2 * sd)) / (4 * sd) if sd else None,
+            'bb_width': 4 * sd / ma * 100 if ma else None, 'vol_ratio': vol_ratio, 'hi52': hi52, 'lo52': lo52}
 
 
 # ---------------------------------------------------------------- the run

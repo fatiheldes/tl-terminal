@@ -15,7 +15,7 @@ on:
         type: choice
         options: [auto, morning, intraday, quick]
       only:
-        description: 'heat = rebuild only the heatmaps'
+        description: 'heat = rebuild only the Equities TECH indicator files; news = only the news tab'
         default: ''
         type: string
       dry_run:

@@ -102,8 +102,6 @@ html, body { margin: 0; background: #000; }
 .al-items { display: flex; gap: 14px; overflow-x: auto; white-space: nowrap; flex: 1 1 auto; scrollbar-width: none; }
 .al-it b { margin-right: 4px; } .al-it.high b { color: var(--dn); } .al-it.medium b { color: var(--am); } .al-it.low b { color: var(--cy); }
 .al-bell { font: inherit; font-size: 10.5px; background: #161616; color: var(--mu); border: 1px solid var(--ln); padding: 1px 6px; cursor: pointer; flex: 0 0 auto; }
-.ht-tab { color: #7dffa8 !important; }
-.tabs .ht-tab[aria-selected="true"] { color: #000 !important; }
 .ht-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 3px; }
 .ht-tile { padding: 5px 4px; min-height: 46px; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff; font-size: 10px; line-height: 1.25; cursor: default; border: 1px solid rgba(0,0,0,.4); }
 .ht-tile b { font-size: 11.5px; letter-spacing: .02em; } .ht-tile span { opacity: .9; } .ht-tile i { font-style: normal; opacity: .75; font-size: 9.5px; }
@@ -219,11 +217,10 @@ ul.soon li::marker { color: var(--am); }
     <button role="tab" data-tab="credit"><span class="k">9</span>CREDIT</button>
     <button role="tab" data-tab="private"><span class="k">P</span>PRIVATE</button>
     <button role="tab" data-tab="ship" class="sh-tab"><span class="k">T</span>SHIPPING</button>
-    <button role="tab" data-tab="heat" class="ht-tab"><span class="k">H</span>ISI HARİTASI</button>
     <button role="tab" data-tab="news" class="nw-tab"><span class="k">N</span>HABER</button>
     <button class="mon" type="button" aria-pressed="false" title="Rotates through the tabs every 15 seconds">▶ MONITOR<i></i></button>
   </nav>
-  <div class="cmdline"><label for="cmd">&lt;GO&gt;</label><input id="cmd" type="text" autocomplete="off" spellcheck="false" placeholder="Type a function and press Enter: BTMM, WB, OIS, WCDS, YAS, ECO …   ( / to focus · 0–9, P, T, H, N, K tabs · [ ] functions · M monitor )" aria-label="Command line"></div>
+  <div class="cmdline"><label for="cmd">&lt;GO&gt;</label><input id="cmd" type="text" autocomplete="off" spellcheck="false" placeholder="Type a function and press Enter: BTMM, WB, OIS, WCDS, YAS, ECO …   ( / to focus · 0–9, P, T, N tabs · [ ] functions · M monitor )" aria-label="Command line"></div>
   <div class="al-strip" data-draw="al-strip" aria-live="polite"></div>
 
   <!-- 0 MARKETS -->
@@ -318,9 +315,9 @@ ul.soon li::marker { color: var(--am); }
 <div style="margin-top:4px"><div class="pn"><h2><span class="n">IMAP 4</span>BIST 30 constituents<span class="s">price returns in TRY · multiples · weight in BIST 30 market cap</span></h2><div class="bd"><div class="tw"><table class="tb sticky"><thead><tr><th>Stock</th><th>Sector</th><th class="r">Last</th><th class="r">1W</th><th class="r">1M</th><th class="r">YTD</th><th class="r">P/E</th><th class="r">P/B</th><th class="r">Div. yld</th><th class="r">Mkt cap bn</th><th class="r">Weight</th><th>52W range</th><th class="r">From high</th></tr></thead><tbody data-draw="im-table"></tbody></table></div><p class="note">Weights are each stock's share of the 30 members' total market cap, not the official free-float index weights. Returns exclude dividends, so high payers (e.g. FROTO, TOASO) look weaker than their total return.</p></div></div></div>
 </div>
 <div class="fsub" data-fn="BSEC" hidden>
-<div class="g w2" style="margin-top:4px">
+<div style="margin-top:4px">
 <div class="pn"><h2><span class="n">BSEC 1</span>BIST sector indices<span class="s">price return · dashed line: BIST 100</span></h2><div class="bd"><div class="seg" style="margin-bottom:4px"><button data-bsp="1w" aria-pressed="false">1W</button><button data-bsp="1m" aria-pressed="true">1M</button><button data-bsp="ytd" aria-pressed="false">YTD</button></div><div data-draw="bs-bars" aria-label="Sector index returns"></div></div></div>
-<div class="pn"><h2><span class="n">BSEC 2</span>Relative performance<span class="s">vs BIST 100 · sorted by YTD relative</span></h2><div class="bd"><div class="tw"><table class="tb sticky"><thead><tr><th>Index</th><th>Sector</th><th class="r">Last</th><th class="r">1W</th><th class="r">1M</th><th class="r">YTD</th><th class="r">Rel 1W</th><th class="r">Rel 1M</th><th class="r">Rel YTD</th><th>52W range</th><th class="r">From high</th></tr></thead><tbody data-draw="bs-table"></tbody></table></div><p class="note">Sector index closes from TradingView and Yahoo Finance via Borsa. Relative = (1 + sector return) ÷ (1 + BIST 100 return) − 1. The leasing &amp; factoring index (XFINK) is left out because its history in the source shows a structural break.</p></div></div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">BSEC 2</span>Relative performance<span class="s">vs BIST 100 · sorted by YTD relative</span></h2><div class="bd"><div class="tw"><table class="tb sticky"><thead><tr><th>Index</th><th>Sector</th><th class="r">Last</th><th class="r">1W</th><th class="r">1M</th><th class="r">YTD</th><th class="r">Rel 1W</th><th class="r">Rel 1M</th><th class="r">Rel YTD</th><th>52W range</th><th class="r">From high</th></tr></thead><tbody data-draw="bs-table"></tbody></table></div><p class="note">Sector index closes from TradingView and Yahoo Finance via Borsa. Relative = (1 + sector return) ÷ (1 + BIST 100 return) − 1. The leasing &amp; factoring index (XFINK) is left out because its history in the source shows a structural break.</p></div></div>
 </div>
 </div>
 <div class="fsub" data-fn="EQS" hidden>
@@ -332,18 +329,26 @@ ul.soon li::marker { color: var(--am); }
   
 </div>
 <div class="fsub" data-fn="TECH" hidden>
-
-    <div class="g w2">
-      <div class="pn"><h2><span class="n">7.1</span>BIST 100 candlesticks<span class="s">daily · 1 month · SMA20 / EMA50</span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ch-candle" aria-label="BIST 100 candlesticks"></div></div></div>
-      <div class="pn"><h2><span class="n">7.2</span>RSI gauges<span class="s">14-day · below 30 oversold, above 70 overbought</span></h2><div class="bd"><div class="gauges" data-draw="gauges"></div></div></div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">TECH 1</span>Technical dashboard<span class="s" data-draw="tc-sub">—</span></h2><div class="bd"><div class="nw-bar" data-draw="tc-ctl"></div>
+<div class="kv" style="margin:2px 0 6px">
+      <div><div class="l">ADVANCERS / DECLINERS</div><div class="v" data-draw="tc-k-adv">—</div><div class="c" data-draw="tc-k-adv-c">—</div></div>
+      <div><div class="l">ABOVE SMA50</div><div class="v" data-draw="tc-k-ma">—</div><div class="c" data-draw="tc-k-ma-c">—</div></div>
+      <div><div class="l">GOLDEN-CROSS REGIME</div><div class="v" data-draw="tc-k-gc">—</div><div class="c" data-draw="tc-k-gc-c">—</div></div>
+      <div><div class="l">NEAR 52W HIGH / LOW</div><div class="v" data-draw="tc-k-hl">—</div><div class="c" data-draw="tc-k-hl-c">—</div></div>
+      <div><div class="l">TREND STRENGTH</div><div class="v" data-draw="tc-k-adx">—</div><div class="c" data-draw="tc-k-adx-c">—</div></div>
+      <div><div class="l">AVERAGE RATING</div><div class="v" data-draw="tc-k-rt">—</div><div class="c" data-draw="tc-k-rt-c">—</div></div>
     </div>
-    <div class="pn" style="margin-top:4px"><h2><span class="n">7.3</span>Technical scan<span class="s">daily · moving averages and MACD</span></h2>
-      <div class="bd"><div class="tw"><table class="tb"><thead><tr><th>Ticker</th><th class="r">Last</th><th>RSI</th><th class="r">RSI</th><th class="r">vs SMA20</th><th class="r">vs EMA50</th><th class="r">MACD hist.</th><th>Signal</th></tr></thead><tbody data-draw="t-teknik"></tbody></table></div></div></div>
-    <div class="g w2" style="margin-top:4px">
-      <div class="pn"><h2><span class="n">7.4</span>Top gainers<span class="s">BIST 100 · above 3%</span></h2><div class="bd"><div class="tt-chart" style="min-height:260px" data-draw="ch-gainers" aria-label="Top gainers"></div></div></div>
-      <div class="pn"><h2><span class="n">7.5</span>Top losers<span class="s">BIST 100 · more than 3% down</span></h2><div class="bd"><div class="tw"><table class="tb"><thead><tr><th>Stock</th><th class="r">Close</th><th class="r">Change</th><th class="r">Volume (mn)</th></tr></thead><tbody data-draw="t-losers"></tbody></table></div><div data-draw="t-losers-bos"></div></div></div>
-    </div>
-  
+<div class="ht-grid" data-draw="tc-grid" aria-label="Technical heatmap"></div><div class="ht-legend" data-draw="tc-leg"></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">TECH 2</span>Rating distribution<span class="s">number of stocks per technical rating</span></h2><div class="bd"><div data-draw="tc-dist" aria-label="Rating distribution"></div></div></div>
+<div class="pn"><h2><span class="n">TECH 3</span>Market breadth<span class="s">share of stocks meeting each condition · line: 50%</span></h2><div class="bd"><div data-draw="tc-breadth" aria-label="Market breadth"></div></div></div>
+</div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">TECH 4</span>Technical screener<span class="s">click a column header to sort · screen and search above apply</span></h2><div class="bd"><div class="tw" style="max-height:620px;overflow:auto" data-draw="tc-tbl"></div></div></div>
+<div class="g w2" style="margin-top:4px">
+<div class="pn"><h2><span class="n">TECH 5</span>BIST 100 index<span class="s">daily candles · 1 month · SMA20 / EMA50</span></h2><div class="bd"><div class="tt-chart" style="min-height:320px" data-draw="ch-candle" aria-label="BIST 100 candlesticks"></div></div></div>
+<div class="pn"><h2><span class="n">TECH 6</span>Today's big movers<span class="s">BIST 100 · moves above 3% · intraday, every 30 min</span></h2><div class="bd"><div class="tt-chart" style="min-height:200px" data-draw="ch-gainers" aria-label="Top gainers"></div><div class="tw" style="margin-top:6px"><table class="tb"><thead><tr><th>Decliner</th><th class="r">Close</th><th class="r">Change</th><th class="r">Volume (mn)</th></tr></thead><tbody data-draw="t-losers"></tbody></table></div><div data-draw="t-losers-bos"></div></div></div>
+</div>
+<p class="note" style="margin-top:4px">Indicators are computed in the morning update from end-of-day bars (Borsa: borsapy for BIST, Yahoo Finance for US): about three months of daily OHLCV plus one year of weekly bars, with the same formulas for both markets. SMA20/50 are daily simple averages; SMA200 uses 40 weekly closes (≈200 sessions). MACD(12,26,9) is shown as MACD − signal, with ↑/↓ marking a signal-line cross in the last 5 sessions. RSI(14), ADX/±DI(14) and ATR(14) use Wilder smoothing; Stochastic is the slow 14,3,3; CCI(20); Bollinger %B and band width use 20 days and 2σ; volume × compares the last session with its 20-day average; 52W position = where the price sits between the 52-week low (0%) and high (100%). <b>Rating</b> (−1…+1) = ⅔ trend group (price vs SMA20/50/200, SMA50 vs SMA200, MACD vs signal, +DI vs −DI when ADX ≥ 20) + ⅓ oscillator group (RSI below 30 / above 70, Stochastic turning in its 20/80 zones, CCI beyond ±100, read as mean-reversion signals); ≥ 0.5 strong bullish, ≥ 0.15 bullish, ≤ −0.15 bearish, ≤ −0.5 strong bearish. Trend: price &gt; SMA20 &gt; SMA50 &gt; SMA200 = strong up, price &gt; SMA50 &gt; SMA200 = up (mirror for down), otherwise range. A summary of indicators, not investment advice.</p>
 </div>
   </section>
   <!-- 2 FIXED INCOME -->
@@ -962,37 +967,6 @@ ul.soon li::marker { color: var(--am); }
 <p class="note">Harita VesselFinder'ın ücretsiz gömme aracıdır (kıyı AIS kapsamı). Görünmüyorsa tarayıcı eklentisi üçüncü taraf içeriği engelliyor olabilir.</p></div></div>
 </div>
 <p class="note" style="margin-top:4px">Kaynak: IMF PortWatch (sayfa açılınca tarayıcıdan canlı çekilir), VesselFinder, TCMB EVDS.</p>
-  </section>
-
-  <section class="page" id="heat" hidden>
-<div class="fnbar" role="tablist"><button data-fn="BIST" aria-selected="true"><b>BIST</b>BIST 100</button><button data-fn="NDX" aria-selected="false"><b>NDX</b>Nasdaq-100</button></div>
-<div class="fsub" data-fn="BIST">
-<div class="kv" style="margin-top:4px">
-      <div><div class="l">HİSSE</div><div class="v" data-draw="hb-k-n">—</div><div class="c" data-draw="hb-k-n-c">—</div></div>
-      <div><div class="l">POZİTİF / NEGATİF</div><div class="v" data-draw="hb-k-pos">—</div><div class="c" data-draw="hb-k-pos-c">—</div></div>
-      <div><div class="l">ORTALAMA RSI</div><div class="v" data-draw="hb-k-rsi">—</div><div class="c" data-draw="hb-k-rsi-c">—</div></div>
-      <div><div class="l">20G ÜSTÜNDE</div><div class="v" data-draw="hb-k-a20">—</div><div class="c" data-draw="hb-k-a20-c">—</div></div>
-      <div><div class="l">AŞIRI SATIM</div><div class="v up" data-draw="hb-k-os">—</div><div class="c" data-draw="hb-k-os-c">—</div></div>
-      <div><div class="l">AŞIRI ALIM</div><div class="v dn" data-draw="hb-k-ob">—</div><div class="c" data-draw="hb-k-ob-c">—</div></div>
-    </div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">BIST 1</span>BIST 100 teknik ısı haritası<span class="s">son kapanış · renk: skor ya da 1G/5G değişim · üzerine gel: ayrıntı</span></h2><div class="bd"><div class="nw-bar" data-draw="hb-ctl"></div><div class="ht-grid" data-draw="hb-grid" aria-label="BIST 100 ısı haritası"></div>
-<div class="ht-legend" data-draw="hb-leg"></div></div></div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">BIST 2</span>Ayrıntılı tablo<span class="s">sıralama ve filtre yukarıdaki düğmelerle</span></h2><div class="bd"><div class="tw" style="max-height:560px;overflow:auto"><table class="tb sticky"><thead><tr><th>Kod</th><th>Şirket</th><th class="r">Fiyat</th><th class="r">1G</th><th class="r">5G</th><th class="r">1A</th><th class="r">RSI(14)</th><th class="r">20G farkı</th><th class="r">50G farkı</th><th class="r">MACD hist.</th><th>Trend</th><th class="r">Skor</th></tr></thead><tbody data-draw="hb-tbl"></tbody></table></div></div></div>
-</div>
-<div class="fsub" data-fn="NDX" hidden>
-<div class="kv" style="margin-top:4px">
-      <div><div class="l">HİSSE</div><div class="v" data-draw="hn-k-n">—</div><div class="c" data-draw="hn-k-n-c">—</div></div>
-      <div><div class="l">POZİTİF / NEGATİF</div><div class="v" data-draw="hn-k-pos">—</div><div class="c" data-draw="hn-k-pos-c">—</div></div>
-      <div><div class="l">ORTALAMA RSI</div><div class="v" data-draw="hn-k-rsi">—</div><div class="c" data-draw="hn-k-rsi-c">—</div></div>
-      <div><div class="l">20G ÜSTÜNDE</div><div class="v" data-draw="hn-k-a20">—</div><div class="c" data-draw="hn-k-a20-c">—</div></div>
-      <div><div class="l">AŞIRI SATIM</div><div class="v up" data-draw="hn-k-os">—</div><div class="c" data-draw="hn-k-os-c">—</div></div>
-      <div><div class="l">AŞIRI ALIM</div><div class="v dn" data-draw="hn-k-ob">—</div><div class="c" data-draw="hn-k-ob-c">—</div></div>
-    </div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">NDX 1</span>Nasdaq-100 teknik ısı haritası<span class="s">son kapanış · renk: skor ya da 1G/5G değişim · üzerine gel: ayrıntı</span></h2><div class="bd"><div class="nw-bar" data-draw="hn-ctl"></div><div class="ht-grid" data-draw="hn-grid" aria-label="Nasdaq-100 ısı haritası"></div>
-<div class="ht-legend" data-draw="hn-leg"></div></div></div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">NDX 2</span>Ayrıntılı tablo<span class="s">sıralama ve filtre yukarıdaki düğmelerle</span></h2><div class="bd"><div class="tw" style="max-height:560px;overflow:auto"><table class="tb sticky"><thead><tr><th>Kod</th><th>Şirket</th><th class="r">Fiyat</th><th class="r">1G</th><th class="r">5G</th><th class="r">1A</th><th class="r">RSI(14)</th><th class="r">20G farkı</th><th class="r">50G farkı</th><th class="r">MACD hist.</th><th>Trend</th><th class="r">Skor</th></tr></thead><tbody data-draw="hn-tbl"></tbody></table></div></div></div>
-</div>
-<p class="note" style="margin-top:4px">Skor −4…+4: fiyat 20 ve 50 günlük basit ortalamanın üstünde/altında (±1, ±1), MACD(12,26,9) histogramı pozitif/negatif (±1), RSI(14) ≥ 55 / ≤ 45 (±1). Trend: fiyat &gt; 20G &gt; 50G ise yükseliş, tersi düşüş, diğerleri yatay. Göstergeler iki piyasada da aynı yöntemle, son ~3 ayın (≈60 işlem günü) günlük kapanışlarından hesaplanır (Borsa MCP; BIST: borsapy, ABD: Yahoo Finance). Bir momentum özetidir; al-sat önerisi değildir.</p>
   </section>
 
   <section class="page" id="news" hidden>
