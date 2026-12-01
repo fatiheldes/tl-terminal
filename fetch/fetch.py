@@ -370,15 +370,23 @@ async def heatmap(client, name, code, market):
     # technical output had a flat MACD signal for US stocks and a constant "yatay" trend for BIST.
     start = iso(TODAY - dt.timedelta(days=150))
 
+    why = []
+
     async def closes(batch):
-        t = await call(client, 'get_historical_data', {'symbol': batch, 'market': market, 'start_date': start, 'end_date': iso(TODAY)})
+        try:
+            t = await call(client, 'get_historical_data', {'symbol': batch, 'market': market, 'start_date': start, 'end_date': iso(TODAY)})
+        except Exception as e:  # noqa: BLE001
+            why.append(str(e)[:120])
+            raise
         head, rows = tsv_block(t)
         res = {}
         if not head or 'data' not in head:
+            why.append('no data table: ' + t[:200].replace('\n', ' | '))
             return res
         for r in rows:
             rec = dict(zip(head, r))
             if rec.get('bar_interval', 'daily') not in ('', 'daily', '1d'):
+                why.append('bar_interval=' + rec.get('bar_interval', ''))
                 continue  # resampled (weekly) answers are useless here
             try:
                 bars = sorted(((str(b['date'])[:10], float(b['close'])) for b in json.loads(rec['data']) if b.get('close') is not None))
@@ -404,7 +412,7 @@ async def heatmap(client, name, code, market):
         ind = indicators(c)
         out.append([sym, names.get(sym, '')] + [n4(ind[k]) for k in ('price', 'chg1d', 'chg5d', 'chg1m', 'rsi', 'macd', 'macd_signal', 'macd_hist', 'ma20', 'ma50')] + [ind['trend']])
     if len(out) < len(syms) * 0.6:
-        keep(name, f'daily closes for only {len(out)}/{len(syms)} symbols')
+        keep(name, f'daily closes for only {len(out)}/{len(syms)} symbols; ' + ' / '.join(sorted(set(why))[:3]))
         return
     text = ('## metadata\nsource: Borsa MCP get_historical_data (daily closes); indicators computed in fetch/fetch.py\n'
             f'updated: {NOW.strftime("%Y-%m-%d %H:%M")} Istanbul\n## data\n```tsv\n'
