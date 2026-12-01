@@ -40,7 +40,6 @@ Dosyadaki `market:` ve `symbols:` satırları çağrının kendisidir. Çıktıy
 | `gq1.txt` | us | ^IRX, ^FVX, ^TNX, ^TYX, TLT, IEF, SHY, EMB, EMLC, HYG |
 | `gq2.txt` | us | LQD, BWX, BNDX, TIP, AGG, IGOV, JNK, VWOB, DX-Y.NYB, ^VIX |
 | `gq3.txt` | us | 2YY=F, ZT=F, ZN=F, ZB=F, TUR, CEW |
-| `kq.txt` | bist | FENER, GSRAY, BJKAS, TSPOR |
 | `pmq1.txt` | us | BX, KKR, APO, ARES, CG, TPG, BAM, OWL, III.L, PGHN.SW |
 | `pmq2.txt` | us | ARCC, OBDC, BXSL, FSK, MAIN, HTGC, GBDC, PSEC, BIZD, PSP |
 | `pmq3.txt` | us | VNQ, REET, IGF, IPO, ARKK, PAVE, VNQI, SRVR |
@@ -53,7 +52,6 @@ Dosyadaki `market:` ve `symbols:` satırları çağrının kendisidir. Çıktıy
 | `wiq1.txt` | us | ^GSPC, ^IXIC, ^DJI, ^RUT, ^GSPTSE, ^BVSP, ^MXX, XU100.IS |
 | `wiq2.txt` | us | ^STOXX50E, ^GDAXI, ^FTSE, ^FCHI, ^IBEX, FTSEMIB.MI, ^AEX, ^SSMI |
 | `wiq3.txt` | us | ^N225, ^HSI, 000001.SS, ^KS11, ^TWII, ^BSESN, ^AXJO, ^JKSE |
-| `kq.txt` | bist | FENER, GSRAY, BJKAS, TSPOR |
 | `bist_quotes.txt` | bist | THYAO, GARAN, AKBNK, YKBNK, ISCTR, ASELS, KCHOL, BIMAS, TUPRS, SISE |
 
 ## 2. Borsa MCP: diğerleri
@@ -63,7 +61,7 @@ Dosyadaki `market:` ve `symbols:` satırları çağrının kendisidir. Çıktıy
 - Günlük geçmiş serileri (`usd.txt` USD fx, `gold_hist.txt` gram-altin fx, `xu100_daily.txt` XU100 bist): `get_historical_data` period=5d ile son günleri al; dosyada olmayan tarihleri satır olarak ekle, aynı tarih varsa satırı değiştir, `data_points:` sayısını ve `timestamp:` satırını güncelle. `xu100_hist.txt` haftalık barlardır: son haftanın kapanışını güncelle.
 - `cal_this.txt` / `cal_next.txt` / `cal_global.txt`: `get_economic_calendar` (TR this_week, TR next_week, global this_week). Dosyanın sonundaki `period:` satırını koru.
 - Getiri tabloları (`etr*`, `wir*`, `b30r*`, `bsa*`, `pmr*`): `compare_assets`; pencere ve varlıklar dosyanın `window:` ve `resolved:` satırlarındadır. Pencereyi bugüne kaydır (1w=7 gün, 1m=1 ay, 3m, ytd=yılbaşı, 1y). Zaman kalmazsa bunları atla.
-- `fq*` / `fd*` / `fmm` / `fdebt` (TEFAS) ve `*_h*`, `cmh*`, `fxh*`, `spxd`, `volh`, `us_yh`, `bist_hist`, `tech`, `kh1m`, `kh1y`, `cmc_*`, `futs*`: önceki biçimi birebir koruyabiliyorsan güncelle, emin değilsen dokunma.
+- `fq*` / `fd*` / `fmm` / `fdebt` (TEFAS) ve `*_h*`, `cmh*`, `fxh*`, `spxd`, `volh`, `us_yh`, `bist_hist`, `tech`, `cmc_*`, `futs*`: önceki biçimi birebir koruyabiliyorsan güncelle, emin değilsen dokunma.
 - `news`, `wgb`, `cds`, `ratings`, `tr_ratings`: web kaynaklı elle derlenmiş dosyalar; güncelleme turunda dokunma.
 
 ## 3. EVDS MCP (`get_series_data`, full_data=true)

@@ -560,7 +560,6 @@ async def run(morning):
               ['ARCC', 'OBDC', 'BXSL', 'FSK', 'MAIN', 'HTGC', 'GBDC', 'PSEC', 'BIZD', 'PSP'],
               ['VNQ', 'REET', 'IGF', 'IPO', 'ARKK', 'PAVE', 'VNQI', 'SRVR']]
         PMT = ['ISGYO', 'TRGYO', 'ZRGYO', 'OZKGY', 'ISGSY', 'GOZDE', 'HDFGS', 'VERTU', 'KLGYO', 'SNGYO']
-        CLUBS = ['FENER', 'GSRAY', 'BJKAS', 'TSPOR']
         SHIP = ['BDRY', 'BWET', 'ZIM', 'MATX', 'DAC', 'SBLK', 'FRO']
         win = {'1w': d(7), '1m': minus_months(t0, 1), '3m': minus_months(t0, 3), 'ytd': dt.date(y - 1, 12, 31),
                '1y': minus_months(t0, 12)}
@@ -608,7 +607,6 @@ async def run(morning):
             *[Q(f'bsq{i + 1}', g, 'bist') for i, g in enumerate(SS)],
             *[Q(f'pmq{i + 1}', g) for i, g in enumerate(PM)],
             Q('pmqt', PMT, 'bist'),
-            Q('kq', CLUBS, 'bist'), H('kh1m', CLUBS, 'bist', '1mo', **SH),
             Q('nav_q', SHIP),
             H('us_yh', ['^IRX', '^FVX', '^TNX', '^TYX'], 'us', '6mo', **SH),
         ]
@@ -624,7 +622,6 @@ async def run(morning):
                 *[bsa(c, f'bsa{i + 1}_{w}', g, win[w]) for i, g in enumerate(SS) for w in ('1w', '1m', 'ytd')],
                 *[CA(f'pmr{i + 1}_{w}', g, w) for i, g in enumerate(PM) for w in ('1m', 'ytd', '1y')],
                 *[CA(f'pmrt_{w}', PMT, w, usd=False) for w in ('1m', 'ytd')],
-                H('kh1y', CLUBS + ['XU100'], 'bist', '1y', **SH),
                 H('nav_h', SHIP, 'us', '1y', **SH),
                 H('etf_h', ['TLT', 'IEF', 'SHY', 'AGG', 'TIP', 'LQD', 'HYG', 'EMB', 'EMLC', 'BWX'], 'us', '6mo', **SH),
                 H('etf_h2', ['JNK', 'IGOV', 'BNDX', 'VWOB', 'CEW', 'TUR'], 'us', '6mo', **SH),

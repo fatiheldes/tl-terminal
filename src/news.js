@@ -16,7 +16,7 @@
   // prices for tickers the page already has (BIST 30, main BIST quotes, real estate, clubs, gainers/losers)
   const priceMap = () => {
     const m = {};
-    ['b30q1', 'b30q2', 'b30q3', 'bist_quotes', 'pmqt', 'kq'].forEach((id) => rows(id).forEach((r) => { if (r.symbol && typeof r.current_price === 'number') m[r.symbol] = { px: r.current_price }; }));
+    ['b30q1', 'b30q2', 'b30q3', 'bist_quotes', 'pmqt'].forEach((id) => rows(id).forEach((r) => { if (r.symbol && typeof r.current_price === 'number') m[r.symbol] = { px: r.current_price }; }));
     ['gainers', 'losers'].forEach((id) => rows(id).forEach((r) => { if (r.symbol && typeof r.close === 'number') m[r.symbol] = Object.assign(m[r.symbol] || {}, { px: r.close, ch: r.change }); }));
     return m;
   };
