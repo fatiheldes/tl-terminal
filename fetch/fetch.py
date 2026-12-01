@@ -220,9 +220,10 @@ async def evds(client, name, codes, start, kind, freq=None):
         return None
     idx = {h: i for i, h in enumerate(head)}
     missing = [c for c in codes if c not in idx]
-    if missing:
-        keep(name, 'series missing from answer: ' + ', '.join(missing))
+    if len(missing) == len(codes):
+        keep(name, 'no requested series in answer')
         return None
+    oldv = old_table(name) if missing else {}
     cols = ['Tarih'] + (['YEARWEEK'] if kind == 'w' else []) + [c.replace('.', '_') for c in codes]
     out, seen = [], set()
     for r in rows:
@@ -238,6 +239,9 @@ async def evds(client, name, codes, start, kind, freq=None):
         seen.add(label)
         vals = []
         for c in codes:
+            if c in missing:  # series the server did not return: carry the previous file's value for this date
+                vals.append(oldv.get(label, {}).get(c.replace('.', '_'), ''))
+                continue
             v = r[idx[c]].strip() if idx[c] < len(r) else ''
             vals.append('' if v.lower() in ('nan', 'none', 'null', '') else v)
         if kind in ('m', 'q', 'a') and not any(vals):
@@ -251,8 +255,20 @@ async def evds(client, name, codes, start, kind, freq=None):
             + '| ' + ' | '.join(cols) + ' |\n'
             + '| ' + ' | '.join(['---'] * len(cols)) + ' |\n'
             + '\n'.join(out) + f'\n\n({len(out)} satır.)\n')
-    save(name, text)
+    save(name, text, ('kept old values for ' + ', '.join(missing)) if missing else '')
     return text
+
+
+def old_table(name):
+    p = DATA / f'{name}.txt'
+    if not p.exists():
+        return {}
+    lines = [l for l in p.read_text(encoding='utf-8').split('\n') if l.startswith('|')]
+    if len(lines) < 3:
+        return {}
+    cells = lambda l: [x.strip() for x in l.strip().strip('|').split('|')]  # noqa: E731
+    head = cells(lines[0])
+    return {r[0]: dict(zip(head, r)) for r in map(cells, lines[2:])}
 
 
 def trb_maturity(code):
@@ -336,6 +352,9 @@ async def heatmap(client, name, code, market):
         keep(name, str(e))
         return
     comps = components(t)
+    if len(comps) < 20:  # fall back to the universe already in the file
+        head, rows = tsv_block((DATA / f'{name}.txt').read_text(encoding='utf-8'))
+        comps = [(r[0], r[1]) for r in rows or [] if len(r) > 1]
     if len(comps) < 20:
         keep(name, f'only {len(comps)} components parsed: ' + t[:200])
         return

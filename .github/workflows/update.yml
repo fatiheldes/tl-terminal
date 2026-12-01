@@ -45,9 +45,14 @@ jobs:
             while ((m = re.exec(h))) { i++; try { new Function(m[1]); } catch (e) { bad++; console.log("script", i, e.message); } }
             if (bad) process.exit(1); console.log(i, "scripts OK");'
       - name: Show changes
-        run: |
-          git diff --stat | tail -5
-          for f in rates bills reserves eco_cpi eco_gdp ggdp2 heat_bist; do echo "== $f"; git diff -U0 data/$f.txt | grep '^[-+]' | grep -v '^[-+][-+]' | head -6; done
+        run: git diff --stat | tail -3
+      - name: Keep fetched data (dry runs)
+        if: ${{ inputs.dry_run }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: data
+          path: data/
+          retention-days: 2
       - name: Commit and push
         if: ${{ !inputs.dry_run }}
         run: |
