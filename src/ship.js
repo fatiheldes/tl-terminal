@@ -162,10 +162,11 @@
   dash.draw('sh-ais', (el) => {
     if (el.offsetParent === null || el.dataset.area === area) return;
     el.dataset.area = area; const a = AREAS[area];
-    // the map page itself (what VesselFinder's aismap.js would document.write), embedded directly: no third-party script in a srcdoc frame
-    const src = `https://www.vesselfinder.com/aismap?zoom=${a[3]}&lat=${a[1]}&lon=${a[2]}&width=100%25&height=560&names=${a[3] >= 10}&mmsi=0&track=false&fleet=false&fleet_name=false&fleet_hide_old_positions=false&clicktoact=false&store_pos=true&ra=`;
-    const f = document.createElement('iframe'); f.title = 'Canlı AIS gemi haritası · ' + a[0]; f.loading = 'lazy'; f.src = src; f.referrerPolicy = 'origin'; f.style.cssText = 'width:100%;height:560px;border:0;display:block;background:#0a0a0a';
-    const ln = document.createElement('a'); ln.href = `https://www.vesselfinder.com/?p=${a[1]},${a[2]},${a[3]}`.replace('?p=', '#map/').replace(/,/g, '/'); ln.target = '_blank'; ln.rel = 'noopener'; ln.className = 'note'; ln.textContent = 'Harita görünmüyorsa VesselFinder\'da aç ↗';
+    // the map page itself, built the way VesselFinder's aismap.js builds it; ra must be the embedding page's URL (in a srcdoc frame it was about:srcdoc and the map was refused)
+    const ra = /^file:/.test(location.href) ? 'testingonly' : encodeURIComponent(location.href.split('#')[0]);
+    const src = `https://www.vesselfinder.com/aismap?zoom=${a[3]}&lat=${a[1]}&lon=${a[2]}&width=100%25&height=560&names=${a[3] >= 10}&track=false&fleet=false&fleet_name=false&fleet_hide_old_positions=false&clicktoact=false&store_pos=true&ra=${ra}`;
+    const f = document.createElement('iframe'); f.name = 'vesselfinder'; f.title = 'Canlı AIS gemi haritası · ' + a[0]; f.loading = 'lazy'; f.src = src; f.style.cssText = 'width:100%;height:560px;border:0;display:block;background:#0a0a0a';
+    const ln = document.createElement('a'); ln.href = 'https://www.vesselfinder.com/'; ln.target = '_blank'; ln.rel = 'noopener'; ln.className = 'note'; ln.textContent = 'Harita görünmüyorsa VesselFinder\'da aç ↗';
     el.replaceChildren(f, ln);
   });
 })();
