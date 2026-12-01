@@ -1,4 +1,4 @@
-Bugünün tarihi: 30-11-2026
+Bugünün tarihi: 01-12-2026
 
 | Tarih | YEARWEEK | TP_MKNETHAR_M2 | TP_MKNETHAR_M8 | TP_MKNETHAR_M1 | TP_MKNETHAR_M16 |
 | --- | --- | --- | --- | --- | --- |
