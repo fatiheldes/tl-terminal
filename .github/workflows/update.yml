@@ -1,0 +1,59 @@
+name: Data update
+
+on:
+  schedule:
+    # 09:35, 13:35, 17:35 Istanbul (UTC+3), weekdays. GitHub may start scheduled runs a few minutes late.
+    - cron: '35 6,10,14 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'auto (morning before 12:00 Istanbul), morning or intraday'
+        default: auto
+        type: choice
+        options: [auto, morning, intraday]
+      dry_run:
+        description: 'Fetch and build but do not push'
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q "fastmcp>=2.10,<3"
+      - name: Fetch data
+        run: python fetch/fetch.py --mode "${{ inputs.mode || 'auto' }}"
+      - name: Build page
+        run: python build.py
+      - name: Check page scripts
+        run: |
+          node -e '
+            const h = require("fs").readFileSync("index.html", "utf8");
+            const re = /<script>([\s\S]*?)<\/script>/g; let m, i = 0, bad = 0;
+            while ((m = re.exec(h))) { i++; try { new Function(m[1]); } catch (e) { bad++; console.log("script", i, e.message); } }
+            if (bad) process.exit(1); console.log(i, "scripts OK");'
+      - name: Show changes
+        run: |
+          git diff --stat | tail -5
+          for f in rates bills reserves eco_cpi eco_gdp ggdp2 heat_bist; do echo "== $f"; git diff -U0 data/$f.txt | grep '^[-+]' | grep -v '^[-+][-+]' | head -6; done
+      - name: Commit and push
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data index.html
+          git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
+          git commit -q -m "Data update $(cat data/asof.txt)"
+          git push
