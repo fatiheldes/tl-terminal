@@ -121,6 +121,7 @@ html, body { margin: 0; background: #000; }
 .nw-bar { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; padding: 2px 0 6px; }
 .nw-bar button { font: inherit; font-size: 11px; background: #161616; color: var(--tx); border: 1px solid var(--ln); border-left: 3px solid var(--c, var(--am)); padding: 2px 8px; cursor: pointer; }
 .nw-bar button[aria-pressed="true"] { background: var(--c, var(--am)); color: #000; }
+.ht-q { font: inherit; font-size: 11px; background: #0d0d0d; color: var(--tx); border: 1px solid var(--ln); padding: 2px 6px; margin-left: 8px; width: 150px; }
 .nw-search { font: inherit; font-size: 11px; background: #0a0a0a; color: var(--tx); border: 1px solid var(--ln); padding: 3px 7px; margin-left: auto; min-width: 240px; }
 .nw-tag { display: inline-block; font-size: 10px; padding: 0 5px; border: 1px solid var(--c, #aaa); color: var(--c, #aaa); white-space: nowrap; }
 .nw-code { color: var(--am); font-weight: 700; white-space: nowrap; }
@@ -1059,9 +1060,9 @@ window.TT_RAW = {"rates": "Bugünün tarihi: 01-12-2026\n\n| Tarih | TP_BISTTLRE
       <div><div class="l">AŞIRI SATIM</div><div class="v up" data-draw="hb-k-os">—</div><div class="c" data-draw="hb-k-os-c">—</div></div>
       <div><div class="l">AŞIRI ALIM</div><div class="v dn" data-draw="hb-k-ob">—</div><div class="c" data-draw="hb-k-ob-c">—</div></div>
     </div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">BIST 1</span>BIST 100 teknik ısı haritası<span class="s">günlük grafik · kutu rengi = momentum skoru · üzerine gel: ayrıntı</span></h2><div class="bd"><div class="nw-bar" data-draw="hb-ctl"></div><div class="ht-grid" data-draw="hb-grid" aria-label="BIST 100 ısı haritası"></div>
-<div class="ht-legend"><span><i style="background:#0f7a35"></i>Güçlü pozitif (+3/+4)</span><span><i style="background:#1f6b3c"></i>Pozitif</span><span><i style="background:#3a3a3a"></i>Nötr</span><span><i style="background:#7a2a2a"></i>Negatif</span><span><i style="background:#c42020"></i>Güçlü negatif (−3/−4)</span><span><i style="background:#222;box-shadow:inset 0 0 0 2px #ffd23c"></i>RSI ≥ 70</span><span><i style="background:#222;box-shadow:inset 0 0 0 2px #3cc8f0"></i>RSI ≤ 30</span></div></div></div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">BIST 2</span>Ayrıntılı tablo<span class="s">sıralama ve filtre yukarıdaki düğmelerle</span></h2><div class="bd"><div class="tw" style="max-height:560px;overflow:auto"><table class="tb sticky"><thead><tr><th>Kod</th><th>Şirket</th><th class="r">Fiyat</th><th class="r">RSI(14)</th><th class="r">20G farkı</th><th class="r">50G farkı</th><th class="r">MACD hist.</th><th>Trend</th><th class="r">Skor</th></tr></thead><tbody data-draw="hb-tbl"></tbody></table></div></div></div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">BIST 1</span>BIST 100 teknik ısı haritası<span class="s">son kapanış · renk: skor ya da 1G/5G değişim · üzerine gel: ayrıntı</span></h2><div class="bd"><div class="nw-bar" data-draw="hb-ctl"></div><div class="ht-grid" data-draw="hb-grid" aria-label="BIST 100 ısı haritası"></div>
+<div class="ht-legend" data-draw="hb-leg"></div></div></div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">BIST 2</span>Ayrıntılı tablo<span class="s">sıralama ve filtre yukarıdaki düğmelerle</span></h2><div class="bd"><div class="tw" style="max-height:560px;overflow:auto"><table class="tb sticky"><thead><tr><th>Kod</th><th>Şirket</th><th class="r">Fiyat</th><th class="r">1G</th><th class="r">5G</th><th class="r">1A</th><th class="r">RSI(14)</th><th class="r">20G farkı</th><th class="r">50G farkı</th><th class="r">MACD hist.</th><th>Trend</th><th class="r">Skor</th></tr></thead><tbody data-draw="hb-tbl"></tbody></table></div></div></div>
 </div>
 <div class="fsub" data-fn="NDX" hidden>
 <div class="kv" style="margin-top:4px">
@@ -1072,11 +1073,11 @@ window.TT_RAW = {"rates": "Bugünün tarihi: 01-12-2026\n\n| Tarih | TP_BISTTLRE
       <div><div class="l">AŞIRI SATIM</div><div class="v up" data-draw="hn-k-os">—</div><div class="c" data-draw="hn-k-os-c">—</div></div>
       <div><div class="l">AŞIRI ALIM</div><div class="v dn" data-draw="hn-k-ob">—</div><div class="c" data-draw="hn-k-ob-c">—</div></div>
     </div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">NDX 1</span>Nasdaq-100 teknik ısı haritası<span class="s">günlük grafik · kutu rengi = momentum skoru · üzerine gel: ayrıntı</span></h2><div class="bd"><div class="nw-bar" data-draw="hn-ctl"></div><div class="ht-grid" data-draw="hn-grid" aria-label="Nasdaq-100 ısı haritası"></div>
-<div class="ht-legend"><span><i style="background:#0f7a35"></i>Güçlü pozitif (+3/+4)</span><span><i style="background:#1f6b3c"></i>Pozitif</span><span><i style="background:#3a3a3a"></i>Nötr</span><span><i style="background:#7a2a2a"></i>Negatif</span><span><i style="background:#c42020"></i>Güçlü negatif (−3/−4)</span><span><i style="background:#222;box-shadow:inset 0 0 0 2px #ffd23c"></i>RSI ≥ 70</span><span><i style="background:#222;box-shadow:inset 0 0 0 2px #3cc8f0"></i>RSI ≤ 30</span></div></div></div>
-<div class="pn" style="margin-top:4px"><h2><span class="n">NDX 2</span>Ayrıntılı tablo<span class="s">sıralama ve filtre yukarıdaki düğmelerle</span></h2><div class="bd"><div class="tw" style="max-height:560px;overflow:auto"><table class="tb sticky"><thead><tr><th>Kod</th><th>Şirket</th><th class="r">Fiyat</th><th class="r">RSI(14)</th><th class="r">20G farkı</th><th class="r">50G farkı</th><th class="r">MACD hist.</th><th>Trend</th><th class="r">Skor</th></tr></thead><tbody data-draw="hn-tbl"></tbody></table></div></div></div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">NDX 1</span>Nasdaq-100 teknik ısı haritası<span class="s">son kapanış · renk: skor ya da 1G/5G değişim · üzerine gel: ayrıntı</span></h2><div class="bd"><div class="nw-bar" data-draw="hn-ctl"></div><div class="ht-grid" data-draw="hn-grid" aria-label="Nasdaq-100 ısı haritası"></div>
+<div class="ht-legend" data-draw="hn-leg"></div></div></div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">NDX 2</span>Ayrıntılı tablo<span class="s">sıralama ve filtre yukarıdaki düğmelerle</span></h2><div class="bd"><div class="tw" style="max-height:560px;overflow:auto"><table class="tb sticky"><thead><tr><th>Kod</th><th>Şirket</th><th class="r">Fiyat</th><th class="r">1G</th><th class="r">5G</th><th class="r">1A</th><th class="r">RSI(14)</th><th class="r">20G farkı</th><th class="r">50G farkı</th><th class="r">MACD hist.</th><th>Trend</th><th class="r">Skor</th></tr></thead><tbody data-draw="hn-tbl"></tbody></table></div></div></div>
 </div>
-<p class="note" style="margin-top:4px">Skor −4…+4: fiyat 20 ve 50 günlük ortalamanın üstünde/altında (±1, ±1), MACD histogramı pozitif/negatif (±1), RSI(14) ≥ 55 / ≤ 45 (±1). Bir momentum özetidir; al-sat önerisi değildir. Veri: Borsa MCP teknik analiz (BIST: İş Yatırım/borsapy, ABD: Yahoo Finance), günlük kapanışlar.</p>
+<p class="note" style="margin-top:4px">Skor −4…+4: fiyat 20 ve 50 günlük basit ortalamanın üstünde/altında (±1, ±1), MACD(12,26,9) histogramı pozitif/negatif (±1), RSI(14) ≥ 55 / ≤ 45 (±1). Trend: fiyat &gt; 20G &gt; 50G ise yükseliş, tersi düşüş, diğerleri yatay. Göstergeler iki piyasada da aynı yöntemle, son ~100 işlem gününün kapanışlarından hesaplanır (Borsa MCP; BIST: borsapy, ABD: Yahoo Finance). Bir momentum özetidir; al-sat önerisi değildir.</p>
   </section>
 
   <section class="page" id="news" hidden>
@@ -5297,7 +5298,7 @@ window.FI = (function () {
 </script>
 <script>// H · ISI HARİTASI: technical heatmap for BIST 100 (data/heat_bist.txt) and Nasdaq-100 (data/heat_ndx.txt).
 // File format (written by the scheduled update from Borsa MCP get_technical_analysis, 1d):
-//   ```tsv  symbol name price rsi macd macd_signal macd_hist ma20 ma50 trend
+//   ```tsv  symbol name price chg1d chg5d chg1m rsi macd macd_signal macd_hist ma20 ma50 trend   (indicators computed by fetch/fetch.py from daily closes)
 // Score is computed here: price vs MA20, price vs MA50, MACD histogram sign, RSI zone → −4…+4. It is a momentum read, not advice.
 (function () {
   const P = window.TTparse;
@@ -5317,24 +5318,27 @@ window.FI = (function () {
     return s;
   }
   const LABEL = (s) => s >= 3 ? 'Güçlü pozitif' : s >= 1 ? 'Pozitif' : s <= -3 ? 'Güçlü negatif' : s <= -1 ? 'Negatif' : 'Nötr';
+  // change colouring: same palette, one step per 1% (1G) or 2.5% (5G)
+  const CSTEP = { d1: ['chg1d', 1], d5: ['chg5d', 2.5] };
+  const bucket = (x, mode) => { if (mode === 'score') return x.score; const [k, st] = CSTEP[mode]; return isN(x[k]) ? Math.round(x[k] / st) : 0; };
   const COLOR = (s) => ({ 4: '#0f7a35', 3: '#159a45', 2: '#1f6b3c', 1: '#244d34', 0: '#3a3a3a', '-1': '#5a2a2a', '-2': '#7a2a2a', '-3': '#a12a2a', '-4': '#c42020' })[String(Math.max(-4, Math.min(4, s)))];
   const prep = (id) => {
     const d = dash.data(id); if (d.status !== 'ok' || !Array.isArray(d.data)) return [];
     return d.data.filter((r) => r.symbol && isN(r.price)).map((r) => {
       const o = Object.assign({}, r); o.score = score(r); o.vs20 = isN(r.ma20) && r.ma20 ? (r.price / r.ma20 - 1) * 100 : null; o.vs50 = isN(r.ma50) && r.ma50 ? (r.price / r.ma50 - 1) * 100 : null;
-      o.trendTr = TREND[String(r.trend || '').toLowerCase()] || (r.trend || '—'); o.zone = isN(r.rsi) ? (r.rsi >= 70 ? 'aşırı alım' : r.rsi <= 30 ? 'aşırı satım' : '') : ''; return o;
+      o.trendTr = TREND[String(r.trend || '').toLowerCase()] || (r.trend || '—'); ['chg1d', 'chg5d', 'chg1m'].forEach((k) => { if (!isN(o[k])) o[k] = null; }); o.zone = isN(r.rsi) ? (r.rsi >= 70 ? 'aşırı alım' : r.rsi <= 30 ? 'aşırı satım' : '') : ''; return o;
     });
   };
-  const meta = (id) => { const t = (window.TT_RAW && window.TT_RAW[id]) || ''; const m = /updated:\s*(.*)/.exec(t); return m ? m[1] : ''; };
-  const state = { heat_bist: { sort: 'score', filter: '' }, heat_ndx: { sort: 'score', filter: '' } };
+  const meta = (id) => { const t = (window.TT_RAW && window.TT_RAW[id]) || ''; const m = /updated:\s*(\d{4})-(\d\d)-(\d\d) (\d\d:\d\d)/.exec(t); return m ? m[3] + '.' + m[2] + ' ' + m[4] : ''; };
+  const state = { heat_bist: { sort: 'score', filter: '', color: 'score', q: '' }, heat_ndx: { sort: 'score', filter: '', color: 'score', q: '' } };
 
   ['heat_bist', 'heat_ndx'].forEach((id) => {
     const k = id === 'heat_bist' ? 'hb' : 'hn';
     const kv = (name, fn) => dash.draw(name, (el) => { const r = prep(id); el.textContent = r.length ? fn(r) : '—'; });
     kv(k + '-k-n', (r) => String(r.length));
-    kv(k + '-k-n-c', () => { const u = meta(id); return 'hisse · ' + (u ? 'güncelleme ' + u : 'günlük grafik'); });
+    kv(k + '-k-n-c', () => { const u = meta(id); return 'hisse · ' + (u ? 'veri ' + u : 'günlük kapanış'); });
     kv(k + '-k-pos', (r) => r.filter((x) => x.score >= 1).length + ' / ' + r.filter((x) => x.score <= -1).length);
-    kv(k + '-k-pos-c', (r) => 'pozitif / negatif · nötr ' + r.filter((x) => x.score === 0).length);
+    kv(k + '-k-pos-c', (r) => { const c = r.filter((x) => isN(x.chg1d)); return 'skor · nötr ' + r.filter((x) => x.score === 0).length + (c.length ? ' · 1G yükselen/düşen ' + c.filter((x) => x.chg1d > 0).length + '/' + c.filter((x) => x.chg1d < 0).length : ''); });
     kv(k + '-k-rsi', (r) => N(d3.mean(r.filter((x) => isN(x.rsi)), (x) => x.rsi), 1));
     kv(k + '-k-rsi-c', (r) => 'ortalama RSI(14) · medyan ' + N(d3.median(r.filter((x) => isN(x.rsi)), (x) => x.rsi), 1));
     kv(k + '-k-os', (r) => String(r.filter((x) => isN(x.rsi) && x.rsi <= 30).length));
@@ -5347,28 +5351,37 @@ window.FI = (function () {
     dash.draw(k + '-ctl', (el) => {
       if (el.childElementCount) return; const st = state[id];
       const mk = (label, key, val) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.dataset.k = key; b.dataset.v = val; b.setAttribute('aria-pressed', String(st[key] === val));
-        b.addEventListener('click', () => { st[key] = val; el.querySelectorAll('button[data-k="' + key + '"]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.v === val))); window.TTredraw(k + '-grid'); window.TTredraw(k + '-tbl'); }); el.appendChild(b); };
+        b.addEventListener('click', () => { st[key] = val; el.querySelectorAll('button[data-k="' + key + '"]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.v === val))); window.TTredraw(k + '-grid'); window.TTredraw(k + '-tbl'); window.TTredraw(k + '-leg'); }); el.appendChild(b); };
       const lab = (t) => { const s = document.createElement('span'); s.className = 'mu'; s.textContent = t; s.style.margin = '0 4px 0 8px'; el.appendChild(s); };
-      lab('Sırala:'); mk('Skor', 'sort', 'score'); mk('RSI', 'sort', 'rsi'); mk('20G farkı', 'sort', 'vs20'); mk('A–Z', 'sort', 'az');
+      lab('Renk:'); mk('Skor', 'color', 'score'); mk('1G %', 'color', 'd1'); mk('5G %', 'color', 'd5');
+      lab('Sırala:'); mk('Skor', 'sort', 'score'); mk('1G', 'sort', 'chg1d'); mk('5G', 'sort', 'chg5d'); mk('RSI', 'sort', 'rsi'); mk('20G farkı', 'sort', 'vs20'); mk('A–Z', 'sort', 'az');
       lab('Göster:'); mk('Tümü', 'filter', ''); mk('Pozitif', 'filter', 'pos'); mk('Negatif', 'filter', 'neg'); mk('Aşırı satım', 'filter', 'os'); mk('Aşırı alım', 'filter', 'ob');
+      const q = document.createElement('input'); q.type = 'search'; q.placeholder = 'ara: kod / şirket'; q.className = 'ht-q'; q.setAttribute('aria-label', 'Hisse ara');
+      q.addEventListener('input', () => { st.q = q.value.trim().toLocaleUpperCase('tr'); window.TTredraw(k + '-grid'); window.TTredraw(k + '-tbl'); }); el.appendChild(q);
+    });
+    dash.draw(k + '-leg', (el) => { const st = state[id]; el.replaceChildren();
+      const items = st.color === 'score' ? [['#0f7a35', 'Güçlü pozitif (+3/+4)'], ['#1f6b3c', 'Pozitif'], ['#3a3a3a', 'Nötr'], ['#7a2a2a', 'Negatif'], ['#c42020', 'Güçlü negatif (−3/−4)']]
+        : (() => { const u = CSTEP[st.color][1]; const f = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + N(Math.abs(v), 1) + '%'; return [['#0f7a35', '≥ ' + f(3.5 * u)], ['#1f6b3c', f(1.5 * u) + ' … ' + f(2.5 * u)], ['#3a3a3a', '±' + N(u / 2, 1) + '%'], ['#7a2a2a', f(-2.5 * u) + ' … ' + f(-1.5 * u)], ['#c42020', '≤ ' + f(-3.5 * u)]]; })();
+      items.concat([['#222', 'RSI ≥ 70', '#ffd23c'], ['#222', 'RSI ≤ 30', '#3cc8f0']]).forEach(([c, t, ring]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = c; if (ring) i.style.boxShadow = 'inset 0 0 0 2px ' + ring; s.append(i, document.createTextNode(t)); el.appendChild(s); });
     });
     const view = () => {
       const st = state[id]; let r = prep(id);
       if (st.filter === 'pos') r = r.filter((x) => x.score >= 1); else if (st.filter === 'neg') r = r.filter((x) => x.score <= -1);
       else if (st.filter === 'os') r = r.filter((x) => isN(x.rsi) && x.rsi <= 30); else if (st.filter === 'ob') r = r.filter((x) => isN(x.rsi) && x.rsi >= 70);
-      const by = { score: (a, b) => b.score - a.score || (b.rsi || 0) - (a.rsi || 0), rsi: (a, b) => (b.rsi || 0) - (a.rsi || 0), vs20: (a, b) => (b.vs20 || -999) - (a.vs20 || -999), az: (a, b) => a.symbol.localeCompare(b.symbol) }[st.sort];
+      if (st.q) r = r.filter((x) => x.symbol.toLocaleUpperCase('tr').includes(st.q) || String(x.name || '').toLocaleUpperCase('tr').includes(st.q));
+      const by = { score: (a, b) => b.score - a.score || (b.rsi || 0) - (a.rsi || 0), rsi: (a, b) => (b.rsi || 0) - (a.rsi || 0), vs20: (a, b) => (isN(b.vs20) ? b.vs20 : -999) - (isN(a.vs20) ? a.vs20 : -999), chg1d: (a, b) => (isN(b.chg1d) ? b.chg1d : -999) - (isN(a.chg1d) ? a.chg1d : -999), chg5d: (a, b) => (isN(b.chg5d) ? b.chg5d : -999) - (isN(a.chg5d) ? a.chg5d : -999), az: (a, b) => a.symbol.localeCompare(b.symbol) }[st.sort];
       return r.sort(by);
     };
     dash.draw(k + '-grid', (el) => {
       el.replaceChildren(); const r = view();
-      if (!prep(id).length) { const p = document.createElement('div'); p.className = 'tt-empty'; p.textContent = 'Isı haritası verisi henüz yok: ilk güncelleme Pazartesi 10:00 görevinde gelecek (data/' + id + '.txt).'; el.appendChild(p); return; }
+      if (!prep(id).length) { const p = document.createElement('div'); p.className = 'tt-empty'; p.textContent = 'Isı haritası verisi henüz yok: her iş günü 09:35 güncellemesinde gelir (data/' + id + '.txt).'; el.appendChild(p); return; }
       if (!r.length) { const p = document.createElement('div'); p.className = 'tt-empty'; p.textContent = 'Bu filtreye uyan hisse yok.'; el.appendChild(p); return; }
       r.forEach((x) => {
-        const t = document.createElement('div'); t.className = 'ht-tile'; t.style.background = COLOR(x.score);
-        t.title = x.symbol + (x.name ? ' · ' + x.name : '') + '\nFiyat ' + N(x.price) + ' · RSI ' + N(x.rsi, 1) + (x.zone ? ' (' + x.zone + ')' : '') + '\n20G ort. farkı ' + PC(x.vs20) + ' · 50G ' + PC(x.vs50) + '\nMACD histogram ' + N(x.macd_hist, 3) + ' · trend ' + x.trendTr + '\nSkor ' + (x.score > 0 ? '+' : '') + x.score + ' · ' + LABEL(x.score);
+        const t = document.createElement('div'); t.className = 'ht-tile'; t.style.background = COLOR(bucket(x, state[id].color));
+        t.title = x.symbol + (x.name ? ' · ' + x.name : '') + '\nFiyat ' + N(x.price) + ' · 1G ' + PC(x.chg1d) + ' · 5G ' + PC(x.chg5d) + ' · 1A ' + PC(x.chg1m) + '\n' + ' · RSI ' + N(x.rsi, 1) + (x.zone ? ' (' + x.zone + ')' : '') + '\n20G ort. farkı ' + PC(x.vs20) + ' · 50G ' + PC(x.vs50) + '\nMACD histogram ' + N(x.macd_hist, 3) + ' · trend ' + x.trendTr + '\nSkor ' + (x.score > 0 ? '+' : '') + x.score + ' · ' + LABEL(x.score);
         const s = document.createElement('b'); s.textContent = x.symbol;
         const v = document.createElement('span'); v.textContent = 'RSI ' + N(x.rsi, 0);
-        const z = document.createElement('i'); z.textContent = PC(x.vs20);
+        const z = document.createElement('i'); const cm = state[id].color; z.textContent = cm === 'd5' ? '5G ' + PC(x.chg5d) : isN(x.chg1d) ? '1G ' + PC(x.chg1d) : PC(x.vs20);
         t.append(s, v, z); if (x.zone) t.classList.add(x.rsi >= 70 ? 'ob' : 'os'); el.appendChild(t);
       });
     });
@@ -5376,6 +5389,7 @@ window.FI = (function () {
       tb.replaceChildren();
       view().forEach((x) => { const tr = tb.insertRow(); const c = (t, cls) => { const td = tr.insertCell(); td.textContent = t; if (cls) td.className = cls; return td; };
         const s = c(x.symbol, 'hi'); s.style.fontWeight = 700; c(x.name || '', 'mu').style.fontSize = '10.5px'; c(N(x.price), 'r yl');
+        ['chg1d', 'chg5d', 'chg1m'].forEach((kk) => { const d = c(PC(x[kk]), 'r'); d.classList.toggle('up', x[kk] > 0); d.classList.toggle('dn', x[kk] < 0); });
         const rs = c(N(x.rsi, 1), 'r'); if (isN(x.rsi)) rs.classList.add(x.rsi >= 70 ? 'dn' : x.rsi <= 30 ? 'up' : 'x');
         const a = c(PC(x.vs20), 'r'); a.classList.toggle('up', x.vs20 > 0); a.classList.toggle('dn', x.vs20 < 0);
         const b = c(PC(x.vs50), 'r'); b.classList.toggle('up', x.vs50 > 0); b.classList.toggle('dn', x.vs50 < 0);

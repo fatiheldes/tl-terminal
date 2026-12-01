@@ -369,42 +369,77 @@ async def heatmap(client, name, code, market):
         return
     names = dict(comps)
     syms = list(dict.fromkeys(s for s, _ in comps))
-    batches = [syms[i:i + 10] for i in range(0, len(syms), 10)]
-    answers = await asyncio.gather(*[call(client, 'get_technical_analysis', {'symbol': b, 'market': market, 'timeframe': '1d'})
-                                     for b in batches], return_exceptions=True)
-    out = []
-    for a in answers:
-        if isinstance(a, Exception):
-            continue
-        head, rows = tsv_block(a)
-        if not head:
-            continue
+    # Indicators are computed here from daily closes, the same way for BIST and Nasdaq: the tool's own
+    # technical output had a flat MACD signal for US stocks and a constant "yatay" trend for BIST.
+    start = iso(TODAY - dt.timedelta(days=150))
+
+    async def closes(batch):
+        t = await call(client, 'get_historical_data', {'symbol': batch, 'market': market, 'start_date': start, 'end_date': iso(TODAY)})
+        head, rows = tsv_block(t)
+        res = {}
+        if not head or 'data' not in head:
+            return res
         for r in rows:
             rec = dict(zip(head, r))
-            flat = {}
-            for k, v in rec.items():
-                if v.strip().startswith('{'):
-                    try:
-                        flat.update(json.loads(v))
-                        continue
-                    except Exception:  # noqa: BLE001
-                        pass
-                flat[k] = v
-            sym = rec.get('symbol', '').strip()
-            if not sym or flat.get('rsi_14') in (None, ''):
+            if rec.get('bar_interval', 'daily') not in ('', 'daily', '1d'):
+                continue  # resampled (weekly) answers are useless here
+            try:
+                bars = sorted(((str(b['date'])[:10], float(b['close'])) for b in json.loads(rec['data']) if b.get('close') is not None))
+            except Exception:  # noqa: BLE001
                 continue
-            ma50 = flat.get('ema_50') if market == 'bist' else flat.get('sma_50', flat.get('ema_50'))
-            out.append([sym, names.get(sym, ''), n4(flat.get('current_price')), n4(flat.get('rsi_14')), n4(flat.get('macd')),
-                        n4(flat.get('macd_signal')), n4(flat.get('macd_histogram')), n4(flat.get('sma_20')), n4(ma50),
-                        str(flat.get('trend', '')).strip()])
+            if bars:
+                res[rec.get('symbol', '').strip()] = [c for _, c in bars]
+        return res
+
+    got = {}
+    for res in await asyncio.gather(*[closes(syms[i:i + 5]) for i in range(0, len(syms), 5)], return_exceptions=True):
+        if isinstance(res, dict):
+            got.update(res)
+    missing = [x for x in syms if len(got.get(x, [])) < 60]
+    for res in await asyncio.gather(*[closes([x]) for x in missing], return_exceptions=True):  # one at a time if a batch came back short
+        if isinstance(res, dict):
+            got.update(res)
+    out = []
+    for sym in syms:
+        c = got.get(sym, [])
+        if len(c) < 60:
+            continue
+        ind = indicators(c)
+        out.append([sym, names.get(sym, '')] + [n4(ind[k]) for k in ('price', 'chg1d', 'chg5d', 'chg1m', 'rsi', 'macd', 'macd_signal', 'macd_hist', 'ma20', 'ma50')] + [ind['trend']])
     if len(out) < len(syms) * 0.6:
-        keep(name, f'technical data for only {len(out)}/{len(syms)} symbols')
+        keep(name, f'daily closes for only {len(out)}/{len(syms)} symbols')
         return
-    text = ('## metadata\nsource: Borsa MCP get_technical_analysis 1d\n'
+    text = ('## metadata\nsource: Borsa MCP get_historical_data (daily closes); indicators computed in fetch/fetch.py\n'
             f'updated: {NOW.strftime("%Y-%m-%d %H:%M")} Istanbul\n## data\n```tsv\n'
-            'symbol\tname\tprice\trsi\tmacd\tmacd_signal\tmacd_hist\tma20\tma50\ttrend\n'
+            'symbol\tname\tprice\tchg1d\tchg5d\tchg1m\trsi\tmacd\tmacd_signal\tmacd_hist\tma20\tma50\ttrend\n'
             + '\n'.join('\t'.join(r) for r in out) + '\n```\n')
-    save(name, text)
+    save(name, text, f'{len(out)}/{len(syms)} symbols')
+
+
+def ema(xs, n):
+    k, e, out = 2 / (n + 1), None, []
+    for x in xs:
+        e = x if e is None else x * k + e * (1 - k)
+        out.append(e)
+    return out
+
+
+def indicators(c):
+    """RSI(14, Wilder), SMA20/50, MACD(12,26,9), 1D/5D/1M % change and a simple MA trend from daily closes."""
+    last = c[-1]
+    g = [max(b - a, 0) for a, b in zip(c, c[1:])]
+    l_ = [max(a - b, 0) for a, b in zip(c, c[1:])]
+    ag, al = sum(g[:14]) / 14, sum(l_[:14]) / 14
+    for x, y in zip(g[14:], l_[14:]):
+        ag, al = (ag * 13 + x) / 14, (al * 13 + y) / 14
+    rsi = 100.0 if al == 0 else 100 - 100 / (1 + ag / al)
+    macd = [a - b for a, b in zip(ema(c, 12), ema(c, 26))]
+    sig = ema(macd, 9)
+    ma20, ma50 = sum(c[-20:]) / 20, sum(c[-50:]) / 50
+    pct = lambda k: (last / c[-1 - k] - 1) * 100 if len(c) > k and c[-1 - k] else None  # noqa: E731
+    trend = 'yükseliş' if last > ma20 > ma50 else 'düşüş' if last < ma20 < ma50 else 'yatay'
+    return {'price': last, 'chg1d': pct(1), 'chg5d': pct(5), 'chg1m': pct(21), 'rsi': rsi, 'macd': macd[-1], 'macd_signal': sig[-1],
+            'macd_hist': macd[-1] - sig[-1], 'ma20': ma20, 'ma50': ma50, 'trend': trend}
 
 
 # ---------------------------------------------------------------- the run
@@ -614,6 +649,11 @@ async def run(morning):
     return True
 
 
+async def run_heat():
+    await asyncio.gather(heatmap(None, 'heat_bist', 'XU100', 'bist'), heatmap(None, 'heat_ndx', 'QQQ', 'us'))
+    return True
+
+
 async def bsa(c, name, syms, s):
     """Sector index closes on the two calendar days ending on window start s (widened back over holidays)."""
     a = s - dt.timedelta(days=1)
@@ -640,12 +680,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--mode', default='auto', choices=['auto', 'morning', 'intraday'])
     ap.add_argument('--dry-run', action='store_true')
+    ap.add_argument('--only', default='', help='heat: rebuild only the heatmaps')
     a = ap.parse_args()
     DRY = a.dry_run
     morning = a.mode == 'morning' or (a.mode == 'auto' and NOW.hour < 12)
     t = time.time()
-    ok = asyncio.run(run(morning))
-    if ok:
+    ok = asyncio.run(run_heat() if a.only == 'heat' else run(morning))
+    if ok and not a.only:
         (DATA / 'asof.txt').write_text(NOW.strftime('%d.%m.%Y %H:%M') + '\n', encoding='utf-8')
     kept = [x for x in LOG if x[1] == 'KEPT']
     print(f'mode={"morning" if morning else "intraday"} dry={DRY} secs={time.time() - t:.0f} '
