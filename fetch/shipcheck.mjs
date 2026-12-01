@@ -17,6 +17,7 @@ const tr = await q('Daily_Ports_Data', { where: `ISO3='TUR' AND date >= DATE '${
 log.push('TR DAILY: ' + (tr.features || []).map((f) => new Date(f.attributes.date).toISOString().slice(5, 10) + ':' + f.attributes.portcalls + '/' + Math.round(f.attributes.export / 1e3) + 'k/' + Math.round(f.attributes.import / 1e3) + 'k').join(' ') + (tr.error ? ' ERR ' + JSON.stringify(tr.error) : ''));
 const bos = await q('Daily_Chokepoints_Data', { where: `portid='chokepoint3' AND date >= DATE '${d0}'`, outFields: 'date,n_total', orderByFields: 'date' });
 log.push('BOSPORUS: ' + (bos.features || []).map((f) => new Date(f.attributes.date).toISOString().slice(5, 10) + ':' + f.attributes.n_total).join(' '));
+for (const u of ['https://www.vesselfinder.com/aismap.js', 'https://www.vesselfinder.com/aismap?zoom=11&lat=41.12&lon=29.06&width=100%25&height=560&names=true']) { try { const r = await fetch(u); const x = await r.text(); log.push('VF ' + r.status + ' ' + u.slice(30, 60) + ' :: ' + x.slice(0, 200).replace(/\s+/g, ' ')); } catch (e) { log.push('VF ERR ' + e.message); } }
 // 3) the page
 const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: 1440, height: 900 } });
 pg.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') log.push('console.' + m.type() + ': ' + m.text().slice(0, 300)); });
