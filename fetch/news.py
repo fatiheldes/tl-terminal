@@ -86,7 +86,7 @@ def gundem(now, per_cat=12, days=3):
 
 
 # ---------------------------------------------------------------- KAP-related headlines
-TYPES = [('Genel kurul', r'genel kurul'), ('Pay işlemi', r'pay alım satım|içeriden'), ('Temettü', r'temett|kâr payı|kar payı'), ('Geri alım', r'geri al'), ('Derecelendirme', r'derecelendirme|rating|not(unu)? (teyit|yükselt|düşür)'),
+TYPES = [('Özel durum', r'özel durum'), ('Genel kurul', r'genel kurul'), ('Pay işlemi', r'pay alım satım|içeriden'), ('Temettü', r'temett|kâr payı|kar payı'), ('Geri alım', r'geri al'), ('Derecelendirme', r'derecelendirme|rating|not(unu)? (teyit|yükselt|düşür)'),
          ('Finansman', r'pay dışında sermaye piyasası|borçlanma aracı|tahvil|bono|sukuk|kira sertifika'), ('Diğer', r'varant|sertifika'),
          ('Sermaye', r'sermaye|bedelsiz|bedelli|pay bölünme'),
          ('Halka arz', r'halka arz'), ('Birleşme', r'birleşme|devral'), ('Yönetim', r'atandı|atama|genel müdür|istifa|yönetim kurulu|ceo'),
@@ -108,7 +108,7 @@ def kind(title):
     return next((k for k, rx in TYPES if re.search(rx, t)), 'Diğer')
 
 
-def kap(now, names, days=5, limit=40):
+def kap(now, names, days=5, limit=60):
     """names: {TICKER: company name}. Keeps headlines that name a known ticker or company."""
     words = {}
     for tk, nm in names.items():
@@ -134,6 +134,8 @@ def kap(now, names, days=5, limit=40):
         if m:
             if re.search(r'\bFON(U)?\b|SERBEST FON|PORTFÖY YÖNETİMİ', m.group(1).upper()) or re.search(r'portföy dağılım|fon ', tr_lower(m.group(3))):
                 continue  # investment-fund reports, not company news
+            if re.search(r'varant|sertifika|kurumsal yönetim|kamuoyu aydınlatma platformu duyurusu', tr_lower(m.group(3))) or 'KAMUOYU AYDINLATMA' in m.group(1).upper():
+                continue  # routine paperwork
             codes = [c.strip() for c in m.group(2).split(',') if c.strip()]
             code = next((c for c in codes if c in names), None) or max(codes, key=len)
             t = m.group(3).strip() + ' · ' + tr_title(m.group(1).strip())
