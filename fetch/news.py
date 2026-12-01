@@ -59,16 +59,17 @@ def gundem(now, per_cat=12, days=3):
         items = []
         try:
             items = [dict(x, source=x['source'] or 'Anadolu Ajansı') for x in rss(f'https://www.aa.com.tr/tr/rss/default?cat={AA[cat]}')]
-            srcs.add('Anadolu Ajansı')
         except Exception:  # noqa: BLE001
             pass
-        if len(items) < 4:
+        items = [x for x in items if (now - x['when']).days < days]
+        if items:
+            srcs.add('Anadolu Ajansı')
+        if len(items) < 6:  # AA's politics feed has gone stale: top up from Google News
             try:
-                items += rss(f'https://news.google.com/rss/headlines/section/topic/{GN[cat]}?hl=tr&gl=TR&ceid=TR:tr')
+                items += [x for x in rss(f'https://news.google.com/rss/headlines/section/topic/{GN[cat]}?hl=tr&gl=TR&ceid=TR:tr') if (now - x['when']).days < days]
                 srcs.add('Google Haberler')
             except Exception:  # noqa: BLE001
                 pass
-        items = [x for x in items if (now - x['when']).days < days]
         seen = set()
         for x in sorted(items, key=lambda x: x['when'], reverse=True):
             k = x['title'].lower()[:60]
@@ -85,15 +86,25 @@ def gundem(now, per_cat=12, days=3):
 
 
 # ---------------------------------------------------------------- KAP-related headlines
-TYPES = [('Temettü', r'temett|kâr payı|kar payı'), ('Geri alım', r'geri al'), ('Sermaye', r'sermaye|bedelsiz|bedelli|pay bölünme'),
+TYPES = [('Temettü', r'temett|kâr payı|kar payı'), ('Geri alım', r'geri al'), ('Derecelendirme', r'derecelendirme|rating|not(unu)? (teyit|yükselt|düşür)'),
+         ('Finansman', r'pay dışında sermaye piyasası|borçlanma aracı|tahvil|bono|sukuk|kira sertifika'), ('Diğer', r'varant|sertifika'),
+         ('Sermaye', r'sermaye|bedelsiz|bedelli|pay bölünme'),
          ('Halka arz', r'halka arz'), ('Birleşme', r'birleşme|devral'), ('Yönetim', r'atandı|atama|genel müdür|istifa|yönetim kurulu|ceo'),
-         ('Finansman', r'borçlanma|tahvil|bono|sukuk|kredi|ihraç'), ('Yeni iş', r'sözleşme|ihale|sipariş|anlaşma|iş aldı|iş birliği|işbirliği'),
+         ('Finansman', r'borçlanma|kredi|ihraç'), ('Yeni iş', r'yeni iş|sözleşme|ihale|sipariş|anlaşma|iş aldı|iş birliği|işbirliği'),
          ('Satış', r'satış|sattı|elden çıkar'), ('Yatırım', r'yatırım|satın al|iştirak|fabrika|kapasite'),
          ('Finansal', r'bilanço|finansal|net kâr|net kar|zarar|gelir|faaliyet')]
 
 
+def tr_lower(s):
+    return s.replace('İ', 'i').replace('I', 'ı').lower()
+
+
+def tr_title(s):
+    return ' '.join((w[0].replace('i', 'İ').replace('ı', 'I').upper() + w[1:]) if w and not w.endswith('.') else w.upper() for w in tr_lower(s).split())
+
+
 def kind(title):
-    t = title.lower()
+    t = tr_lower(title)
     return next((k for k, rx in TYPES if re.search(rx, t)), 'Diğer')
 
 
@@ -107,7 +118,7 @@ def kap(now, names, days=5, limit=40):
         elif w and len(w[0]) >= 6:
             words[w[0]] = tk
     items = []
-    for q in ('KAP açıklaması', "KAP'a bildirdi", 'KAP bildirimi'):
+    for q in ('KAP açıklaması', "KAP'a bildirdi", 'KAP bildirimi', 'Özel Durum Açıklaması', 'İlişkin Bildirim KAP'):
         try:
             items += rss('https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': q + f' when:{days}d', 'hl': 'tr', 'gl': 'TR', 'ceid': 'TR:tr'}))
         except Exception:  # noqa: BLE001
@@ -118,12 +129,19 @@ def kap(now, names, days=5, limit=40):
         k = t.lower()[:70]
         if k in seen or (now - x['when']).days >= days:
             continue
-        up = t.upper()
-        code = next((m for m in re.findall(r'\b[A-ZÇĞİÖŞÜ]{4,6}\b', up) if m in names), None)
-        if not code:
-            code = next((tk for w, tk in words.items() if w in up), None)
-        if not code:
-            continue
+        # relayed KAP feed: "KAP *** COMPANY *** CODE[,CODE] *** Disclosure title" — the code is explicit, any company qualifies
+        m = re.match(r'^KAP\s*\*+\s*(.+?)\s*\*+\s*([A-Z0-9,\s]+?)\s*\*+\s*(.+)$', t)
+        if m:
+            codes = [c.strip() for c in m.group(2).split(',') if c.strip()]
+            code = next((c for c in codes if c in names), None) or max(codes, key=len)
+            t = m.group(3).strip() + ' · ' + tr_title(m.group(1).strip())
+        else:
+            up = t.upper()
+            code = next((c for c in re.findall(r'\b[A-ZÇĞİÖŞÜ]{4,6}\b', up) if c in names), None)
+            if not code:
+                code = next((tk for w, tk in words.items() if w in up), None)
+            if not code:
+                continue
         seen.add(k)
         rows.append([x['when'].strftime('%Y-%m-%d'), x['when'].strftime('%H:%M'), code, kind(t), t, x['source'] or 'Google Haberler', x['url']])
         if len(rows) >= limit:
@@ -139,7 +157,7 @@ def kap(now, names, days=5, limit=40):
 TR_NAMES = {'Fenerbahce': 'Fenerbahçe', 'Besiktas': 'Beşiktaş', 'Basaksehir': 'Başakşehir', 'Istanbul Basaksehir': 'Başakşehir',
             'Goztepe': 'Göztepe', 'Kasimpasa': 'Kasımpaşa', 'Eyupspor': 'Eyüpspor', 'Genclerbirligi': 'Gençlerbirliği',
             'Fatih Karagumruk': 'Karagümrük', 'Karagumruk': 'Karagümrük', 'Caykur Rizespor': 'Rizespor', 'Gaziantep FK': 'Gaziantep FK',
-            'Istanbulspor': 'İstanbulspor', 'Sivasspor': 'Sivasspor', 'Kocaelispor': 'Kocaelispor', 'Amedspor': 'Amedspor'}
+            'Istanbulspor': 'İstanbulspor', 'Amed SFK': 'Amedspor', 'Amed': 'Amedspor', 'Sivasspor': 'Sivasspor', 'Kocaelispor': 'Kocaelispor', 'Amedspor': 'Amedspor'}
 
 
 def lig(now):
