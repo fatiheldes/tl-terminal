@@ -2,15 +2,18 @@ name: Data update
 
 on:
   schedule:
-    # 09:35, 13:35, 17:35 Istanbul (UTC+3), weekdays. GitHub may start scheduled runs a few minutes late.
-    - cron: '35 6,10,14 * * 1-5'
+    # Istanbul = UTC+3, weekdays. GitHub may start scheduled runs a few minutes late.
+    - cron: '35 6 * * 1-5'                                    # 09:35 morning: everything
+    - cron: '35 10,13,14 * * 1-5'                             # 13:35, 16:35, 17:35: everything but the morning-only files (EVDS, TLREF after 16:00)
+    - cron: '5 6-20 * * 1-5'                                  # every :05 from 09:05 to 23:05: quotes + news
+    - cron: '35 7,8,9,11,12,15,16,17,18,19,20 * * 1-5'        # the other :35 slots up to 23:35: quotes + news
   workflow_dispatch:
     inputs:
       mode:
         description: 'auto (morning before 12:00 Istanbul), morning or intraday'
         default: auto
         type: choice
-        options: [auto, morning, intraday]
+        options: [auto, morning, intraday, quick]
       only:
         description: 'heat = rebuild only the heatmaps'
         default: ''
@@ -38,7 +41,9 @@ jobs:
           python-version: '3.12'
       - run: pip install -q "fastmcp>=2.10,<3"
       - name: Fetch data
-        run: python fetch/fetch.py --mode "${{ inputs.mode || 'auto' }}" --only "${{ inputs.only }}"
+        run: python fetch/fetch.py --mode "$MODE" --only "${{ inputs.only }}"
+        env:
+          MODE: ${{ inputs.mode || (github.event.schedule == '35 6 * * 1-5' && 'morning') || (github.event.schedule == '35 10,13,14 * * 1-5' && 'intraday') || (github.event_name == 'schedule' && 'quick') || 'auto' }}
       - name: Build page
         run: python build.py
       - name: Check page scripts

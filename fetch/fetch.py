@@ -32,6 +32,12 @@ MCODES = 'FGHJKMNQUVXZ'
 LOG = []  # (file, status, note)
 DRY = False
 SEM = asyncio.Semaphore(2)
+QUICK = False  # half-hourly runs: market quotes and news only
+# files a quick run refreshes (everything else changes at most daily: EVDS, return windows, long histories)
+QUICK_FILES = {'fx', 'crypto', 'bist', 'bist_quotes', 'gainers', 'losers', 'us_quotes', 'gq1', 'gq2', 'gq3', 'fxq1', 'fxq2', 'futs1', 'futs2',
+               'struct', 'volq1', 'volq2', 'futq', 'futs_spot', 'cmq1', 'cmq2', 'cmc_cl', 'cmc_bz', 'cmc_ng', 'etq1', 'etq2', 'etq3', 'etq4',
+               'wiq1', 'wiq2', 'wiq3', 'b30q1', 'b30q2', 'b30q3', 'bsq1', 'bsq2', 'pmq1', 'pmq2', 'pmq3', 'pmqt', 'nav_q', 'xu100_daily',
+               'usd', 'gold_hist', 'tech', 'cal_this', 'cal_global'}
 RETRY = []  # calls to try once more at the end of the run
 SECOND_PASS = False
 
@@ -127,6 +133,8 @@ def ok_quote(t):
 
 
 async def borsa(client, name, tool, args, check=ok_quote, post=None):
+    if QUICK and name not in QUICK_FILES:
+        return None
     try:
         t = await call(client, tool, args)
     except Exception as e:  # noqa: BLE001
@@ -211,6 +219,8 @@ def parse_evds(t):
 
 
 async def evds(client, name, codes, start, kind, freq=None):
+    if QUICK:
+        return None
     freq = freq or {'d': 'workday', 'w': 'weekly', 'm': 'monthly', 'q': 'quarterly', 'a': 'annual'}[kind]
     args = {'action': 'multi_series', 'series_codes': codes, 'start_date': iso(start), 'end_date': iso(TODAY),
             'frequency': freq, 'limit': 5000, 'decimals': 6}
@@ -460,7 +470,10 @@ async def run(morning):
     d = lambda n: t0 - dt.timedelta(days=n)  # noqa: E731
     c = None  # each call opens its own session
     if True:
-        bills = await refresh_bill_list(c, morning)
+        if QUICK:
+            bills = []
+        else:
+            bills = await refresh_bill_list(c, morning)
 
         # --- critical EVDS first; stop if they fail
         crit = await asyncio.gather(
@@ -468,7 +481,7 @@ async def run(morning):
             evds(c, 'bills', bills, d(120), 'd'),
             evds(c, 'bonds', ['TP.TRT100227T13', 'TP.TRT131027T36', 'TP.TRT150328T24', 'TP.TRT081128T15', 'TP.TRT120929T12',
                               'TP.TRT021030T18', 'TP.TRT160431T35', 'TP.TRT051033T12', 'TP.TRT270934T18'], d(37), 'd'))
-        if not all(crit):
+        if not QUICK and not all(crit):
             await asyncio.sleep(120)
             crit = [x for x in crit if x] + [await f() for n, f in RETRY if n in ('rates', 'bills', 'bonds')]
             RETRY[:] = [(n, f) for n, f in RETRY if n not in ('rates', 'bills', 'bonds')]
@@ -711,18 +724,20 @@ async def bsa(c, name, syms, s):
 def main():
     global DRY
     ap = argparse.ArgumentParser()
-    ap.add_argument('--mode', default='auto', choices=['auto', 'morning', 'intraday'])
+    ap.add_argument('--mode', default='auto', choices=['auto', 'morning', 'intraday', 'quick'])
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--only', default='', help='heat or news: rebuild only those files')
     a = ap.parse_args()
     DRY = a.dry_run
+    global QUICK
+    QUICK = a.mode == 'quick'
     morning = a.mode == 'morning' or (a.mode == 'auto' and NOW.hour < 12)
     t = time.time()
     ok = asyncio.run(run_heat() if a.only == 'heat' else run_news() if a.only == 'news' else run(morning))
     if ok and not a.only:
         (DATA / 'asof.txt').write_text(NOW.strftime('%d.%m.%Y %H:%M') + '\n', encoding='utf-8')
     kept = [x for x in LOG if x[1] == 'KEPT']
-    print(f'mode={"morning" if morning else "intraday"} dry={DRY} secs={time.time() - t:.0f} '
+    print(f'mode={"quick" if QUICK else "morning" if morning else "intraday"} dry={DRY} secs={time.time() - t:.0f} '
           f'updated={sum(x[1] == "updated" for x in LOG)} same={sum(x[1] == "same" for x in LOG)} kept={len(kept)}')
     for n, s, note in sorted(LOG):
         if s != 'same':
