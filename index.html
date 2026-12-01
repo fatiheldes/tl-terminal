@@ -137,7 +137,7 @@ tr.nw-day td { color: var(--cy); font-weight: 700; padding-top: 8px; border-bott
 .sh-tab { color: var(--cy) !important; }
 .tabs .sh-tab[aria-selected="true"] { color: #000 !important; }
 .kn-y { color: #fdb912 !important; }
-tr.kn-gs td { background: rgba(255, 69, 69, .09); }
+tr.nw-lead td { background: rgba(255, 210, 60, .08); } tr.nw-rel td { background: rgba(255, 69, 69, .07); }
 .ov-main { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); }
 @media (max-width: 1100px) { .ov-main { grid-template-columns: 1fr; } }
 .ov-gauge { padding: 2px 0 8px; }
@@ -1074,16 +1074,16 @@ window.TT_RAW = {"rates": "Bugünün tarihi: 01-12-2026\n\n| Tarih | TP_BISTTLRE
     </div>
 <div class="fnbar" role="tablist" style="margin-top:4px"><button data-fn="KAP" aria-selected="true"><b>KAP</b>Borsa şirket bildirimleri</button><button data-fn="GNDM" aria-selected="false"><b>GNDM</b>Gündem · politika · ekonomi · dünya · spor</button></div>
 <div class="fsub" data-fn="KAP">
-<div class="pn" style="margin-top:4px"><h2><span class="n">KAP 1</span>Şirket bildirimleri<span class="live"><i class="blink">●</i> CANLI</span><span class="s" data-draw="nw-upd">—</span></h2><div class="bd"><div class="nw-bar" data-draw="nw-kap-types"></div><div class="tw"><table class="tb"><thead><tr><th>Kod</th><th>Başlık</th><th>Özet</th><th class="r">Son TL</th><th class="r">Gün</th><th>Kaynak</th></tr></thead><tbody data-draw="nw-kap"></tbody></table></div>
-<p class="note">Bildirimler KAP'a gönderilen açıklamalardan, haber sitelerinin KAP derlemeleri üzerinden kendi ifademizle özetlenmiştir; tam metin için kaynağa ya da kap.org.tr'ye bakın. Fiyat, kod sayfadaki BIST listelerinde varsa gösterilir. Yatırım tavsiyesi değildir.</p></div></div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">KAP 1</span>KAP açıklaması haberleri<span class="live"><i class="blink">●</i> CANLI</span><span class="s" data-draw="nw-upd">—</span></h2><div class="bd"><div class="nw-bar" data-draw="nw-kap-types"></div><div class="tw"><table class="tb"><thead><tr><th>Saat</th><th>Kod</th><th>Tür</th><th>Haber başlığı</th><th class="r">Son TL</th><th class="r">1G</th><th>Kaynak</th></tr></thead><tbody data-draw="nw-kap"></tbody></table></div>
+<p class="note">Son 5 günde KAP açıklamalarını konu alan haberler (Google Haberler araması); BIST 100, BIST 30 ve GYO listelerindeki bir şirketi anan başlıklar gösterilir. Başlıklar yayımlandığı gibidir, tıklayınca habere gider; resmi metin için kap.org.tr. Tür, başlıktaki anahtar kelimelerden otomatik atanır. Fiyat ve 1G değişim, kod sayfadaki BIST listelerinde varsa gösterilir. Yatırım tavsiyesi değildir.</p></div></div>
 </div>
 <div class="fsub" data-fn="GNDM" hidden>
 <div class="g ov-main" style="margin-top:4px">
-<div class="pn"><h2><span class="n">GNDM 1</span>Gündem<span class="s">başlıklar kendi ifademizle · tıklayınca kaynağa gider</span></h2><div class="bd"><div class="nw-bar" data-draw="nw-cats"></div><div class="nw-list" data-draw="nw-gnd"></div></div></div>
-<div class="ov-side"><div class="pn"><h2><span class="n">GNDM 2</span>Süper Lig puan durumu<span class="s">ilk 10</span></h2><div class="bd"><div class="tw"><table class="tb"><thead><tr><th>#</th><th>Takım</th><th class="r">O</th><th class="r">P</th><th class="r">Fark</th></tr></thead><tbody data-draw="nw-lig"></tbody></table></div></div></div></div>
+<div class="pn"><h2><span class="n">GNDM 1</span>Gündem<span class="live"><i class="blink">●</i> CANLI</span><span class="s">Anadolu Ajansı · son 3 gün · tıklayınca habere gider</span></h2><div class="bd"><div class="nw-bar" data-draw="nw-cats"></div><div class="nw-list" data-draw="nw-gnd"></div></div></div>
+<div class="ov-side"><div class="pn"><h2><span class="n">GNDM 2</span>Süper Lig puan durumu<span class="s">ESPN · son 4: düşme hattı</span></h2><div class="bd"><div class="tw"><table class="tb"><thead><tr><th>#</th><th>Takım</th><th class="r">O</th><th class="r">G</th><th class="r">B</th><th class="r">M</th><th class="r">AV</th><th class="r">P</th><th class="r">Fark</th></tr></thead><tbody data-draw="nw-lig"></tbody></table></div></div></div></div>
 </div>
 </div>
-<p class="note" style="margin-top:4px">Kaynaklar: KAP (haber sitesi derlemeleri), Bloomberg HT, Midas, Türkiye Gazetesi, Sporx ve diğerleri. Zamanlanmış güncelleme bu dosyaları da yeniler.</p>
+<p class="note" style="margin-top:4px">Kaynaklar: Google Haberler (KAP haberleri), Anadolu Ajansı RSS (gündem), ESPN (puan durumu). Hafta içi her otomatik güncellemede (09:35, 13:35, 17:35) yenilenir.</p>
   </section>
 
 
@@ -5162,13 +5162,14 @@ window.FI = (function () {
 })();
 </script>
 <script>// N · HABER tab: KAP disclosures (data/kap.txt) and general agenda: politics, economy, world, sport (data/gundem.txt, data/lig.txt).
-// Headlines are short summaries in our own words with a link to the source; the scheduled update refreshes the files.
+// The GitHub update (fetch/news.py) refreshes them on every run: KAP-related headlines via Google News, agenda via Anadolu Ajansı RSS, league table via ESPN. Headlines are shown as published, linked to the article.
 (function () {
   const P = window.TTparse;
   const opt = (f) => (a) => (typeof a.answer === 'string' && !a.answer.trim()) ? [] : f(a);
   ['kap', 'gundem', 'lig'].forEach((id) => dash.loader(id, { description: '', fn: opt(P.tsv) }));
   const rows = (id) => { const d = dash.data(id); return d.status === 'ok' && Array.isArray(d.data) ? d.data : []; };
-  const byDateDesc = (a) => a.slice().sort((x, y) => (String(y.date) > String(x.date) ? 1 : String(y.date) < String(x.date) ? -1 : 0));
+  const stamp = (x) => String(x.date) + ' ' + String(x.time || '');
+  const byDateDesc = (a) => a.slice().sort((x, y) => (stamp(y) > stamp(x) ? 1 : stamp(y) < stamp(x) ? -1 : 0));
   const MON = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
   const DAYS = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
   const dt = (s) => { const d = new Date(String(s).slice(0, 10) + 'T00:00:00Z'); return isNaN(d) ? String(s) : d.getUTCDate() + ' ' + MON[d.getUTCMonth()] + ' ' + DAYS[d.getUTCDay()]; };
@@ -5176,14 +5177,15 @@ window.FI = (function () {
   const N = (v, d) => v == null || !isFinite(v) ? '—' : d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['', ''] }).format(',.' + (d == null ? 2 : d) + 'f')(v);
   const kv = (name, fn) => dash.draw(name, (el) => { const r = fn(); el.textContent = r == null ? '—' : r; });
 
-  // prices for tickers the page already has (BIST 30, main BIST quotes, real estate, clubs, gainers/losers)
+  // prices for tickers the page already has (BIST 100 heatmap with 1-day change, BIST 30, real estate, gainers/losers)
   const priceMap = () => {
     const m = {};
-    ['b30q1', 'b30q2', 'b30q3', 'bist_quotes', 'pmqt'].forEach((id) => rows(id).forEach((r) => { if (r.symbol && typeof r.current_price === 'number') m[r.symbol] = { px: r.current_price }; }));
+    rows('heat_bist').forEach((r) => { if (r.symbol && typeof r.price === 'number') m[r.symbol] = { px: r.price, ch: typeof r.chg1d === 'number' ? r.chg1d : undefined }; });
+    ['b30q1', 'b30q2', 'b30q3', 'bist_quotes', 'pmqt'].forEach((id) => rows(id).forEach((r) => { if (r.symbol && typeof r.current_price === 'number') m[r.symbol] = Object.assign(m[r.symbol] || {}, { px: r.current_price }); }));
     ['gainers', 'losers'].forEach((id) => rows(id).forEach((r) => { if (r.symbol && typeof r.close === 'number') m[r.symbol] = Object.assign(m[r.symbol] || {}, { px: r.close, ch: r.change }); }));
     return m;
   };
-  const TYPE_COL = { 'Yeni iş': '#2ee66b', Sermaye: '#ffa028', Temettü: '#3cc8f0', 'Geri alım': '#c86bff', Satış: '#ff6b9a', Yönetim: '#ff4545', Birleşme: '#ff6b9a', Finansman: '#3cc8f0', Yatırım: '#2ee66b', 'Halka arz': '#ffd23c', Finansal: '#e8e8e8' };
+  const TYPE_COL = { 'Yeni iş': '#2ee66b', Sermaye: '#ffa028', Temettü: '#3cc8f0', 'Geri alım': '#c86bff', Satış: '#ff6b9a', Yönetim: '#ff4545', Birleşme: '#ff6b9a', Finansman: '#3cc8f0', Yatırım: '#2ee66b', 'Halka arz': '#ffd23c', Finansal: '#e8e8e8', Diğer: '#8a8a8a' };
   const CAT_COL = { Politika: '#ff6b6b', Ekonomi: '#ffa028', Dünya: '#3cc8f0', Spor: '#2ee66b' };
   let kapFilter = '', kapType = '', catFilter = '';
 
@@ -5210,24 +5212,26 @@ window.FI = (function () {
   dash.draw('nw-kap', (tb) => {
     tb.replaceChildren(); const pm = priceMap();
     const r = byDateDesc(rows('kap')).filter((x) => (!kapType || x.type === kapType) && (!kapFilter || (x.code + ' ' + x.summary).toLocaleUpperCase('tr').includes(kapFilter)));
-    if (!r.length) { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 6; td.className = 'mu'; td.textContent = rows('kap').length ? 'Filtreye uyan bildirim yok.' : 'KAP verisi yok: data/kap.txt bekleniyor.'; return; }
+    if (!r.length) { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 7; td.className = 'mu'; td.textContent = rows('kap').length ? 'Filtreye uyan haber yok.' : 'KAP verisi yok: data/kap.txt bekleniyor.'; return; }
     let last = null;
     r.forEach((x) => {
-      if (x.date !== last) { last = x.date; const h = tb.insertRow(); h.className = 'nw-day'; const td = h.insertCell(); td.colSpan = 6; td.textContent = dt(x.date); }
+      if (x.date !== last) { last = x.date; const h = tb.insertRow(); h.className = 'nw-day'; const td = h.insertCell(); td.colSpan = 7; td.textContent = dt(x.date); }
       const tr = tb.insertRow(); const c = (cls) => { const td = tr.insertCell(); if (cls) td.className = cls; return td; };
+      c('mu').textContent = x.time || '';
       const code = c('nw-code'); code.textContent = x.code;
       const ty = c(); const s = document.createElement('span'); s.className = 'nw-tag'; s.textContent = x.type; s.style.setProperty('--c', TYPE_COL[x.type] || '#aaa'); ty.appendChild(s);
-      c('hi').textContent = x.summary;
+      c('hi').appendChild(link(x.summary, x.url));
       const p = pm[x.code]; const pc = c('r yl'); pc.textContent = p ? N(p.px) : '—';
       const ch = c('r'); if (p && typeof p.ch === 'number') { ch.textContent = (p.ch > 0 ? '+' : '') + N(p.ch, 1) + '%'; ch.classList.add(p.ch >= 0 ? 'up' : 'dn'); } else ch.textContent = '';
-      c('mu').appendChild(link(x.source + ' ↗', x.url));
+      c('mu').textContent = x.source;
     });
   });
 
   // Agenda list
   dash.draw('nw-cats', (el) => {
     if (el.childElementCount) return;
-    ['', 'Politika', 'Ekonomi', 'Dünya', 'Spor'].forEach((t) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t || 'Tümü'; b.setAttribute('aria-pressed', String(t === catFilter)); if (t) b.style.setProperty('--c', CAT_COL[t]);
+    const cnt = (t) => rows('gundem').filter((x) => !t || x.category === t).length;
+    ['', 'Politika', 'Ekonomi', 'Dünya', 'Spor'].forEach((t) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = (t || 'Tümü') + ' ' + cnt(t); b.setAttribute('aria-pressed', String(t === catFilter)); if (t) b.style.setProperty('--c', CAT_COL[t]);
       b.addEventListener('click', () => { catFilter = t; el.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); window.TTredraw('nw-gnd'); }); el.appendChild(b); });
   });
   dash.draw('nw-gnd', (el) => {
@@ -5236,7 +5240,7 @@ window.FI = (function () {
     if (!r.length) { const p = document.createElement('div'); p.className = 'tt-empty'; p.textContent = rows('gundem').length ? 'Bu başlıkta haber yok.' : 'Gündem verisi yok: data/gundem.txt bekleniyor.'; el.appendChild(p); return; }
     r.forEach((x) => {
       const d = document.createElement('div'); d.className = 'nw-item';
-      const t = document.createElement('span'); t.className = 'nw-dt'; t.textContent = dt(x.date);
+      const t = document.createElement('span'); t.className = 'nw-dt'; t.textContent = dt(x.date) + (x.time ? ' ' + x.time : '');
       const tag = document.createElement('span'); tag.className = 'nw-tag'; tag.textContent = x.category; tag.style.setProperty('--c', CAT_COL[x.category] || '#aaa');
       const h = document.createElement('span'); h.className = 'nw-h'; h.appendChild(link(x.headline, x.url));
       const s = document.createElement('span'); s.className = 'nw-src'; s.textContent = x.source;
@@ -5245,10 +5249,14 @@ window.FI = (function () {
   });
   dash.draw('nw-lig', (tb) => {
     tb.replaceChildren(); const r = rows('lig');
-    if (!r.length) { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 4; td.className = 'mu'; td.textContent = 'Puan durumu yok.'; return; }
-    const top = r[0].points;
-    r.forEach((x) => { const tr = tb.insertRow(); if (x.team === 'Galatasaray') tr.className = 'kn-gs'; const c = (t, cls) => { const td = tr.insertCell(); td.textContent = t; if (cls) td.className = cls; return td; };
-      c(x.rank + '.', 'mu'); const tm = c(x.team, 'hi'); if (x.team === 'Galatasaray') { tm.style.color = '#fdb912'; tm.style.fontWeight = 700; } c(String(x.played), 'r mu'); c(String(x.points), 'r yl'); c(x.points === top ? 'lider' : '−' + (top - x.points), 'r mu'); });
+    if (!r.length) { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 9; td.className = 'mu'; td.textContent = 'Puan durumu yok.'; return; }
+    const top = r[0].points, n = r.length, has = (k) => r.some((x) => typeof x[k] === 'number');
+    r.forEach((x, i) => { const tr = tb.insertRow(); if (i === 0) tr.className = 'nw-lead'; else if (n >= 16 && i >= n - 4) tr.className = 'nw-rel';
+      const c = (t, cls) => { const td = tr.insertCell(); td.textContent = t == null || t === '' ? '—' : t; if (cls) td.className = cls; return td; };
+      c(x.rank + '.', 'mu'); c(x.team, 'hi'); c(String(x.played), 'r mu');
+      ['won', 'drawn', 'lost'].forEach((k) => c(has(k) ? String(x[k]) : '', 'r mu'));
+      const gd = c(has('gd') ? (x.gd > 0 ? '+' : '') + x.gd : '', 'r'); if (typeof x.gd === 'number') gd.classList.add(x.gd > 0 ? 'up' : x.gd < 0 ? 'dn' : 'mu');
+      c(String(x.points), 'r yl'); c(x.points === top ? 'lider' : '−' + (top - x.points), 'r mu'); });
   });
 })();
 </script>

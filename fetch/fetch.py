@@ -20,6 +20,8 @@ from zoneinfo import ZoneInfo
 
 from fastmcp import Client
 
+import news
+
 URL = 'https://borsa.surucu.dev/mcp'
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
@@ -645,6 +647,7 @@ async def run(morning):
                 heatmap(c, 'heat_bist', 'XU100', 'bist'),
                 heatmap(c, 'heat_ndx', 'QQQ', 'us'),
             ]
+        jobs.append(run_news())
         await asyncio.gather(*jobs)
         if RETRY:
             global SECOND_PASS
@@ -653,6 +656,29 @@ async def run(morning):
             names = {n for n, _ in RETRY}
             LOG[:] = [x for x in LOG if not (x[1] == 'KEPT' and x[0] in names)]
             await asyncio.gather(*[f() for _, f in RETRY])
+    return True
+
+
+async def run_news():
+    """News tab files (no MCP server involved). Each file is kept as it was if its source fails."""
+    names = {}
+    for f in ('heat_bist', 'b30q1', 'b30q2', 'b30q3', 'pmqt'):
+        head, rows = tsv_block((DATA / f'{f}.txt').read_text(encoding='utf-8')) if (DATA / f'{f}.txt').exists() else (None, None)
+        if head and 'symbol' in head:
+            i, j = head.index('symbol'), head.index('name') if 'name' in head else None
+            for r in rows:
+                if len(r) > i and r[i]:
+                    names.setdefault(r[i], r[j] if j is not None and j < len(r) and r[j] != r[i] else '')
+    for name, fn in (('gundem', lambda: news.gundem(NOW)), ('kap', lambda: news.kap(NOW, names)), ('lig', lambda: news.lig(NOW))):
+        try:
+            t = await asyncio.to_thread(fn)
+        except Exception as e:  # noqa: BLE001
+            keep(name, f'{type(e).__name__}: {e}')
+            continue
+        if t:
+            save(name, t)
+        else:
+            keep(name, 'source returned too little')
     return True
 
 
@@ -687,12 +713,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--mode', default='auto', choices=['auto', 'morning', 'intraday'])
     ap.add_argument('--dry-run', action='store_true')
-    ap.add_argument('--only', default='', help='heat: rebuild only the heatmaps')
+    ap.add_argument('--only', default='', help='heat or news: rebuild only those files')
     a = ap.parse_args()
     DRY = a.dry_run
     morning = a.mode == 'morning' or (a.mode == 'auto' and NOW.hour < 12)
     t = time.time()
-    ok = asyncio.run(run_heat() if a.only == 'heat' else run(morning))
+    ok = asyncio.run(run_heat() if a.only == 'heat' else run_news() if a.only == 'news' else run(morning))
     if ok and not a.only:
         (DATA / 'asof.txt').write_text(NOW.strftime('%d.%m.%Y %H:%M') + '\n', encoding='utf-8')
     kept = [x for x in LOG if x[1] == 'KEPT']

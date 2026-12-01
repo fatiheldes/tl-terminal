@@ -130,7 +130,7 @@ tr.nw-day td { color: var(--cy); font-weight: 700; padding-top: 8px; border-bott
 .sh-tab { color: var(--cy) !important; }
 .tabs .sh-tab[aria-selected="true"] { color: #000 !important; }
 .kn-y { color: #fdb912 !important; }
-tr.kn-gs td { background: rgba(255, 69, 69, .09); }
+tr.nw-lead td { background: rgba(255, 210, 60, .08); } tr.nw-rel td { background: rgba(255, 69, 69, .07); }
 .ov-main { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); }
 @media (max-width: 1100px) { .ov-main { grid-template-columns: 1fr; } }
 .ov-gauge { padding: 2px 0 8px; }
@@ -1004,16 +1004,16 @@ ul.soon li::marker { color: var(--am); }
     </div>
 <div class="fnbar" role="tablist" style="margin-top:4px"><button data-fn="KAP" aria-selected="true"><b>KAP</b>Borsa şirket bildirimleri</button><button data-fn="GNDM" aria-selected="false"><b>GNDM</b>Gündem · politika · ekonomi · dünya · spor</button></div>
 <div class="fsub" data-fn="KAP">
-<div class="pn" style="margin-top:4px"><h2><span class="n">KAP 1</span>Şirket bildirimleri<span class="live"><i class="blink">●</i> CANLI</span><span class="s" data-draw="nw-upd">—</span></h2><div class="bd"><div class="nw-bar" data-draw="nw-kap-types"></div><div class="tw"><table class="tb"><thead><tr><th>Kod</th><th>Başlık</th><th>Özet</th><th class="r">Son TL</th><th class="r">Gün</th><th>Kaynak</th></tr></thead><tbody data-draw="nw-kap"></tbody></table></div>
-<p class="note">Bildirimler KAP'a gönderilen açıklamalardan, haber sitelerinin KAP derlemeleri üzerinden kendi ifademizle özetlenmiştir; tam metin için kaynağa ya da kap.org.tr'ye bakın. Fiyat, kod sayfadaki BIST listelerinde varsa gösterilir. Yatırım tavsiyesi değildir.</p></div></div>
+<div class="pn" style="margin-top:4px"><h2><span class="n">KAP 1</span>KAP açıklaması haberleri<span class="live"><i class="blink">●</i> CANLI</span><span class="s" data-draw="nw-upd">—</span></h2><div class="bd"><div class="nw-bar" data-draw="nw-kap-types"></div><div class="tw"><table class="tb"><thead><tr><th>Saat</th><th>Kod</th><th>Tür</th><th>Haber başlığı</th><th class="r">Son TL</th><th class="r">1G</th><th>Kaynak</th></tr></thead><tbody data-draw="nw-kap"></tbody></table></div>
+<p class="note">Son 5 günde KAP açıklamalarını konu alan haberler (Google Haberler araması); BIST 100, BIST 30 ve GYO listelerindeki bir şirketi anan başlıklar gösterilir. Başlıklar yayımlandığı gibidir, tıklayınca habere gider; resmi metin için kap.org.tr. Tür, başlıktaki anahtar kelimelerden otomatik atanır. Fiyat ve 1G değişim, kod sayfadaki BIST listelerinde varsa gösterilir. Yatırım tavsiyesi değildir.</p></div></div>
 </div>
 <div class="fsub" data-fn="GNDM" hidden>
 <div class="g ov-main" style="margin-top:4px">
-<div class="pn"><h2><span class="n">GNDM 1</span>Gündem<span class="s">başlıklar kendi ifademizle · tıklayınca kaynağa gider</span></h2><div class="bd"><div class="nw-bar" data-draw="nw-cats"></div><div class="nw-list" data-draw="nw-gnd"></div></div></div>
-<div class="ov-side"><div class="pn"><h2><span class="n">GNDM 2</span>Süper Lig puan durumu<span class="s">ilk 10</span></h2><div class="bd"><div class="tw"><table class="tb"><thead><tr><th>#</th><th>Takım</th><th class="r">O</th><th class="r">P</th><th class="r">Fark</th></tr></thead><tbody data-draw="nw-lig"></tbody></table></div></div></div></div>
+<div class="pn"><h2><span class="n">GNDM 1</span>Gündem<span class="live"><i class="blink">●</i> CANLI</span><span class="s">Anadolu Ajansı · son 3 gün · tıklayınca habere gider</span></h2><div class="bd"><div class="nw-bar" data-draw="nw-cats"></div><div class="nw-list" data-draw="nw-gnd"></div></div></div>
+<div class="ov-side"><div class="pn"><h2><span class="n">GNDM 2</span>Süper Lig puan durumu<span class="s">ESPN · son 4: düşme hattı</span></h2><div class="bd"><div class="tw"><table class="tb"><thead><tr><th>#</th><th>Takım</th><th class="r">O</th><th class="r">G</th><th class="r">B</th><th class="r">M</th><th class="r">AV</th><th class="r">P</th><th class="r">Fark</th></tr></thead><tbody data-draw="nw-lig"></tbody></table></div></div></div></div>
 </div>
 </div>
-<p class="note" style="margin-top:4px">Kaynaklar: KAP (haber sitesi derlemeleri), Bloomberg HT, Midas, Türkiye Gazetesi, Sporx ve diğerleri. Zamanlanmış güncelleme bu dosyaları da yeniler.</p>
+<p class="note" style="margin-top:4px">Kaynaklar: Google Haberler (KAP haberleri), Anadolu Ajansı RSS (gündem), ESPN (puan durumu). Hafta içi her otomatik güncellemede (09:35, 13:35, 17:35) yenilenir.</p>
   </section>
 
 
