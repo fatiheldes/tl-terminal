@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-11-30T14:39:40.551657
+timestamp: 2026-12-01T10:41:24.374266
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -11,15 +11,7 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-ASTOR	ASTOR	153.4	-4.66	64810755	{}
-MPARK	MPARK	420.25	-3	199146	{}
-CVKMD	CVKMD	11.47	-3.21	20317750	{}
-AKSA	AKSA	11	-3.68	10637038	{}
-AKCNS	AKCNS	164.4	-3.01	129789	{}
-TTRAK	TTRAK	305.25	-4.01	114477	{}
-SOKM	SOKM	37.48	-4.49	8033372	{}
-HEKTS	HEKTS	1.5	-3.85	127327751	{}
-ODAS	ODAS	3.89	-4.42	27250579	{}
-VESTL	VESTL	12.06	-3.13	6497997	{}
+EREGL	EREGL	30.84	-5.57	86276768	{}
+BTCIM	BTCIM	1.63	-8.94	114541061	{}
 ```
-total_count: 10
+total_count: 2

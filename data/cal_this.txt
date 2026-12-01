@@ -2,14 +2,27 @@
 market: fx
 symbols: calendar
 source: borsapy
-timestamp: 2026-11-30T14:41:18.377975
+timestamp: 2026-12-01T10:43:41.928777
 ## events
 ```tsv
 date	time	country	event	importance	actual	previous
-2026-11-30	2026-11-30 00:00:00	TR	Dış Ticaret Dengesi  (Final) (-)	high	-6,71	-5,16
-2026-11-30	2026-11-30 00:00:00	TR	İşsizlik Oranı (-)	high	%8,3	%8,4
-2026-11-30	2026-11-30 00:00:00	TR	Dış Ticaret Dengesi  (Final) (-)	high	-6,71	-5,16
-2026-11-30	2026-11-30 00:00:00	TR	İşsizlik Oranı (-)	high	%8,3	%8,4
+2026-12-01	2026-12-01 00:00:00	TR	GSYH Büyüme Oranı  (Çeyreklik) (-)	high	%0,6	%1,1
+2026-12-01	2026-12-01 00:00:00	TR	GSYH Büyüme Oranı  (Yıllık) (-)	high	%3	%2,2
+2026-12-01	2026-12-01 00:00:00	TR	GSYH Büyüme Oranı  (Çeyreklik) (-)	high	%0,6	%1,1
+2026-12-01	2026-12-01 00:00:00	TR	GSYH Büyüme Oranı  (Yıllık) (-)	high	%3	%2,2
+2026-12-01	2026-12-01 00:00:00	TR	Çekirdek Enflasyon Oranı  (Aylık) (-)	high	nan	%2,1
+2026-12-01	2026-12-01 00:00:00	TR	Enflasyon Oranı  (Aylık) (-)	high	nan	%2,58
+2026-12-01	2026-12-01 00:00:00	TR	Enflasyon Oranı  (Yıllık) (-)	high	nan	%29,77
+2026-12-01	2026-12-01 00:00:00	TR	GSYH Büyüme Oranı  (Çeyreklik) (-)	high	%0,6	%1,1
+2026-12-01	2026-12-01 00:00:00	TR	GSYH Büyüme Oranı  (Yıllık) (-)	high	%3	%2,2
+2026-12-01	2026-12-01 00:00:00	TR	Çekirdek Enflasyon Oranı  (Aylık) (-)	high	nan	%2,1
+2026-12-01	2026-12-01 00:00:00	TR	Enflasyon Oranı  (Aylık) (-)	high	nan	%2,58
+2026-12-01	2026-12-01 00:00:00	TR	Enflasyon Oranı  (Yıllık) (-)	high	nan	%29,77
+2026-12-01	2026-12-01 00:00:00	TR	Sanayi Üretimi  (Yıllık) (-)	high	nan	%2,6
+2026-12-01	2026-12-01 00:00:00	TR	Dış Ticaret Dengesi  (Öncü) (-)	high	nan	-6,7
+2026-12-01	2026-12-01 00:00:00	TR	Dış Ticaret Dengesi  (Öncü) (-)	high	nan	-6,7
+2026-12-01	2026-12-01 00:00:00	TR	TCMB Faiz Kararı (-)	high	nan	nan
+2026-12-02	2026-12-02 00:00:00	TR	Dış Ticaret Dengesi  (Öncü) (-)	high	nan	-6,7
 ```
 period: this_week
 country_filter: TR
