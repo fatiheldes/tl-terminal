@@ -32,23 +32,27 @@
   }
   const sum = (fields) => JSON.stringify(fields.map((f) => ({ statisticType: 'sum', onStatisticField: f, outStatisticFieldName: f })));
   // trailing n-day mean over a dense daily series
+  // PortWatch's newest day(s) are often still filling in (e.g. 1 ship through the Bosporus); drop trailing days far below the recent norm
+  const trimTail = (arr, k) => { for (let i = 0; i < 3 && arr.length > 35; i++) { const ref = d3.median(arr.slice(-31, -1), (x) => x[k]); if (ref > 0 && arr[arr.length - 1][k] < 0.6 * ref) arr.pop(); else break; } return arr; };
   const roll = (arr, k, n) => arr.map((d, i) => { if (i < n - 1) return null; let s = 0; for (let j = i - n + 1; j <= i; j++) s += arr[j][k] || 0; return s / n; });
 
   async function load() {
     S.st = 'loading'; redraw();
     try {
-      const d0 = iso(Date.now() - 800 * DAY), c0 = iso(Date.now() - 440 * DAY); // ~25 months for monthly y/y; 14 months for chokepoints
+      const d0 = iso(Date.now() - 800 * DAY), c0 = iso(Date.now() - 740 * DAY), cm = iso(Date.now() - 370 * DAY); // ~25 months: monthly y/y and a full year-ago line
       const PF = ['portcalls', 'portcalls_tanker', 'portcalls_container', 'portcalls_dry_bulk', 'portcalls_general_cargo', 'portcalls_roro', 'import', 'export', 'import_tanker', 'export_tanker', 'export_container', 'import_container'];
       const trP = q('Daily_Ports_Data', { where: `ISO3='TUR' AND date >= DATE '${d0}'`, groupByFieldsForStatistics: 'date', outStatistics: sum(PF), orderByFields: 'date' });
-      const chkW = `portid IN (${CHOKE.map((c) => "'" + c[0] + "'").join(',')}) AND date >= DATE '${c0}'`;
-      // one request (9 chokepoints × ~440 days ≈ 4,000 rows, the table allows 10,000): fewer calls, fewer intermittent failures; paging by ObjectId offset also errored
-      const chkP = q('Daily_Chokepoints_Data', { where: chkW, outFields: 'date,portid,n_total,n_tanker,n_cargo,n_container,n_dry_bulk,capacity', orderByFields: 'date', resultRecordCount: 10000 })
-        .then((p) => ({ rows: p.rows }), (e) => ({ err: String(e.message || e) })); // chokepoints are optional: a failure here must not blank the port panels
+      const chkW = (a, b) => `portid IN (${CHOKE.map((c) => "'" + c[0] + "'").join(',')}) AND date >= DATE '${a}'` + (b ? ` AND date < DATE '${b}'` : '');
+      // two date ranges (9 chokepoints × ~370 days ≈ 3,300 rows each, under the table's limit); paging by ObjectId offset errored
+      const chkQ = (a, b) => q('Daily_Chokepoints_Data', { where: chkW(a, b), outFields: 'date,portid,n_total,n_tanker,n_cargo,n_container,n_dry_bulk,capacity', orderByFields: 'date', resultRecordCount: 10000 });
+      const chkP = Promise.all([chkQ(c0, cm).catch(() => ({ rows: [] })), chkQ(cm)])
+        .then(([a, b]) => ({ rows: a.rows.concat(b.rows) }), (e) => ({ err: String(e.message || e) })); // chokepoints are optional: a failure here must not blank the port panels
       const tr = (await trP).rows;
       // dense daily Türkiye series
       const by = new Map(tr.map((r) => [dkey(r.date), r]));
       const keys = Array.from(by.keys()).sort(); if (!keys.length) throw new Error('PortWatch boş döndü');
       const days = []; for (let t = Date.parse(keys[0]); t <= Date.parse(keys[keys.length - 1]); t += DAY) { const r = by.get(iso(t)) || {}; const o = { date: iso(t), t }; PF.forEach((f) => { o[f] = r[f] || 0; }); days.push(o); }
+      trimTail(days, 'portcalls');
       PF.forEach((f) => { const m = roll(days, f, 7); days.forEach((d, i) => { d[f + '_7'] = m[i]; }); });
       S.tr = days; S.last = days[days.length - 1].date;
       // ports: last 4 weeks vs the same 4 weeks a year earlier
@@ -65,6 +69,7 @@
         const m = new Map(ch.filter((r) => r.portid === id).map((r) => [dkey(r.date), r]));
         const ks = Array.from(m.keys()).sort(); if (!ks.length) return null;
         const d = []; for (let t = Date.parse(ks[0]); t <= Date.parse(ks[ks.length - 1]); t += DAY) { const r = m.get(iso(t)) || {}; d.push({ date: iso(t), t, n: r.n_total || 0, tank: r.n_tanker || 0, cargo: r.n_cargo || 0, cap: r.capacity || 0 }); }
+        trimTail(d, 'n');
         ['n', 'tank', 'cargo', 'cap'].forEach((k) => { const r7 = roll(d, k, 7); d.forEach((x, i) => { x[k + '_7'] = r7[i]; }); });
         const L1 = d[d.length - 1], ago = d.find((x) => x.t === L1.t - 364 * DAY);
         const m30 = d3.mean(d.slice(-30), (x) => x.n);
@@ -95,17 +100,17 @@
 
   // KPIs
   kv('sh-k-calls', () => ({ text: N(TRL().portcalls_7, 0) + '/gün' }));
-  kv('sh-k-calls-c', () => { const y = TRY(); const v = y && pch(TRL().portcalls_7, y.portcalls_7); return { text: 'TR liman çağrısı, 7G ort. · yıllık ' + PC(v), tone: v }; });
+  kv('sh-k-calls-c', () => { const y = TRY(); const v = y && pch(TRL().portcalls_7, y.portcalls_7); return { text: 'yıllık ' + PC(v) + ' · liman çağrısı, 7G ort.', tone: v }; });
   kv('sh-k-exp', () => ({ text: N(TRL().export_7 / 1000, 0) + ' bin t' }));
-  kv('sh-k-exp-c', () => { const y = TRY(); const v = y && pch(TRL().export_7, y.export_7); return { text: 'deniz yolu ihracat/gün · yıllık ' + PC(v), tone: v }; });
+  kv('sh-k-exp-c', () => { const y = TRY(); const v = y && pch(TRL().export_7, y.export_7); return { text: 'yıllık ' + PC(v) + ' · deniz yolu ihracat/gün', tone: v }; });
   kv('sh-k-imp', () => ({ text: N(TRL().import_7 / 1000, 0) + ' bin t' }));
-  kv('sh-k-imp-c', () => { const y = TRY(); const v = y && pch(TRL().import_7, y.import_7); return { text: 'deniz yolu ithalat/gün · yıllık ' + PC(v) }; });
+  kv('sh-k-imp-c', () => { const y = TRY(); const v = y && pch(TRL().import_7, y.import_7); return { text: 'yıllık ' + PC(v) + ' · deniz yolu ithalat/gün' }; });
   kv('sh-k-ratio', () => ({ text: N(TRL().export_7 / TRL().import_7, 2) + '×' }));
-  kv('sh-k-ratio-c', () => { const y = TRY(); return { text: 'ihracat/ithalat tonaj · 1Y önce ' + (y ? N(y.export_7 / y.import_7, 2) + '×' : '—') }; });
+  kv('sh-k-ratio-c', () => { const y = TRY(); return { text: '1Y önce ' + (y ? N(y.export_7 / y.import_7, 2) + '×' : '—') + ' · ihracat/ithalat tonajı' }; });
   kv('sh-k-bos', () => { const c = CK('chokepoint3'); return c && { text: N(c.n7, 0) + '/gün' }; });
-  kv('sh-k-bos-c', () => { const c = CK('chokepoint3'); return c && { text: 'İstanbul Boğazı geçişi · yıllık ' + PC(c.yoy), tone: c.yoy }; });
+  kv('sh-k-bos-c', () => { const c = CK('chokepoint3'); return c && { text: 'yıllık ' + PC(c.yoy) + ' · gemi geçişi, 7G ort.', tone: c.yoy }; });
   kv('sh-k-suez', () => { const c = CK('chokepoint1'); return c && { text: N(c.n7, 0) + '/gün' }; });
-  kv('sh-k-suez-c', () => { const c = CK('chokepoint1'); return c && { text: 'Süveyş geçişi · yıllık ' + PC(c.yoy) + ' · veri ' + TT.dt(c.last), tone: c.yoy }; });
+  kv('sh-k-suez-c', () => { const c = CK('chokepoint1'); return c && { text: 'yıllık ' + PC(c.yoy) + ' · veri ' + TT.dt(c.last), tone: c.yoy }; });
 
   // TRPT: Türkiye ports
   const last365 = (a) => a.filter((x) => x.t >= Date.parse(S.last) - 365 * DAY);
@@ -118,7 +123,7 @@
   draw('sh-ports', (tb) => {
     tb.replaceChildren();
     S.ports.slice(0, 25).forEach((r, i) => { const tr = tb.insertRow(); const c = (t, cls) => { const td = tr.insertCell(); td.textContent = t; if (cls) td.className = cls; return td; };
-      c((i + 1) + '.', 'mu'); c(r.name, 'hi'); c(N(r.calls, 0), 'r yl'); tone(c(PC(r.calls_y), 'r'), r.calls_y); c(N(r.exp / 1000, 0), 'r'); c(N(r.imp / 1000, 0), 'r'); c(r.imp ? N(r.exp / r.imp, 2) + '×' : '—', 'r'); tone(c(PC(r.ton_y), 'r'), r.ton_y); c(N(r.tank, 0) + '%', 'r mu'); c(N(r.cont, 0) + '%', 'r mu'); });
+      c((i + 1) + '.', 'mu'); c(r.name, 'hi'); c(N(r.calls, 0), 'r yl'); tone(c(PC(r.calls_y), 'r'), r.calls_y); c(N(r.exp / 1000, 0), 'r'); c(N(r.imp / 1000, 0), 'r'); c(r.imp >= 5000 ? N(r.exp / r.imp, 2) + '×' : '—', 'r'); tone(c(PC(r.ton_y), 'r'), r.ton_y); c(N(r.tank, 0) + '%', 'r mu'); c(N(r.cont, 0) + '%', 'r mu'); });
   });
   draw('sh-ports-s', (el) => { el.textContent = 'son 4 hafta · ' + TT.dt(S.last) + '\'e kadar · tonaj bin t · yıllık = geçen yılın aynı 4 haftası'; });
 

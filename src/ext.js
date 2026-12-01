@@ -40,8 +40,9 @@
   });
   dash.draw('nv-chart', (el) => {
     if (!navOk()) return empty(el, NAVMSG);
-    TT.chart(el, rows('nav_tbl').filter((r) => r.hist.length).map((r) => ({ name: r.sym, color: r.color, width: ['BDRY', 'BWET'].includes(r.sym) ? 2.6 : 1.2, dash: !['BDRY', 'BWET'].includes(r.sym), values: r.hist.map((d) => ({ x: D(d.date), y: d.close / r.hist[0].close * 100 })) })),
-      { height: 260, yFmt: (v) => N(v, 0), tipFmt: (v) => N(v, 1), refs: [{ y: 100, label: '100' }] });
+    // log scale (plotted as log10 of the index): one series can move 40× while the others move ±50%
+    TT.chart(el, rows('nav_tbl').filter((r) => r.hist.length).map((r) => ({ name: r.sym, color: r.color, width: ['BDRY', 'BWET'].includes(r.sym) ? 2.6 : 1.2, dash: !['BDRY', 'BWET'].includes(r.sym), values: r.hist.map((d) => ({ x: D(d.date), y: Math.log10(d.close / r.hist[0].close * 100) })) })),
+      { height: 260, yFmt: (v) => N(Math.pow(10, v), 0), tipFmt: (v) => N(Math.pow(10, v), 1), refs: [{ y: 2, label: '100' }] });
   });
 
   // ---------- 2. DTIC: TÜİK foreign trade, USD ----------
@@ -69,7 +70,7 @@
     const ton = (window.TTship && window.TTship.mon) || [];
     t.slice().reverse().slice(0, 13).forEach((x) => { const c = tr(tb); const s = ton.find((z) => z.m === x.m);
       c(x.m, 'hi'); c(N(x.exp, 1), 'r yl'); tone(c(PC(x.exp_y), 'r'), x.exp_y); c(N(x.imp, 1), 'r'); tone(c(PC(x.imp_y), 'r'), -(x.imp_y || 0)); tone(c(SG(x.bal, 1), 'r'), x.bal); c(N(x.cov, 1) + '%', 'r');
-      const gap = s && isN(s.exp_y) && isN(x.exp_y) ? x.exp_y - s.exp_y : null; c(s ? PC(s.exp_y) : '—', 'r mu'); c(isN(gap) ? SG(gap, 1, ' puan') : '—', 'r mu'); });
+      const gap = s && isN(s.exp_y) && isN(x.exp_y) ? x.exp_y - s.exp_y : null; c(s ? PC(s.exp_y) : '—', 'r mu'); c(isN(gap) ? SG(gap, 1) : '—', 'r mu'); });
   });
   kv('dt-k-last', () => { const t = rows('dt_trade'); const x = t[t.length - 1]; return x && { text: '$' + N(x.exp, 1) + 'mr' }; });
   kv('dt-k-last-c', () => { const t = rows('dt_trade'); const x = t[t.length - 1]; return x && { text: 'ihracat ' + x.m + ' · yıllık ' + PC(x.exp_y), tone: x.exp_y }; });

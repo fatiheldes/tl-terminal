@@ -21,13 +21,14 @@ log.push('BOSPORUS: ' + (bos.features || []).map((f) => new Date(f.attributes.da
 const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: 1440, height: 900 } });
 pg.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') log.push('console.' + m.type() + ': ' + m.text().slice(0, 300)); });
 pg.on('pageerror', (e) => log.push('PAGEERROR ' + e.message.slice(0, 300)));
-await pg.goto('file://' + process.cwd() + '/index.html');
+await pg.goto(process.env.PAGE_URL || ('file://' + process.cwd() + '/index.html'), { waitUntil: 'load', timeout: 120000 });
 await pg.click('button[data-tab="ship"]');
 await pg.waitForFunction(() => window.TTship && window.TTship.st !== 'loading', null, { timeout: 90000 }).catch(() => log.push('TTship not ready after 90s'));
 await pg.waitForTimeout(3000);
 log.push('STATE: ' + await pg.evaluate(() => { const S = window.TTship || {}; return JSON.stringify({ st: S.st, err: S.err, last: S.last, tr: S.tr && S.tr.length, ports: S.ports && S.ports.length, chkErr: S.chkErr, chk: (S.chk || []).map((c) => c.id + ':' + c.last + ':' + Math.round(c.n7) + ':' + (c.yoy == null ? 'na' : c.yoy.toFixed(1))), mon: S.mon && S.mon.map((m) => m.m).slice(-4) }); }));
 for (const fn of ['TRPT', 'CHKP', 'DTIC', 'NAVL', 'AIS']) {
-  await pg.click(`#ship .fnbar button[data-fn="${fn}"]`); await pg.waitForTimeout(fn === 'AIS' ? 8000 : 2000);
+  await pg.click(`#ship .fnbar button[data-fn="${fn}"]`); await pg.waitForTimeout(fn === 'AIS' ? 20000 : 2000);
+  if (fn === 'AIS') log.push('AIS frames: ' + pg.frames().map((f) => f.url().slice(0, 80)).join(' | '));
   await pg.locator('#ship').screenshot({ path: `${out}/${fn}.png` });
 }
 fs.writeFileSync(out + '/log.txt', log.join('\n') + '\n'); console.log(log.join('\n'));
