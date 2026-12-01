@@ -28,3 +28,8 @@ Dosya yoksa ilgili panel "veri bekleniyor" yazar, sayfa bozulmaz.
 | `data/trade.txt` | EVDS `get_series_data` · aylık · TÜİK toplam ihracat ve ithalat (USD), son 36 ay | SHIPPING › DTIC A/B |
 
 `trade.txt` sütunları adla eşleşir: adında `IHRACAT` geçen sütun ihracat, `ITHALAT` geçen ithalat sayılır (birim değer/miktar endeksleri hariç), birim otomatik ölçeklenir. Önerilen seriler `TP.IHRACATBEC.9999` ve `TP.ITHALATBEC.9999`; EVDS'de `search_series "ihracat BEC"` ile doğrulanmalı.
+
+## Veri güncellemesi (otomatik)
+`.github/workflows/update.yml` hafta içi 09:35, 13:35 ve 17:35'te (İstanbul) `fetch/fetch.py`'yi çalıştırır: veriyi herkese açık Borsa MCP sunucusundan (EVDS dahil) çeker, `data/*.txt` dosyalarını yazar, `build.py` ile sayfayı üretir ve push eder. Claude kullanılmaz. 09:35 turu sabah dosyalarını da (makro, fonlar, ısı haritası, uzun geçmişler) yeniler. Elle çalıştırmak için: Actions › Data update › Run workflow (`dry_run` seçeneği push etmez).
+Web'den derlenen dosyalar (`wgb`, `news`, `kap`, `gundem`, `lig`) ve elle tutulan anlık görüntüler (`cds`, `ratings`, `tr_ratings`, `bills_hist`, `rates_hist`) bu akışta güncellenmez.
+`.github/workflows/shipcheck.yml`: SHIPPING sekmesini gerçek tarayıcıda açıp ekran görüntüsü alan tanı aracı (yalnız elle).
