@@ -1,6 +1,6 @@
 ## metadata
 source: Anadolu Ajansı, Google Haberler (RSS; başlıklar yayımlandığı gibi)
-updated: 2026-12-01 20:26 Istanbul
+updated: 2026-12-01 20:28 Istanbul
 ## data
 ```tsv
 date	time	category	headline	source	url
@@ -14,7 +14,7 @@ date	time	category	headline	source	url
 2026-12-01	13:18	Politika	Tuncer Bakırhan'dan YENİ Parti'ye komisyon tepkisi: Demokratikleşme adımlarını nasıl attıracaksınız?	BirGün Gazetesi	https://news.google.com/rss/articles/CBMizwFBVV95cUxNWFJ5a1FBY1YwVjlQSWlnQ0J3ODFlbkFfMEFOUFBLUmxmMExQd1NONzJLMV9ON2k4LVg3LTQ4NE5Pak41MExSc0pDdzJHdF85bldpYV96Q0wyRTBDRGt2dnNXN0JhdGl5U3JweXUwQmNsellDSzRCZlM5a01zSThDMnRxZEUtYlhNZnpNZmZtLVdwWlgwYnVPOFlUSFhkMVpDd1J6Nk9IblU1eERjRzcxX0g4aVdZQzJCYUE5MmFRLUZRZ0VkdTFSaWJQNWR4dmM?oc=5
 2026-12-01	13:11	Politika	Gökmen Çiçek Kayseri’ye veda etti! Binlerce vatandaş gözyaşlarıyla uğurladı	Sözcü Gazetesi	https://news.google.com/rss/articles/CBMifkFVX3lxTE9iWUJxbS1TTGpCVkZoQzlnMVBBRDZpYURWRFRGWk84ZEY4V1ZBTVhvUlpOUFZqM0JfRl92bGdUN2pxTUVraHh2cGdVR0JVeGpwZlRBQjlBem9NXzFfU2hILVQybmtJY3dweGJoWWNzcWtVQ1A5V09fNXNTTm84UdIBgwFBVV95cUxNYnZmdjVQbk1fem9GeVlZQmdrYno0Z0hEWGJZUGJQUkU5OHZDMjZmQkhvQkI4bTJRU3U3N3BBSXVQVjc1aks2U0JTblRpTHZoUVVSX2xZMkM3OENMQWhNTE9YLTlWbzFEaVhkOUZ4YlJybTZkazVQcTNuMktVNmdTOTBzQQ?oc=5
 2026-12-01	13:08	Politika	Cinayet kurbanı Süper Lig ekibinin eski futbolcusu çıktı	Sözcü Gazetesi	https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDJqWmpBdGxDM2F1MnBBN0NaX0FDMzJSRjMweXQ2S2ZZelZRU0ZkNWJpX1ZlUVlaSGJZWGdxY21HYzVXSlY3WWRxMXM0d1U0ZDRROHh6OWJLeVFsWXVmM2lNT09NazB6NWtFVFZQalFVWF9YaHdXT3l3d2JiNDdUNFM3QlNNeW5PUjg3TENZRmhuc00?oc=5
-2026-12-01	12:42	Politika	Fon soruşturmasında gözaltına alınan 13 şüpheli adliyede	Hürriyet	https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmVMeXZUVG5taU9lUWVmMmoyUno1MlNxVlRiQ1RjYnZEdVgzNFI3VXZoUXhaRTFINjNTc290clVoWjBFaTJUeDBlR1dTeWpRUi02MXRKcUtiTnlUQVR6Wm95YWhrR29PUlE0eWZoNHIta2hUamNpSkRNZUlnd2JGVzVoZ3Q4NWJuRC1PWVlnLU9ZUDdjYlpuZlJKbHlfUWp2eDREbg?oc=5
+2026-12-01	12:42	Politika	Sermaye piyasası soruşturması: 3 şüpheliye tutuklama talebi	Hürriyet	https://news.google.com/rss/articles/CBMipAFBVV95cUxPNXhWTjBYcDNlYzQxNTMtVDdad0pocFRFMDd3MWQ3V0hWekw1RkNyWldKNV9rSmkyczRDSDh3X0RycVlsbTltVTF1WW4zVzdZeVJyRWxFWTY1T2xpNnR6ckpoNEF3M0prb1Z5QktpRkhlRDdUeG1tTC12YjZQUEhNOU9VaklKb0ZpcWFKbmVBNFFuMEt4TFhTZGRHY2swV2JSdVNOYg?oc=5
 2026-12-01	12:31	Politika	Antalya'da heyecan verici keşif! Bakan Ersoy duyurdu: Yerin 3 metre altından çıkarıldı	Hürriyet	https://news.google.com/rss/articles/CBMixgFBVV95cUxPT1U2WGV3cVpmTUg3MldRMWQ4RWZNb3hHRmRYM1RRVE95Rkd4OTdNUjV2UFNrNFRNc3ZvQlFQeWVINk5CZnFjT2hjYjJyMmtweWJQRGg4YUZIZjYydm1pVkpIMEZ1TjRkWHlMN3hyMG5UaHdHT1RkMUY1bnZmMWRXNGc1Q3VPaUxWRFNja045T042WnV1ekNUVDlHYTR5Ui1Dd0pVenoyTk9uWlJxZWlKekkzVFV3djRjbUhUTGJSR0x6VmVYTkE?oc=5
 2026-12-01	18:21	Ekonomi	Borsa günü yükselişle tamamladı	Anadolu Ajansı	https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4144317
 2026-12-01	16:36	Ekonomi	Putin yapay zeka yatırımlarındaki risklere dikkati çekti	Anadolu Ajansı	https://www.aa.com.tr/tr/ekonomi/putin-yapay-zeka-yatirimlarindaki-risklere-dikkati-cekti/4144167
