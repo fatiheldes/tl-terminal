@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^OVX, ^GVZ, ^VXEEM, ^VXTLT, ^VXSLV
-timestamp: 2026-12-01T15:09:14.507599
+timestamp: 2026-12-01T17:45:19.710984
 source: yfinance
 successful_count: 5
 failed_count: 0
