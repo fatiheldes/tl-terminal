@@ -366,48 +366,53 @@ async def heatmap(client, name, code, market):
         return
     names = dict(comps)
     syms = list(dict.fromkeys(s for s, _ in comps))
-    # Indicators are computed here from daily closes, the same way for BIST and Nasdaq: the tool's own
+    # Indicators are computed here from ~3 months of daily closes, the same way for BIST and Nasdaq: the tool's own
     # technical output had a flat MACD signal for US stocks and a constant "yatay" trend for BIST.
-    start = iso(TODAY - dt.timedelta(days=150))
-
+    # The server returns daily bars only for windows of at most 30 days (longer ones are resampled to weekly),
+    # so ~3 months of closes come from three 29-day windows.
+    wins = [(TODAY - dt.timedelta(days=a), TODAY - dt.timedelta(days=b)) for a, b in ((89, 60), (59, 30), (29, 0))]
     why = []
+    got = {}
 
-    async def closes(batch):
-        try:
-            t = await call(client, 'get_historical_data', {'symbol': batch, 'market': market, 'start_date': start, 'end_date': iso(TODAY)})
-        except Exception as e:  # noqa: BLE001
-            why.append(str(e)[:120])
-            raise
+    def parse_bars(t, batch):
         head, rows = tsv_block(t)
         res = {}
-        if not head or 'data' not in head:
-            why.append('no data table: ' + t[:200].replace('\n', ' | '))
+        if not head:
+            why.append('no table: ' + t[:160].replace('\n', ' | '))
             return res
-        for r in rows:
-            rec = dict(zip(head, r))
-            if rec.get('bar_interval', 'daily') not in ('', 'daily', '1d'):
-                why.append('bar_interval=' + rec.get('bar_interval', ''))
-                continue  # resampled (weekly) answers are useless here
-            try:
-                bars = sorted(((str(b['date'])[:10], float(b['close'])) for b in json.loads(rec['data']) if b.get('close') is not None))
-            except Exception:  # noqa: BLE001
-                continue
-            if bars:
-                res[rec.get('symbol', '').strip()] = [c for _, c in bars]
+        if 'data' in head:  # multi-symbol layout: one row per symbol, bars as JSON
+            for r in rows:
+                rec = dict(zip(head, r))
+                if rec.get('bar_interval', 'daily') not in ('', 'daily', '1d'):
+                    why.append('bar_interval=' + rec.get('bar_interval', ''))
+                    continue
+                try:
+                    res[rec.get('symbol', '').strip()] = {str(b['date'])[:10]: float(b['close']) for b in json.loads(rec['data']) if b.get('close') is not None}
+                except Exception:  # noqa: BLE001
+                    pass
+        elif 'date' in head and 'close' in head and len(batch) == 1:  # single-symbol layout
+            di, ci = head.index('date'), head.index('close')
+            res[batch[0]] = {r[di][:10]: float(r[ci]) for r in rows if len(r) > ci and r[ci].strip() not in ('', 'nan')}
         return res
 
-    got = {}
-    for res in await asyncio.gather(*[closes(syms[i:i + 5]) for i in range(0, len(syms), 5)], return_exceptions=True):
-        if isinstance(res, dict):
-            got.update(res)
-    missing = [x for x in syms if len(got.get(x, [])) < 60]
-    for res in await asyncio.gather(*[closes([x]) for x in missing], return_exceptions=True):  # one at a time if a batch came back short
-        if isinstance(res, dict):
-            got.update(res)
+    async def fetch_batch(batch):
+        for a, b in wins:
+            try:
+                t = await call(client, 'get_historical_data', {'symbol': batch, 'market': market, 'start_date': iso(a), 'end_date': iso(b)})
+            except Exception as e:  # noqa: BLE001
+                why.append(str(e)[:120])
+                continue
+            for sym, bars in parse_bars(t, batch).items():
+                got.setdefault(sym, {}).update(bars)
+
+    await asyncio.gather(*[fetch_batch(syms[i:i + 10]) for i in range(0, len(syms), 10)])
+    short = [x for x in syms if len(got.get(x, {})) < 52]
+    if short and len(short) <= 20:  # a batch that failed: try those symbols one by one
+        await asyncio.gather(*[fetch_batch([x]) for x in short])
     out = []
     for sym in syms:
-        c = got.get(sym, [])
-        if len(c) < 60:
+        c = [v for _, v in sorted(got.get(sym, {}).items())]
+        if len(c) < 52:
             continue
         ind = indicators(c)
         out.append([sym, names.get(sym, '')] + [n4(ind[k]) for k in ('price', 'chg1d', 'chg5d', 'chg1m', 'rsi', 'macd', 'macd_signal', 'macd_hist', 'ma20', 'ma50')] + [ind['trend']])
