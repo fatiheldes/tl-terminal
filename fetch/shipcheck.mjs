@@ -32,6 +32,7 @@ for (const fn of FNS) {
   await pg.click(`#${TAB} .fnbar button[data-fn="${fn}"]`); await pg.waitForTimeout(fn === 'AIS' ? 20000 : 2000);
   if (fn === 'AIS') log.push('AIS frames: ' + pg.frames().map((f) => f.url().slice(0, 80)).join(' | '));
   await pg.locator('#' + TAB).screenshot({ path: `${out}/${fn}.png` });
+  if (process.env.CLICK) { for (const sel of process.env.CLICK.split(';')) { const l = pg.locator(`#${TAB} .fsub[data-fn="${fn}"] ` + sel).first(); if (await l.count()) await l.click(); } await pg.waitForTimeout(800); await pg.locator('#' + TAB).screenshot({ path: `${out}/${fn}_2.png` }); }
 }
 fs.writeFileSync(out + '/log.txt', log.join('\n') + '\n'); console.log(log.join('\n'));
 await b.close();
