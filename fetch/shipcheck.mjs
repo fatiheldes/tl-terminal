@@ -19,7 +19,7 @@ const bos = await q('Daily_Chokepoints_Data', { where: `portid='chokepoint3' AND
 log.push('BOSPORUS: ' + (bos.features || []).map((f) => new Date(f.attributes.date).toISOString().slice(5, 10) + ':' + f.attributes.n_total).join(' '));
 for (const u of ['https://www.vesselfinder.com/aismap.js', 'https://www.vesselfinder.com/aismap?zoom=11&lat=41.12&lon=29.06&width=100%25&height=560&names=true']) { try { const r = await fetch(u); const x = await r.text(); if (u.endsWith('.js')) fs.writeFileSync(out + '/aismap.js', x); log.push('VF ' + r.status + ' ' + u.slice(30, 60) + ' :: ' + x.slice(0, 200).replace(/\s+/g, ' ')); } catch (e) { log.push('VF ERR ' + e.message); } }
 // 3) the page
-const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: 1440, height: 900 } });
+const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: 1440, height: 900 }, userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' });
 pg.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') log.push('console.' + m.type() + ': ' + m.text().slice(0, 300)); });
 pg.on('pageerror', (e) => log.push('PAGEERROR ' + e.message.slice(0, 300)));
 await pg.goto(process.env.PAGE_URL || ('file://' + process.cwd() + '/index.html'), { waitUntil: 'load', timeout: 120000 });
