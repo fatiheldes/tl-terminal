@@ -108,7 +108,7 @@
     data = data.filter((d) => isN(d.v)); if (!data.length) return;
     const nref = (o.refs || []).filter((rf) => isN(rf.v)).length; const rh = o.rh || 17, W = Math.max(300, el.clientWidth), m = { t: nref ? 6 + nref * 12 : 6, r: 54, b: 18, l: o.lw || 190 }, H = m.t + m.b + data.length * rh;
     const vals = data.map((d) => d.v).concat((o.refs || []).map((r) => r.v).filter(isN), [0]);
-    const x = d3.scaleLinear().domain(d3.extent(vals)).nice().range([m.l, W - m.r]);
+    const x = d3.scaleLinear().domain(o.domain || d3.extent(vals)).nice().range([m.l, W - m.r]);
     const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', el.getAttribute('aria-label') || 'Bar chart');
     svg.append('g').attr('class', 'grid').attr('transform', `translate(0,${m.t})`).call(d3.axisTop(x).ticks(6).tickSize(-(H - m.t - m.b)).tickFormat(''));
     svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(6).tickFormat((v) => o.fmt ? o.fmt(v) : v + '%'));

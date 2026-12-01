@@ -411,7 +411,7 @@ window.TT_RAW = {"rates": "Bugünün tarihi: 01-12-2026\n\n| Tarih | TP_BISTTLRE
 <div class="ht-grid" data-draw="tc-grid" aria-label="Technical heatmap"></div><div class="ht-legend" data-draw="tc-leg"></div></div></div>
 <div class="g w2" style="margin-top:4px">
 <div class="pn"><h2><span class="n">TECH 2</span>Rating distribution<span class="s">number of stocks per technical rating</span></h2><div class="bd"><div data-draw="tc-dist" aria-label="Rating distribution"></div></div></div>
-<div class="pn"><h2><span class="n">TECH 3</span>Market breadth<span class="s">share of stocks meeting each condition · line: 50%</span></h2><div class="bd"><div data-draw="tc-breadth" aria-label="Market breadth"></div></div></div>
+<div class="pn"><h2><span class="n">TECH 3</span>Market breadth<span class="s">share of stocks meeting each condition · bars start at 50%</span></h2><div class="bd"><div data-draw="tc-breadth" aria-label="Market breadth"></div></div></div>
 </div>
 <div class="pn" style="margin-top:4px"><h2><span class="n">TECH 4</span>Technical screener<span class="s">click a column header to sort · screen and search above apply</span></h2><div class="bd"><div class="tw" style="max-height:620px;overflow:auto" data-draw="tc-tbl"></div></div></div>
 <div class="g w2" style="margin-top:4px">
@@ -3523,7 +3523,7 @@ window.FI = (function () {
     data = data.filter((d) => isN(d.v)); if (!data.length) return;
     const nref = (o.refs || []).filter((rf) => isN(rf.v)).length; const rh = o.rh || 17, W = Math.max(300, el.clientWidth), m = { t: nref ? 6 + nref * 12 : 6, r: 54, b: 18, l: o.lw || 190 }, H = m.t + m.b + data.length * rh;
     const vals = data.map((d) => d.v).concat((o.refs || []).map((r) => r.v).filter(isN), [0]);
-    const x = d3.scaleLinear().domain(d3.extent(vals)).nice().range([m.l, W - m.r]);
+    const x = d3.scaleLinear().domain(o.domain || d3.extent(vals)).nice().range([m.l, W - m.r]);
     const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', el.getAttribute('aria-label') || 'Bar chart');
     svg.append('g').attr('class', 'grid').attr('transform', `translate(0,${m.t})`).call(d3.axisTop(x).ticks(6).tickSize(-(H - m.t - m.b)).tickFormat(''));
     svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(6).tickFormat((v) => o.fmt ? o.fmt(v) : v + '%'));
@@ -5313,17 +5313,17 @@ window.FI = (function () {
   const share = (r, f) => (r.length ? r.filter(f).length / r.length * 100 : null);
   const kv = (name, fn) => dash.draw(name, (el) => { const r = data(); el.textContent = r.length ? fn(r) : '—'; });
   kv('tc-k-adv', (r) => r.filter((x) => x.chg1d > 0).length + ' / ' + r.filter((x) => x.chg1d < 0).length);
-  kv('tc-k-adv-c', (r) => 'advancers / decliners · ' + UNI[st.u] + ' · median 1D ' + PC(d3.median(r, (x) => x.chg1d)));
+  kv('tc-k-adv-c', (r) => 'last session · median ' + PC(d3.median(r, (x) => x.chg1d)));
   kv('tc-k-ma', (r) => N(share(r, (x) => x.price > x.sma50), 0) + '%');
-  kv('tc-k-ma-c', (r) => 'above SMA50 · SMA20 ' + N(share(r, (x) => x.price > x.sma20), 0) + '% · SMA200 ' + N(share(r, (x) => x.price > x.sma200), 0) + '%');
+  kv('tc-k-ma-c', (r) => 'SMA20 ' + N(share(r, (x) => x.price > x.sma20), 0) + '% · SMA200 ' + N(share(r, (x) => x.price > x.sma200), 0) + '%');
   kv('tc-k-gc', (r) => N(share(r, (x) => x.sma50 > x.sma200), 0) + '%');
-  kv('tc-k-gc-c', (r) => 'SMA50 above SMA200 · MACD crosses ≤5d ↑' + r.filter((x) => x.macd_cross > 0).length + ' ↓' + r.filter((x) => x.macd_cross < 0).length);
+  kv('tc-k-gc-c', (r) => 'SMA50 > SMA200 · MACD cross 5d ↑' + r.filter((x) => x.macd_cross > 0).length + ' ↓' + r.filter((x) => x.macd_cross < 0).length);
   kv('tc-k-hl', (r) => r.filter((x) => x.price >= 0.97 * x.hi52).length + ' / ' + r.filter((x) => x.price <= 1.03 * x.lo52).length);
   kv('tc-k-hl-c', () => 'within 3% of 52W high / low');
   kv('tc-k-adx', (r) => N(d3.median(r, (x) => x.adx), 1));
-  kv('tc-k-adx-c', (r) => 'median ADX · trending (≥25) up ' + r.filter((x) => x.adx >= 25 && x.pdi > x.mdi).length + ' · down ' + r.filter((x) => x.adx >= 25 && x.mdi > x.pdi).length);
+  kv('tc-k-adx-c', (r) => 'median ADX · ≥25: ' + r.filter((x) => x.adx >= 25 && x.pdi > x.mdi).length + ' up / ' + r.filter((x) => x.adx >= 25 && x.mdi > x.pdi).length + ' down');
   kv('tc-k-rt', (r) => { const m = d3.mean(r, (x) => x.rating); return (m > 0 ? '+' : '') + N(m, 2); });
-  kv('tc-k-rt-c', (r) => LABEL(d3.mean(r, (x) => x.rating)) + ' on average · bullish ' + r.filter((x) => x.rating >= 0.15).length + ' · bearish ' + r.filter((x) => x.rating <= -0.15).length);
+  kv('tc-k-rt-c', (r) => LABEL(d3.mean(r, (x) => x.rating)) + ' · ' + r.filter((x) => x.rating >= 0.15).length + ' bull / ' + r.filter((x) => x.rating <= -0.15).length + ' bear');
 
   // ---- heatmap tiles
   dash.draw('tc-grid', (el) => {
@@ -5355,14 +5355,14 @@ window.FI = (function () {
   // ---- distribution and breadth bars
   dash.draw('tc-dist', (el) => {
     const r = data(); if (!r.length) { el.replaceChildren(); return; }
-    const B = [['Strong bullish', (v) => v >= 0.5], ['Bullish', (v) => v >= 0.15 && v < 0.5], ['Neutral', (v) => v > -0.15 && v < 0.15], ['Bearish', (v) => v > -0.5 && v <= -0.15], ['Strong bearish', (v) => v <= -0.5]];
-    TT.hbars(el, B.map(([l, f]) => ({ label: l, v: r.filter((x) => isN(x.rating) && f(x.rating)).length })), { lw: 110, rh: 22, fmt: (v) => N(v, 0) + ' stocks' });
+    const B = [['Strong bullish', (v) => v >= 0.5, PAL[4]], ['Bullish', (v) => v >= 0.15 && v < 0.5, '#2e9a58'], ['Neutral', (v) => v > -0.15 && v < 0.15, '#777'], ['Bearish', (v) => v > -0.5 && v <= -0.15, '#b04040'], ['Strong bearish', (v) => v <= -0.5, PAL[-4]]];
+    TT.hbars(el, B.map(([l, f, c]) => ({ label: l, v: r.filter((x) => isN(x.rating) && f(x.rating)).length, color: c })), { lw: 110, rh: 22, fmt: (v) => N(v, 0) });
   });
   dash.draw('tc-breadth', (el) => {
     const r = data(); if (!r.length) { el.replaceChildren(); return; }
     const items = [['Price > SMA20', (x) => x.price > x.sma20], ['Price > SMA50', (x) => x.price > x.sma50], ['Price > SMA200', (x) => x.price > x.sma200], ['SMA50 > SMA200', (x) => x.sma50 > x.sma200],
       ['MACD > signal', (x) => x.macd > x.macd_signal], ['+DI > −DI', (x) => x.pdi > x.mdi], ['RSI > 50', (x) => x.rsi > 50], ['Stochastic %K > 50', (x) => x.stoch_k > 50]];
-    TT.hbars(el, items.map(([l, f]) => ({ label: l, v: share(r, f) - 50 })), { lw: 130, rh: 20, fmt: (v) => N(v + 50, 0) + '%', refs: [{ v: 0, label: '50%', color: '#888' }] });
+    TT.hbars(el, items.map(([l, f]) => ({ label: l, v: share(r, f) - 50 })), { lw: 130, rh: 20, fmt: (v) => N(v + 50, 0) + '%', domain: [-50, 50] }); // bars grow from the 50% line
   });
 
   // ---- screener table (click a header to sort)

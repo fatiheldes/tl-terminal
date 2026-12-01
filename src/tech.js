@@ -89,17 +89,17 @@
   const share = (r, f) => (r.length ? r.filter(f).length / r.length * 100 : null);
   const kv = (name, fn) => dash.draw(name, (el) => { const r = data(); el.textContent = r.length ? fn(r) : '—'; });
   kv('tc-k-adv', (r) => r.filter((x) => x.chg1d > 0).length + ' / ' + r.filter((x) => x.chg1d < 0).length);
-  kv('tc-k-adv-c', (r) => 'advancers / decliners · ' + UNI[st.u] + ' · median 1D ' + PC(d3.median(r, (x) => x.chg1d)));
+  kv('tc-k-adv-c', (r) => 'last session · median ' + PC(d3.median(r, (x) => x.chg1d)));
   kv('tc-k-ma', (r) => N(share(r, (x) => x.price > x.sma50), 0) + '%');
-  kv('tc-k-ma-c', (r) => 'above SMA50 · SMA20 ' + N(share(r, (x) => x.price > x.sma20), 0) + '% · SMA200 ' + N(share(r, (x) => x.price > x.sma200), 0) + '%');
+  kv('tc-k-ma-c', (r) => 'SMA20 ' + N(share(r, (x) => x.price > x.sma20), 0) + '% · SMA200 ' + N(share(r, (x) => x.price > x.sma200), 0) + '%');
   kv('tc-k-gc', (r) => N(share(r, (x) => x.sma50 > x.sma200), 0) + '%');
-  kv('tc-k-gc-c', (r) => 'SMA50 above SMA200 · MACD crosses ≤5d ↑' + r.filter((x) => x.macd_cross > 0).length + ' ↓' + r.filter((x) => x.macd_cross < 0).length);
+  kv('tc-k-gc-c', (r) => 'SMA50 > SMA200 · MACD cross 5d ↑' + r.filter((x) => x.macd_cross > 0).length + ' ↓' + r.filter((x) => x.macd_cross < 0).length);
   kv('tc-k-hl', (r) => r.filter((x) => x.price >= 0.97 * x.hi52).length + ' / ' + r.filter((x) => x.price <= 1.03 * x.lo52).length);
   kv('tc-k-hl-c', () => 'within 3% of 52W high / low');
   kv('tc-k-adx', (r) => N(d3.median(r, (x) => x.adx), 1));
-  kv('tc-k-adx-c', (r) => 'median ADX · trending (≥25) up ' + r.filter((x) => x.adx >= 25 && x.pdi > x.mdi).length + ' · down ' + r.filter((x) => x.adx >= 25 && x.mdi > x.pdi).length);
+  kv('tc-k-adx-c', (r) => 'median ADX · ≥25: ' + r.filter((x) => x.adx >= 25 && x.pdi > x.mdi).length + ' up / ' + r.filter((x) => x.adx >= 25 && x.mdi > x.pdi).length + ' down');
   kv('tc-k-rt', (r) => { const m = d3.mean(r, (x) => x.rating); return (m > 0 ? '+' : '') + N(m, 2); });
-  kv('tc-k-rt-c', (r) => LABEL(d3.mean(r, (x) => x.rating)) + ' on average · bullish ' + r.filter((x) => x.rating >= 0.15).length + ' · bearish ' + r.filter((x) => x.rating <= -0.15).length);
+  kv('tc-k-rt-c', (r) => LABEL(d3.mean(r, (x) => x.rating)) + ' · ' + r.filter((x) => x.rating >= 0.15).length + ' bull / ' + r.filter((x) => x.rating <= -0.15).length + ' bear');
 
   // ---- heatmap tiles
   dash.draw('tc-grid', (el) => {
@@ -131,14 +131,14 @@
   // ---- distribution and breadth bars
   dash.draw('tc-dist', (el) => {
     const r = data(); if (!r.length) { el.replaceChildren(); return; }
-    const B = [['Strong bullish', (v) => v >= 0.5], ['Bullish', (v) => v >= 0.15 && v < 0.5], ['Neutral', (v) => v > -0.15 && v < 0.15], ['Bearish', (v) => v > -0.5 && v <= -0.15], ['Strong bearish', (v) => v <= -0.5]];
-    TT.hbars(el, B.map(([l, f]) => ({ label: l, v: r.filter((x) => isN(x.rating) && f(x.rating)).length })), { lw: 110, rh: 22, fmt: (v) => N(v, 0) + ' stocks' });
+    const B = [['Strong bullish', (v) => v >= 0.5, PAL[4]], ['Bullish', (v) => v >= 0.15 && v < 0.5, '#2e9a58'], ['Neutral', (v) => v > -0.15 && v < 0.15, '#777'], ['Bearish', (v) => v > -0.5 && v <= -0.15, '#b04040'], ['Strong bearish', (v) => v <= -0.5, PAL[-4]]];
+    TT.hbars(el, B.map(([l, f, c]) => ({ label: l, v: r.filter((x) => isN(x.rating) && f(x.rating)).length, color: c })), { lw: 110, rh: 22, fmt: (v) => N(v, 0) });
   });
   dash.draw('tc-breadth', (el) => {
     const r = data(); if (!r.length) { el.replaceChildren(); return; }
     const items = [['Price > SMA20', (x) => x.price > x.sma20], ['Price > SMA50', (x) => x.price > x.sma50], ['Price > SMA200', (x) => x.price > x.sma200], ['SMA50 > SMA200', (x) => x.sma50 > x.sma200],
       ['MACD > signal', (x) => x.macd > x.macd_signal], ['+DI > −DI', (x) => x.pdi > x.mdi], ['RSI > 50', (x) => x.rsi > 50], ['Stochastic %K > 50', (x) => x.stoch_k > 50]];
-    TT.hbars(el, items.map(([l, f]) => ({ label: l, v: share(r, f) - 50 })), { lw: 130, rh: 20, fmt: (v) => N(v + 50, 0) + '%', refs: [{ v: 0, label: '50%', color: '#888' }] });
+    TT.hbars(el, items.map(([l, f]) => ({ label: l, v: share(r, f) - 50 })), { lw: 130, rh: 20, fmt: (v) => N(v + 50, 0) + '%', domain: [-50, 50] }); // bars grow from the 50% line
   });
 
   // ---- screener table (click a header to sort)
