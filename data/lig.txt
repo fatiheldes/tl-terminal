@@ -1,13 +1,13 @@
 ## metadata
 source: ESPN · 2026/2027 Turkish Super Lig
-updated: 2026-12-01 20:23 Istanbul
+updated: 2026-12-01 20:26 Istanbul
 ## data
 ```tsv
 rank	team	played	won	drawn	lost	gd	points
 1	Galatasaray	13	10	2	1	13	32
 2	Trabzonspor	13	10	1	2	20	31
 3	Beşiktaş	13	8	2	3	13	26
-4	Amed SFK	13	8	2	3	12	26
+4	Amedspor	13	8	2	3	12	26
 5	Fenerbahçe	13	7	2	4	22	23
 6	Başakşehir	13	7	2	4	8	23
 7	Kasımpaşa	13	6	5	2	6	23
