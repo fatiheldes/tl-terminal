@@ -5338,7 +5338,7 @@ window.FI = (function () {
     kv(k + '-k-n', (r) => String(r.length));
     kv(k + '-k-n-c', () => { const u = meta(id); return 'hisse · ' + (u ? 'veri ' + u : 'günlük kapanış'); });
     kv(k + '-k-pos', (r) => r.filter((x) => x.score >= 1).length + ' / ' + r.filter((x) => x.score <= -1).length);
-    kv(k + '-k-pos-c', (r) => { const c = r.filter((x) => isN(x.chg1d)); return 'skor · nötr ' + r.filter((x) => x.score === 0).length + (c.length ? ' · 1G yükselen/düşen ' + c.filter((x) => x.chg1d > 0).length + '/' + c.filter((x) => x.chg1d < 0).length : ''); });
+    kv(k + '-k-pos-c', (r) => { const c = r.filter((x) => isN(x.chg1d)); return (c.length ? '1G ↑' + c.filter((x) => x.chg1d > 0).length + ' ↓' + c.filter((x) => x.chg1d < 0).length + ' · ' : '') + 'skor nötr ' + r.filter((x) => x.score === 0).length; });
     kv(k + '-k-rsi', (r) => N(d3.mean(r.filter((x) => isN(x.rsi)), (x) => x.rsi), 1));
     kv(k + '-k-rsi-c', (r) => 'ortalama RSI(14) · medyan ' + N(d3.median(r.filter((x) => isN(x.rsi)), (x) => x.rsi), 1));
     kv(k + '-k-os', (r) => String(r.filter((x) => isN(x.rsi) && x.rsi <= 30).length));
