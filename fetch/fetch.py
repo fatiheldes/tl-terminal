@@ -355,11 +355,8 @@ def components(t):
 async def heatmap(client, name, code, market):
     try:
         t = await call(client, 'get_index_data', {'code': code, 'market': market, 'include_components': True})
-    except Exception as e:  # noqa: BLE001
-        keep(name, str(e))
-        if not SECOND_PASS:
-            RETRY.append((name, lambda: heatmap(client, name, code, market)))
-        return
+    except Exception as e:  # noqa: BLE001  (the constituent list rarely changes: fall back to the file's)
+        t = str(e)
     comps = components(t)
     if len(comps) < 20:  # fall back to the universe already in the file
         head, rows = tsv_block((DATA / f'{name}.txt').read_text(encoding='utf-8'))
