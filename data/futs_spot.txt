@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^NDX
-timestamp: 2026-12-03T08:09:53.155302
+timestamp: 2026-12-03T12:56:14.454121
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -14,4 +14,4 @@ current_price: 27367.5605
 volume: 8325980000
 week_52_high: 31361.3691
 week_52_low: 22841.4199
-avg_volume: 8683221290
+avg_volume: 8694928387
