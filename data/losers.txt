@@ -1,28 +1,11 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-02T15:09:07.495841
+timestamp: 2026-12-03T08:34:04.493378
 source: borsapy
 successful_count: 1
 failed_count: 0
 index: XU100
 preset: big_losers
 timeframe: 1d
-## stocks
-```tsv
-symbol	name	close	change	volume	additional_indicators
-TOASO	TOASO	247.1	-3.29	3361282	{}
-BRSAN	BRSAN	672.5	-3.24	1421584	{}
-AKSEN	AKSEN	61.8	-3.13	4843614	{}
-SASA	SASA	1.39	-5.44	2439707951	{}
-RYSAS	RYSAS	23.08	-3.11	3807275	{}
-AKSA	AKSA	10.5	-3.93	14917429	{}
-GRSEL	GRSEL	231.1	-4.11	320066	{}
-CWENE	CWENE	20.1	-3.74	22647055	{}
-TCKRC	TCKRC	115.2	-3.36	1689182	{}
-ECZYT	ECZYT	139.3	-3.2	193452	{}
-HEKTS	HEKTS	1.47	-6.96	209624521	{}
-BTCIM	BTCIM	1.61	-5.29	142626853	{}
-BINHO	BINHO	3.78	-3.57	9518361	{}
-```
-total_count: 13
+total_count: 0

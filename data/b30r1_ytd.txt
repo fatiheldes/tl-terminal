@@ -1,20 +1,20 @@
 ## metadata
-window: 2025-12-31 .. 2026-11-30
+window: 2025-12-31 .. 2026-12-03
 base_currency: TRY
 fx_series: USD (borsapy/canlidoviz)
 resolved: AEFES=bist, AKBNK=bist, ASELS=bist, ASTOR=bist, BIMAS=bist, EKGYO=bist, ENKAI=bist, EREGL=bist, FROTO=bist, GARAN=bist
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-ASELS	bist	TRY	last	2025-12-31	2026-11-27	231.7	332	0.4329	0.2123
-BIMAS	bist	TRY	last	2025-12-31	2026-11-27	268.25	370.75	0.3821	0.1694
-ASTOR	bist	TRY	last	2025-12-31	2026-11-27	116.9	160.9	0.3764	0.1645
-EREGL	bist	TRY	last	2025-12-31	2026-11-27	23.82	30.6	0.2846	0.0869
-ENKAI	bist	TRY	last	2025-12-31	2026-11-27	78.85	78	-0.0108	-0.1631
-AEFES	bist	TRY	last	2025-12-31	2026-11-27	15.71	15.43	-0.0178	-0.169
-GARAN	bist	TRY	last	2025-12-31	2026-11-27	143.5	138.1	-0.0376	-0.1858
-AKBNK	bist	TRY	last	2025-12-31	2026-11-27	69.8	59.95	-0.1411	-0.2733
-EKGYO	bist	TRY	last	2025-12-31	2026-11-27	20.44	16.51	-0.1923	-0.3166
-FROTO	bist	TRY	last	2025-12-31	2026-11-27	92.65	68.25	-0.2634	-0.3768
+ASELS	bist	TRY	last	2025-12-31	2026-12-03	231.7	339	0.4631	0.2361
+ASTOR	bist	TRY	last	2025-12-31	2026-12-03	116.9	168.4	0.4405	0.2171
+BIMAS	bist	TRY	last	2025-12-31	2026-12-03	268.25	372.5	0.3886	0.1732
+EREGL	bist	TRY	last	2025-12-31	2026-12-03	23.82	30.68	0.288	0.0882
+ENKAI	bist	TRY	last	2025-12-31	2026-12-03	78.85	81.35	0.0317	-0.1284
+GARAN	bist	TRY	last	2025-12-31	2026-12-03	143.5	143.3	-0.0014	-0.1563
+AEFES	bist	TRY	last	2025-12-31	2026-12-03	15.71	15.39	-0.0204	-0.1723
+AKBNK	bist	TRY	last	2025-12-31	2026-12-03	69.8	61	-0.1261	-0.2617
+EKGYO	bist	TRY	last	2025-12-31	2026-12-03	20.44	15.94	-0.2202	-0.3411
+FROTO	bist	TRY	last	2025-12-31	2026-12-03	92.65	68.2	-0.2639	-0.3781
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.

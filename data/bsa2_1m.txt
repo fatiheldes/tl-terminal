@@ -1,17 +1,24 @@
 ## metadata
 market: bist
+symbols: XINSA, XTRZM, XSGRT, XILTM, XTEKS, XMESY, XTAST, XUMAL, XKAGT, XFINK
+timestamp: 2026-12-03T08:40:45.179628
 source: mixed
+successful_count: 10
+failed_count: 0
+tickers: XINSA, XTRZM, XSGRT, XILTM, XTEKS, XMESY, XTAST, XUMAL, XKAGT, XFINK
 ## data
 ```tsv
 symbol	start_date	end_date	data	data_points
-XINSA	2026-10-29	2026-10-30	[{"date": "2026-10-30", "close": 13203.92}]	1
-XTRZM	2026-10-29	2026-10-30	[{"date": "2026-10-30", "close": 1240.95}]	1
-XSGRT	2026-10-29	2026-10-30	[{"date": "2026-10-30", "close": 50738.74}]	1
-XILTM	2026-10-29	2026-10-30	[{"date": "2026-10-30", "close": 2285.98}]	1
-XTEKS	2026-10-29	2026-10-30	[{"date": "2026-10-30", "close": 2351.48}]	1
-XMESY	2026-10-29	2026-10-30	[{"date": "2026-10-30", "close": 15092.51}]	1
-XTAST	2026-10-29	2026-10-30	[{"date": "2026-10-30", "close": 8132.1}]	1
-XUMAL	2026-10-29	2026-10-30	[{"date": "2026-10-30", "close": 12390.56}]	1
-XKAGT	2026-10-29	2026-10-30	[{"date": "2026-10-30", "close": 3835.44}]	1
-XFINK	2026-10-29	2026-10-30	[{"date": "2026-10-30", "close": 7816.02}]	1
+XINSA	2026-11-02	2026-11-03	[{"date": "2026-11-02", "close": 13494.91}, {"date": "2026-11-03", "close": 13561.59}]	2
+XTRZM	2026-11-02	2026-11-03	[{"date": "2026-11-02", "close": 1198.84}, {"date": "2026-11-03", "close": 1224.01}]	2
+XSGRT	2026-11-02	2026-11-03	[{"date": "2026-11-02", "close": 50998.72}, {"date": "2026-11-03", "close": 51617.05}]	2
+XILTM	2026-11-02	2026-11-03	[{"date": "2026-11-02", "close": 2334.1}, {"date": "2026-11-03", "close": 2374.61}]	2
+XTEKS	2026-11-02	2026-11-03	[{"date": "2026-11-02", "close": 2299.74}, {"date": "2026-11-03", "close": 2350.35}]	2
+XMESY	2026-11-02	2026-11-03	[{"date": "2026-11-02", "close": 15010.63}, {"date": "2026-11-03", "close": 15174.62}]	2
+XTAST	2026-11-02	2026-11-03	[{"date": "2026-11-02", "close": 8175.39}, {"date": "2026-11-03", "close": 8395.48}]	2
+XUMAL	2026-11-02	2026-11-03	[{"date": "2026-11-02", "close": 12700.78}, {"date": "2026-11-03", "close": 12674.72}]	2
+XKAGT	2026-11-02	2026-11-03	[{"date": "2026-11-02", "close": 3900.31}, {"date": "2026-11-03", "close": 4093.4}]	2
+XFINK	2026-11-02	2026-11-03	[{"date": "2026-11-02", "close": 7609.35}, {"date": "2026-11-03", "close": 7247.86}]	2
 ```
+successful_count: 10
+failed_count: 0

@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: XLK, XLF, XLE, XLV, XLI, XLY, XLP, XLU, XLB, XLC
-timestamp: 2026-12-02T15:11:16.935762
+timestamp: 2026-12-03T08:14:00.115094
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-XLK	State Street Technology Select Sector SPDR ETF	us	USD	163.77	1660883	28.88	1.1	0.47	203.25	126.68	11071788
-XLF	State Street Financial Select Sector SPDR ETF	us	USD	57.455	4404282	15.52	1.69	1.46	60.04	47.67	37354533
-XLE	State Street Energy Select Sector SPDR ETF	us	USD	64.14	6017417	16.02	1.23	2.18	70.15	43.77	33928046
-XLV	State Street Health Care Select Sector SPDR ETF	us	USD	184.27	2022250	30.04	1.45	1.38	192.32	141.97	10161890
-XLI	State Street Industrial Select Sector SPDR ETF	us	USD	171.82	984690	27.56	1.75	1.13	188.19	152.55	8218738
-XLY	State Street Consumer Discretionary Select Sector SPDR ETF	us	USD	121.5	1130780	25.43	0.72	0.81	125.01	105.19	7992269
-XLP	State Street Consumer Staples Select Sector SPDR ETF	us	USD	91.27	3753132	24.57	1.34	2.46	93.48	76.51	15999006
-XLU	State Street Utilities Select Sector SPDR ETF	us	USD	44.335	3154518	18.24	0.69	2.79	47.8	39.03	27351793
-XLB	State Street Materials Select Sector SPDR ETF	us	USD	51.94	2249534	21.6	0.66	1.64	54.63	43.35	11762064
-XLC	State Street Communication Services Select Sector SPDR ETF	us	USD	110.16	853238	17.5		1.38	120.405	99.325	6749966
+XLK	State Street Technology Select Sector SPDR ETF	us	USD	164.07	12840900	28.93	1.1	0.47	203.25	126.68	11072224
+XLF	State Street Financial Select Sector SPDR ETF	us	USD	57.21	25240700	15.45	1.68	1.46	60.04	47.67	37354980
+XLE	State Street Energy Select Sector SPDR ETF	us	USD	63.64	23960700	15.9	1.22	2.18	70.15	43.77	33928046
+XLV	State Street Health Care Select Sector SPDR ETF	us	USD	183.84	12348900	29.97	1.44	1.38	192.32	141.97	10162129
+XLI	State Street Industrial Select Sector SPDR ETF	us	USD	170.88	5798200	27.41	1.74	1.13	188.19	153.19	8218738
+XLY	State Street Consumer Discretionary Select Sector SPDR ETF	us	USD	121.36	4769500	25.4	0.72	0.81	125.01	105.19	7992269
+XLP	State Street Consumer Staples Select Sector SPDR ETF	us	USD	91.67	18102600	24.67	1.34	2.46	93.48	76.51	15999006
+XLU	State Street Utilities Select Sector SPDR ETF	us	USD	44.5	24107800	18.3	0.7	2.79	47.8	39.03	27351793
+XLB	State Street Materials Select Sector SPDR ETF	us	USD	51.56	9204100	21.44	0.65	1.64	54.63	43.35	11762064
+XLC	State Street Communication Services Select Sector SPDR ETF	us	USD	110.57	3899400	17.56		1.38	120.405	99.325	6749966
 ```

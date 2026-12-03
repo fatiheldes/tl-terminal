@@ -1,11 +1,18 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-02T15:09:06.764960
+timestamp: 2026-12-03T08:34:03.995171
 source: borsapy
 successful_count: 1
 failed_count: 0
 index: XU100
 preset: big_gainers
 timeframe: 1d
-total_count: 0
+## stocks
+```tsv
+symbol	name	close	change	volume	additional_indicators
+ASTOR	ASTOR	168.7	3.82	13003014	{}
+BTCIM	BTCIM	1.66	3.75	69092589	{}
+BINHO	BINHO	3.99	5.56	8600645	{}
+```
+total_count: 3
