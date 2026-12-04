@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-04T09:19:25.954596
+timestamp: 2026-12-04T09:37:26.558550
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -11,13 +11,15 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-TRALT	TRALT	34.36	-3.27	22444670	{}
-CVKMD	CVKMD	11.33	-3.74	10441733	{}
-TRMET	TRMET	102	-3.68	1458738	{}
-TRENJ	TRENJ	69.6	-3.27	288950	{}
-ALBRK	ALBRK	7.11	-3.4	6645150	{}
-ENTRA	ENTRA	4.34	-5.45	1469295	{}
-ODAS	ODAS	3.72	-3.38	11105629	{}
-BINHO	BINHO	3.07	-9.97	29180372	{}
+TRALT	TRALT	34.28	-3.49	24192187	{}
+CVKMD	CVKMD	11.29	-4.08	12159859	{}
+TRMET	TRMET	101.8	-3.87	1502222	{}
+TRENJ	TRENJ	69.45	-3.47	333222	{}
+ALBRK	ALBRK	7.09	-3.67	7287374	{}
+BTCIM	BTCIM	1.59	-3.05	32474810	{}
+OBAMS	OBAMS	2.95	-3.28	5087217	{}
+ODAS	ODAS	3.71	-3.64	11699462	{}
+BINHO	BINHO	3.07	-9.97	29535440	{}
+VESTL	VESTL	12.01	-3.15	7325011	{}
 ```
-total_count: 8
+total_count: 10
