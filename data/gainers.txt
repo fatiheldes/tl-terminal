@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-04T09:37:25.376382
+timestamp: 2026-12-04T15:20:50.015113
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -9,10 +9,11 @@ index: XU100
 preset: big_gainers
 timeframe: 1d
 ## stocks
-symbol: TCKRC
-name: TCKRC
-close: 121.6
-change: 4.65
-volume: 1969275
-### additional_indicators
-total_count: 1
+```tsv
+symbol	name	close	change	volume	additional_indicators
+AKSEN	AKSEN	62.2	3.07	3770692	{}
+TTRAK	TTRAK	312	3.4	98646	{}
+TCKRC	TCKRC	121.5	4.56	4155584	{}
+ALTNY	ALTNY	10.63	3	13893656	{}
+```
+total_count: 4
