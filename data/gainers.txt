@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-04T15:20:50.015113
+timestamp: 2026-12-04T18:21:41.114429
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -11,9 +11,9 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-AKSEN	AKSEN	62.2	3.07	3770692	{}
-TTRAK	TTRAK	312	3.4	98646	{}
-TCKRC	TCKRC	121.5	4.56	4155584	{}
-ALTNY	ALTNY	10.63	3	13893656	{}
+AKSEN	AKSEN	62.2	3.07	3880141	{}
+TTRAK	TTRAK	312	3.4	99977	{}
+TCKRC	TCKRC	121.5	4.56	4191731	{}
+ALTNY	ALTNY	10.63	3	14016077	{}
 ```
 total_count: 4
