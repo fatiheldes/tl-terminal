@@ -1,6 +1,6 @@
 ## metadata
 source: Anadolu Ajansı, Google Haberler (RSS; başlıklar yayımlandığı gibi)
-updated: 2026-12-05 04:16 Istanbul
+updated: 2026-12-05 04:43 Istanbul
 ## data
 ```tsv
 date	time	category	headline	source	url
