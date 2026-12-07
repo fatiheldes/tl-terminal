@@ -1,4 +1,4 @@
-Bugünün tarihi: 04-12-2026
+Bugünün tarihi: 07-12-2026
 
 | Tarih | TP_PKAUO_S01_D_U | TP_PKAUO_S01_E_U | TP_PKAUO_S04_C_U | TP_PKAUO_S04_H_U | TP_PKAUO_S04_D_U | TP_PKAUO_S05_C_U |
 | --- | --- | --- | --- | --- | --- | --- |
