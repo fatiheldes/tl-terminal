@@ -2,19 +2,19 @@
 market: fx
 symbols: calendar
 source: borsapy
-timestamp: 2026-12-05T01:44:38.824153
+timestamp: 2026-12-07T19:07:18.206039
 ## events
 ```tsv
 date	time	country	event	importance	previous
-2026-12-09	2026-12-09 18:00:00	US	Mevcut Konut Satışları (-)	high	3,75
-2026-12-09	2026-12-09 22:00:00	US	Fed Maksimum Gösterge Faiz Oranı (Aralık)	high	
-2026-12-09	2026-12-09 22:00:00	US	Fed Minimum Gösterge Faiz Oranı (Aralık)	high	
-2026-12-09	2026-12-09 22:00:00	US	Fed İskonto Faiz Oranı (Aralık)	high	
-2026-12-10	2026-12-10 10:00:00	TR	Sanayi Üretimi (Yıllık) (-)	high	%2,6
-2026-12-10	2026-12-10 14:00:00	TR	TCMB Faiz Kararı (-)	high	36
-2026-12-10	2026-12-10 16:30:00	US	Çekirdek Enflasyon Oranı (Aylık) (-)	high	%0,3
-2026-12-10	2026-12-10 16:30:00	US	Çekirdek Enflasyon Oranı (Yıllık) (-)	high	%2,6
-2026-12-10	2026-12-10 16:30:00	US	Enflasyon Oranı (Aylık) (-)	high	%0,4
-2026-12-10	2026-12-10 16:30:00	US	Enflasyon Oranı (Yıllık) (-)	high	%3,7
+2026-12-09	2026-12-09 00:00:00	US	Çekirdek Enflasyon Oranı (Aylık)	high	%0,3
+2026-12-09	2026-12-09 00:00:00	US	Çekirdek Enflasyon Oranı (Yıllık)	high	%2,6
+2026-12-09	2026-12-09 00:00:00	US	Enflasyon Oranı (Aylık)	high	%0,4
+2026-12-09	2026-12-09 00:00:00	US	Enflasyon Oranı (Yıllık)	high	%3,7
+2026-12-09	2026-12-09 00:00:00	US	Mevcut Konut Satışları	high	3,75
+2026-12-09	2026-12-09 00:00:00	US	Fed Maksimum Gösterge Faiz Oranı (Aralık)	high	nan
+2026-12-09	2026-12-09 00:00:00	US	Fed Minimum Gösterge Faiz Oranı (Aralık)	high	nan
+2026-12-09	2026-12-09 00:00:00	US	Fed İskonto Faiz Oranı (Aralık)	high	nan
+2026-12-10	2026-12-10 00:00:00	TR	Sanayi Üretimi (Yıllık)	high	%2,6
+2026-12-10	2026-12-10 00:00:00	TR	TCMB Faiz Kararı	high	36
 ```
 period: this_week

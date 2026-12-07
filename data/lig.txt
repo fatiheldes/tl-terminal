@@ -1,25 +1,25 @@
 ## metadata
 source: ESPN · 2026/2027 Turkish Super Lig
-updated: 2026-12-05 04:43 Istanbul
+updated: 2026-12-07 22:04 Istanbul
 ## data
 ```tsv
 rank	team	played	won	drawn	lost	gd	points
 1	Galatasaray	14	11	2	1	14	35
-2	Trabzonspor	13	10	1	2	20	31
-3	Beşiktaş	13	8	2	3	13	26
-4	Amedspor	13	8	2	3	12	26
-5	Fenerbahçe	13	7	2	4	22	23
-6	Başakşehir	13	7	2	4	8	23
-7	Kasımpaşa	13	6	5	2	6	23
-8	Kocaelispor	13	7	2	4	5	23
+2	Trabzonspor	14	11	1	2	23	34
+3	Beşiktaş	14	9	2	3	17	29
+4	Amedspor	14	8	3	3	12	27
+5	Fenerbahçe	14	7	3	4	22	24
+6	Başakşehir	14	7	3	4	8	24
+7	Kasımpaşa	14	6	6	2	6	24
+8	Kocaelispor	14	7	3	4	5	24
 9	Rizespor	14	6	2	6	-1	20
-10	Göztepe	13	5	3	5	3	18
-11	Çorum FK	13	5	1	7	-3	16
-12	Gençlerbirliği	13	4	2	7	-10	14
-13	Erzurum BB	13	4	2	7	-11	14
-14	Alanyaspor	13	3	3	7	-11	12
-15	Konyaspor	13	3	2	8	-9	11
-16	Samsunspor	13	3	1	9	-14	10
-17	Gaziantep FK	13	2	2	9	-12	8
-18	Eyüpspor	13	1	0	12	-32	3
+10	Göztepe	14	5	4	5	3	19
+11	Çorum FK	14	5	1	8	-6	16
+12	Gençlerbirliği	14	4	3	7	-10	15
+13	Erzurum BB	14	4	3	7	-11	15
+14	Konyaspor	14	4	2	8	-7	14
+15	Alanyaspor	14	3	4	7	-11	13
+16	Samsunspor	14	3	1	10	-18	10
+17	Gaziantep FK	14	2	2	10	-14	8
+18	Eyüpspor	14	1	1	12	-32	4
 ```
