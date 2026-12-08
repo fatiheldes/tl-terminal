@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-08T06:27:37.881288
+timestamp: 2026-12-08T19:03:38.214545
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -9,10 +9,10 @@ index: XU100
 preset: big_gainers
 timeframe: 1d
 ## stocks
-symbol: BTCIM
-name: BTCIM
-close: 1.65
-change: 3.77
-volume: 187656520
+symbol: TURSG
+name: TURSG
+close: 2.72
+change: 4.62
+volume: 299096790
 ### additional_indicators
 total_count: 1

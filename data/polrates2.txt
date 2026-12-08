@@ -1,4 +1,4 @@
-Bugünün tarihi: 07-12-2026
+Bugünün tarihi: 08-12-2026
 
 | Tarih | TP_BISPOLFAIZ_ZAF | TP_BISPOLFAIZ_IND | TP_BISPOLFAIZ_CZE | TP_BISPOLFAIZ_AUS | TP_BISPOLFAIZ_POL | TP_BISPOLFAIZ_HUN | TP_BISPOLFAIZ_KOR | TP_BISPOLFAIZ_IDN |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
