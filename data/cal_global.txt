@@ -2,7 +2,7 @@
 market: fx
 symbols: calendar
 source: borsapy
-timestamp: 2026-12-08T19:48:35.046087
+timestamp: 2026-12-08T22:04:18.297833
 ## events
 ```tsv
 date	time	country	event	importance	previous
@@ -19,6 +19,12 @@ date	time	country	event	importance	previous
 2026-12-09	2026-12-09 00:00:00	US	Fed Minimum Gösterge Faiz Oranı (Aralık)	high	nan
 2026-12-09	2026-12-09 00:00:00	US	Fed İskonto Faiz Oranı (Aralık)	high	nan
 2026-12-10	2026-12-10 00:00:00	TR	Sanayi Üretimi (Yıllık)	high	%2,6
+2026-12-10	2026-12-10 00:00:00	TR	Sanayi Üretimi (Yıllık)	high	%2,6
 2026-12-10	2026-12-10 00:00:00	TR	TCMB Faiz Kararı	high	36
+2026-12-10	2026-12-10 00:00:00	TR	TCMB Faiz Kararı	high	36
+2026-12-10	2026-12-10 00:00:00	US	Çekirdek Enflasyon Oranı (Aylık)	high	%0,3
+2026-12-10	2026-12-10 00:00:00	US	Çekirdek Enflasyon Oranı (Yıllık)	high	%2,6
+2026-12-10	2026-12-10 00:00:00	US	Enflasyon Oranı (Aylık)	high	%0,4
+2026-12-10	2026-12-10 00:00:00	US	Enflasyon Oranı (Yıllık)	high	%3,7
 ```
 period: this_week

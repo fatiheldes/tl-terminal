@@ -1,7 +1,7 @@
 ## metadata
 market: fx
 symbols: gram-altin
-timestamp: 2026-12-08T19:47:53.112804
+timestamp: 2026-12-08T22:03:30.576010
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -87,5 +87,6 @@ date	open	high	low	close
 2026-12-04	6133.656	6212.53	5946.825	6203.355
 2026-12-05	6201.502	6212.861	6201.05	6208.448
 2026-12-07	6213.84	6271.372	6147.036	6197.302
+2026-12-08	6197.345	6239.41	6166.885	6180.825
 ```
-data_points: 77
+data_points: 78
