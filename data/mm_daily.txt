@@ -1,4 +1,4 @@
-Bugünün tarihi: 07-12-2026
+Bugünün tarihi: 08-12-2026
 
 | Tarih | TP_PY_P01_ON | TP_PY_P02_ON | TP_PY_P06_ON | TP_PY_P03_ON | TP_PY_P02_1H | TP_APIFON1_IHA | TP_APIFON1_KOT_T | TP_APIFON2_LIK | TP_PPIBSM | TP_PPIGBTL | TP_PY_P06_ONI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

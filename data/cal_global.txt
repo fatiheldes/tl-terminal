@@ -2,7 +2,7 @@
 market: fx
 symbols: calendar
 source: borsapy
-timestamp: 2026-12-07T20:59:43.901703
+timestamp: 2026-12-08T00:00:46.428507
 ## events
 ```tsv
 date	time	country	event	importance	previous
@@ -11,6 +11,10 @@ date	time	country	event	importance	previous
 2026-12-09	2026-12-09 00:00:00	US	Enflasyon Oranı (Aylık)	high	%0,4
 2026-12-09	2026-12-09 00:00:00	US	Enflasyon Oranı (Yıllık)	high	%3,7
 2026-12-09	2026-12-09 00:00:00	US	Mevcut Konut Satışları	high	3,75
+2026-12-09	2026-12-09 00:00:00	US	Mevcut Konut Satışları	high	3,75
+2026-12-09	2026-12-09 00:00:00	US	Fed Maksimum Gösterge Faiz Oranı (Aralık)	high	nan
+2026-12-09	2026-12-09 00:00:00	US	Fed Minimum Gösterge Faiz Oranı (Aralık)	high	nan
+2026-12-09	2026-12-09 00:00:00	US	Fed İskonto Faiz Oranı (Aralık)	high	nan
 2026-12-09	2026-12-09 00:00:00	US	Fed Maksimum Gösterge Faiz Oranı (Aralık)	high	nan
 2026-12-09	2026-12-09 00:00:00	US	Fed Minimum Gösterge Faiz Oranı (Aralık)	high	nan
 2026-12-09	2026-12-09 00:00:00	US	Fed İskonto Faiz Oranı (Aralık)	high	nan
