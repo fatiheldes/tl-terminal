@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^IRX, ^FVX, ^TNX, ^TYX, TLT, IEF, SHY, EMB, EMLC, HYG
-timestamp: 2026-12-08T19:03:52.139111
+timestamp: 2026-12-08T19:48:35.015158
 source: yfinance
 successful_count: 10
 failed_count: 0
@@ -9,13 +9,13 @@ failed_count: 0
 ```tsv
 symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume	pb_ratio	dividend_yield	pe_ratio
 ^IRX	13 WEEK TREASURY BILL	us	USD	4.247	0	4.237	3.507	0			
-^FVX	Treasury Yield 5 Years	us	USD	4.832	0	5.153	3.507	0			
-^TNX	CBOE Interest Rate 10 Year T Note	us	USD	4.983	0	5.364	3.956	0			
-^TYX	Treasury Yield 30 Years	us	USD	5.343	0	5.732	4.627	0			
-TLT	iShares 20+ Year Treasury Bond ETF	us	USD	80.785	15453889	90.86	76.43	42022920	0.54	4.8	
-IEF	iShares 7-10 Year Treasury Bond ETF	us	USD	91.05	5553967	98.05	88.64	11596700	0.78	4.06	
-SHY	iShares 1-3 Year Treasury Bond ETF	us	USD	81.2599	2521384	83.2	80.95	4975101	0.94	3.6	3693.63
-EMB	iShares J.P. Morgan USD Emerging Markets Bond ETF	us	USD	90.185	3549237	97.8	89.62	8321192		5.41	
-EMLC	VanEck J.P. Morgan EM Local Currency Bond ETF	us	USD	23.915	2887658	26.63	23.84	2388833		6.13	
-HYG	iShares iBoxx $ High Yield Corporate Bond ETF	us	USD	76.225	18312360	81.24	76.12	50793969	0.87	6.12	10.48
+^FVX	Treasury Yield 5 Years	us	USD	4.837	0	5.153	3.507	0			
+^TNX	CBOE Interest Rate 10 Year T Note	us	USD	4.993	0	5.364	3.956	0			
+^TYX	Treasury Yield 30 Years	us	USD	5.356	0	5.732	4.627	0			
+TLT	iShares 20+ Year Treasury Bond ETF	us	USD	80.69	17453275	90.86	76.43	42022920	0.54	4.8	
+IEF	iShares 7-10 Year Treasury Bond ETF	us	USD	91.0159	5997675	98.05	88.64	11596700	0.78	4.06	
+SHY	iShares 1-3 Year Treasury Bond ETF	us	USD	81.245	3073032	83.2	80.95	4975101	0.94	3.6	3692.95
+EMB	iShares J.P. Morgan USD Emerging Markets Bond ETF	us	USD	90.18	3871883	97.8	89.62	8321192		5.41	
+EMLC	VanEck J.P. Morgan EM Local Currency Bond ETF	us	USD	23.92	2956617	26.63	23.84	2388833		6.13	
+HYG	iShares iBoxx $ High Yield Corporate Bond ETF	us	USD	76.185	20844104	81.24	76.12	50793969	0.87	6.12	10.48
 ```

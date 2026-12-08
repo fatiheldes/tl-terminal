@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XINSA, XTRZM, XSGRT, XILTM, XTEKS, XMESY, XTAST, XUMAL, XKAGT, XFINK
-timestamp: 2026-12-08T19:15:27.106241
+timestamp: 2026-12-08T19:52:53.782764
 source: yfinance
 successful_count: 10
 failed_count: 0
