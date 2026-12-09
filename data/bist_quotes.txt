@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: THYAO, GARAN, AKBNK, YKBNK, ISCTR, ASELS, KCHOL, BIMAS, TUPRS, SISE
-timestamp: 2026-12-08T22:03:59.218661
+timestamp: 2026-12-09T04:43:40.017144
 source: yfinance
 successful_count: 10
 failed_count: 0

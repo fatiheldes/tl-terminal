@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: GUBRF, ISCTR, KCHOL, KRDMD, MGROS, PETKM, PGSUS, SAHOL, SASA, SISE
-timestamp: 2026-12-08T22:06:45.249759
+timestamp: 2026-12-09T04:45:53.750950
 source: yfinance
 successful_count: 10
 failed_count: 0

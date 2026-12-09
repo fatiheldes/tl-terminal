@@ -1,13 +1,13 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-08T22:03:32.409452
+timestamp: 2026-12-09T04:43:18.480837
 source: borsapy
 successful_count: 1
 failed_count: 0
 symbol: XU100
-start_date: 2026-11-08
-end_date: 2026-12-08
+start_date: 2026-11-09
+end_date: 2026-12-09
 ## data
 ```tsv
 date	open	high	low	close	volume
