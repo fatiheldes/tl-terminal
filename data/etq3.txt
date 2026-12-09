@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: XLRE, SMH, IBIT, GLD, SLV, USO, VUG, VTV, SCHD, MTUM
-timestamp: 2026-12-09T04:45:03.570639
+timestamp: 2026-12-09T05:01:24.909548
 source: yfinance
 successful_count: 10
 failed_count: 0
@@ -15,7 +15,7 @@ GLD	SPDR Gold Shares	us	USD	344.61	6143900		0	509.7	313.96	9347989	2.03
 SLV	iShares Silver Trust	us	USD	40.72	12658100		0	109.83	34.48	19671892	1.91
 USO	United States Oil Fund, LP	us	USD	137.17	1281400	41.5	0	171.82	65.99	4948528	1.99
 VUG	Vanguard Morningstar Growth ETF	us	USD	80.22	6656700	27.02	0.42	93	69.6333	7220775	0.37
-VTV	Vanguard Morningstar Value ETF	us	USD	223.54	2245300	19.06	1.87	231.99	188.87	2929753	2.95
+VTV	Vanguard Morningstar Value ETF	us	USD	223.54	2245300	19.06	1.87	231.99	188.98	2929753	2.95
 SCHD	Schwab U.S. Dividend Equity ETF	us	USD	35.57	23974000	19.18	2.98	36.38	27.21	24437579	
 MTUM	iShares MSCI USA Momentum Factor ETF	us	USD	65.92	3137400	24.37	0.71	86.3975	57.355	4951107	
 ```
