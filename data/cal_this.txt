@@ -2,14 +2,14 @@
 market: fx
 symbols: calendar
 source: borsapy
-timestamp: 2026-12-09T20:40:11.258310
+timestamp: 2026-12-09T21:38:47.815860
 ## events
 ```tsv
 date	time	country	event	importance	previous
 2026-12-10	2026-12-10 00:00:00	TR	Sanayi Üretimi (Yıllık)	high	%2,6
 2026-12-10	2026-12-10 00:00:00	TR	Sanayi Üretimi (Yıllık)	high	%2,6
-2026-12-10	2026-12-10 00:00:00	TR	TCMB Faiz Kararı	high	36
-2026-12-10	2026-12-10 00:00:00	TR	TCMB Faiz Kararı	high	36
+2026-12-10	2026-12-10 00:00:00	TR	TCMB Faiz Kararı	high	nan
+2026-12-10	2026-12-10 00:00:00	TR	TCMB Faiz Kararı	high	nan
 ```
 period: this_week
 country_filter: TR

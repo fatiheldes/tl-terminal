@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: TCD
-timestamp: 2026-12-08T19:03:24.463327
+timestamp: 2026-12-09T21:50:43.968056
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -10,19 +10,19 @@ code: TCD
 name: TACİRLER PORTFÖY DEĞIŞKEN FON
 category: Değişken Fon
 company: 
-price: 40.854
-total_assets: 1056513636.32
-investor_count: 9820
-daily_return: -2.0307
-weekly_return: -1.6
-return_1m: -6.6371
-return_3m: -16.0289
-return_6m: -11.62
-return_ytd: 9.9063
-return_1y: 14.1519
-return_3y: 57.3083
-return_5y: 551.8793
-category_rank: 102
+price: 40.7743
+total_assets: 1054159619.61
+investor_count: 9815
+daily_return: -0.1951
+weekly_return: -3.42
+return_1m: -6.8193
+return_3m: -17.3376
+return_6m: -12.7861
+return_ytd: 9.6919
+return_1y: 12.2862
+return_3y: 57.8806
+return_5y: 535.4006
+category_rank: 103
 category_fund_count: 190
 market_share: 1.28
 isin: TRMTCDWWWWW8
@@ -32,29 +32,29 @@ order_open_time: 09:00
 buy_valor_days: 1
 sell_valor_days: 2
 ## portfolio
-date: 2026-12-08
+date: 2026-12-09
 ### allocation
 ```tsv
 code	label	weight
-hs	Hisse Senedi	69.71
-tr	Ters-Repo	15.85
-yyf	Yatırım Fonları Katılma Payları	5.52
-yhs	Yabancı Hisse Senedi	4.01
-byf	Borsa Yatırım Fonları Katılma Payları	1.66
-vint	Vadeli İşlemler Nakit Teminatları	1.35
-osdb	Özel Sektör Dış Borçlanma Araçları	0.98
-ybyf	Yabancı Borsa Yatırım Fonları	0.88
-vmtl	Mevduat (TL)	0.03
+hs	Hisse Senedi	69.47
+tr	Ters-Repo	16.01
+yyf	Yatırım Fonları Katılma Payları	5.57
+yhs	Yabancı Hisse Senedi	4.02
+byf	Borsa Yatırım Fonları Katılma Payları	1.67
+vint	Vadeli İşlemler Nakit Teminatları	1.32
+osdb	Özel Sektör Dış Borçlanma Araçları	1
+ybyf	Yabancı Borsa Yatırım Fonları	0.91
+vmtl	Mevduat (TL)	0.02
 dt	Devlet Tahvili	0.01
 ```
 ## recent_prices
 ```tsv
 date	price
+2026-12-09	40.7743
 2026-12-08	40.854
 2026-12-07	41.7008
 2026-12-04	41.6671
 2026-12-03	42.1459
 2026-12-02	42.2168
 2026-12-01	41.5184
-2026-11-30	41.7059
 ```
