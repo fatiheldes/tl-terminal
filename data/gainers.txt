@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-09T05:00:01.119585
+timestamp: 2026-12-09T20:39:58.790093
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -9,10 +9,20 @@ index: XU100
 preset: big_gainers
 timeframe: 1d
 ## stocks
-symbol: TURSG
-name: TURSG
-close: 2.72
-change: 4.62
-volume: 299096790
-### additional_indicators
-total_count: 1
+```tsv
+symbol	name	close	change	volume	additional_indicators
+ASELS	ASELS	350	5.5	40810826	{}
+EREGL	EREGL	30.88	3.9	99654694	{}
+ISDMR	ISDMR	51.15	10	2167227	{}
+TRALT	TRALT	36.64	3.8	61642255	{}
+BRSAN	BRSAN	662	4.09	1244166	{}
+MPARK	MPARK	436.25	3.13	437246	{}
+TRMET	TRMET	109	3.91	3541218	{}
+KRDMD	KRDMD	35.24	3.28	21334919	{}
+ISMEN	ISMEN	24.5	3.29	4034082	{}
+ECILC	ECILC	46.1	3.46	2754872	{}
+TRENJ	TRENJ	73.95	4.52	848079	{}
+ECZYT	ECZYT	138	5.18	342354	{}
+OBAMS	OBAMS	2.95	4.24	11161823	{}
+```
+total_count: 13
