@@ -1,7 +1,7 @@
 ## metadata
 market: fx
 symbols: USD
-timestamp: 2026-12-09T21:38:16.256147
+timestamp: 2026-12-09T22:53:55.091777
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -75,5 +75,6 @@ date	open	high	low	close
 2026-12-04	50.8872	51.1674	50.8765	50.9868
 2026-12-07	51.0136	51.0832	50.9993	51.0125
 2026-12-08	51.0115	51.2417	51.0039	51.0465
+2026-12-09	51.0463	51.2657	51.0137	51.0659
 ```
-data_points: 65
+data_points: 66
