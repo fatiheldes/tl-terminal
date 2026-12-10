@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-10T01:05:59.756160
+timestamp: 2026-12-10T22:28:13.044704
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -11,8 +11,8 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-CCOLA	CCOLA	76.8	-3.58	6452360	{}
-TCELL	TCELL	76.2	-6.56	30166774	{}
-ANHYT	ANHYT	77.75	-3.72	1801856	{}
+MAVI	MAVI	27.74	-8.15	20952822	{}
+FENER	FENER	1.68	-3.45	38464036	{}
+BINHO	BINHO	2.9	-5.54	33782903	{}
 ```
 total_count: 3
