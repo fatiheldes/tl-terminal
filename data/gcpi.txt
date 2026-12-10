@@ -1,4 +1,4 @@
-Bugünün tarihi: 10-12-2026
+Bugünün tarihi: 11-12-2026
 
 | Tarih | TP_IMFCPIND_USA | TP_IMFCPIND_DEU | TP_IMFCPIND_GBR | TP_IMFCPIND_JPN | TP_IMFCPIND_CHN | TP_IMFCPIND_BRA | TP_IMFCPIND_MEX | TP_IMFCPIND_ZAF | TP_IMFCPIND_IND | TP_IMFCPIND_CZE | TP_IMFCPIND_POL | TP_IMFCPIND_HUN | TP_IMFCPIND_KOR | TP_IMFCPIND_IDN | TP_IMFCPIND_TUR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

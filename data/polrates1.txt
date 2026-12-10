@@ -1,4 +1,4 @@
-Bugünün tarihi: 10-12-2026
+Bugünün tarihi: 11-12-2026
 
 | Tarih | TP_BISPOLFAIZ_TUR | TP_BISPOLFAIZ_USA | TP_BISPOLFAIZ_XM | TP_BISPOLFAIZ_GBR | TP_BISPOLFAIZ_JPN | TP_BISPOLFAIZ_CHN | TP_BISPOLFAIZ_BRA | TP_BISPOLFAIZ_MEX |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

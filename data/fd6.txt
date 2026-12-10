@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: ZBJ
-timestamp: 2026-12-09T21:50:45.322242
+timestamp: 2026-12-10T23:38:23.283413
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -10,20 +10,20 @@ code: ZBJ
 name: ZİRAAT PORTFÖY BAŞAK PARA PİYASASI (TL) FONU
 category: Para Piyasası Fonu
 company: 
-price: 5.7651
-total_assets: 47787632886.98
-investor_count: 37760
-daily_return: 0.1127
-weekly_return: 0.72
-return_1m: 2.8203
-return_3m: 9.1694
-return_6m: 20.5158
-return_ytd: 42.2863
-return_1y: 45.845
-return_3y: 261.5865
+price: 5.7709
+total_assets: 48181786601.99
+investor_count: 37853
+daily_return: 0.1004
+weekly_return: 0.71
+return_1m: 2.8184
+return_3m: 9.1669
+return_6m: 20.5052
+return_ytd: 42.4292
+return_1y: 45.8352
+return_3y: 261.9497
 category_rank: 8
 category_fund_count: 86
-market_share: 3.16
+market_share: 3.2
 isin: TRYZIPO00394
 kap_link: https://www.kap.org.tr/tr/fon-bilgileri/genel/zbj-ziraat-portfoy-basak-para-piyasasi-tl-fonu
 order_cutoff_time: 13:30
@@ -31,27 +31,27 @@ order_open_time: 09:00
 buy_valor_days: 0
 sell_valor_days: 0
 ## portfolio
-date: 2026-12-09
+date: 2026-12-10
 ### allocation
 ```tsv
 code	label	weight
-vmtl	Mevduat (TL)	40.92
-dt	Devlet Tahvili	20.82
-tr	Ters-Repo	13.24
-tpp	Takasbank Para Piyasası	12.51
-khtl	Katılma Hesabı (TL)	6.6
-ost	Özel Sektör Tahvili	3.2
+vmtl	Mevduat (TL)	40.84
+dt	Devlet Tahvili	20.35
+tpp	Takasbank Para Piyasası	14.56
+tr	Ters-Repo	11.96
+khtl	Katılma Hesabı (TL)	6.59
+ost	Özel Sektör Tahvili	2.99
 vdm	Varlığa Dayalı Menkul Kıymetler	1.5
 fb	Finansman Bonosu	1.21
 ```
 ## recent_prices
 ```tsv
 date	price
+2026-12-10	5.7709
 2026-12-09	5.7651
 2026-12-08	5.7587
 2026-12-07	5.7529
 2026-12-04	5.7363
 2026-12-03	5.7302
 2026-12-02	5.7239
-2026-12-01	5.7185
 ```

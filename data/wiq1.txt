@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^GSPC, ^IXIC, ^DJI, ^RUT, ^GSPTSE, ^BVSP, ^MXX, XU100.IS
-timestamp: 2026-12-10T22:27:33.618542
+timestamp: 2026-12-10T23:27:30.652288
 source: yfinance
 successful_count: 8
 failed_count: 0
@@ -9,7 +9,7 @@ failed_count: 0
 ```tsv
 symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume
 ^GSPC	S&P 500	us	USD	7046.5698	3282371000	7844.52	6316.9102	5385083333
-^IXIC	NASDAQ Composite	us	USD	23334.3398	8120831000	27722.75	20690.25	8844643968
+^IXIC	NASDAQ Composite	us	USD	23334.3398	8123349000	27722.75	20690.25	8844643968
 ^DJI	Dow Jones Industrial Average	us	USD	49148.5898	607510691	54744.3281	45057.2812	547031746
 ^RUT	 Russell 2000 Index	us	USD	2653.0259	0	3069.71	2404.99	5385083333
 ^GSPTSE	S&P/TSX Composite index	us	CAD	34845.6484	295300434	37069.1016	31146.3008	283226128

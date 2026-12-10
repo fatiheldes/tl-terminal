@@ -1,4 +1,4 @@
-Bugünün tarihi: 10-12-2026
+Bugünün tarihi: 11-12-2026
 
 | Tarih | TP_IMFCA_USA | TP_IMFCA_DEU | TP_IMFCA_GBR | TP_IMFCA_JPN | TP_IMFCA_CHN | TP_IMFCA_BRA | TP_IMFCA_MEX | TP_IMFCA_ZAF | TP_IMFCA_IND | TP_IMFCA_CZE | TP_IMFCA_POL | TP_IMFCA_HUN | TP_IMFCA_KOR | TP_IMFCA_IDN | TP_IMFCA_TUR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
