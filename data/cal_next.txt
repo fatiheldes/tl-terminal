@@ -2,7 +2,12 @@
 market: fx
 symbols: calendar
 source: borsapy
-timestamp: 2026-12-10T23:28:15.100701
+timestamp: 2026-12-11T03:48:47.088646
+## events
+```tsv
+date	time	country	event	importance	previous
+2026-12-21	2026-12-21 10:00:00	TR	İş Dünyası Güveni	high	99,2
+2026-12-21	2026-12-21 10:00:00	TR	Tüketici Güveni	high	86,8
+```
 period: next_week
 country_filter: TR
-> Not: No events returned. This may be a data-source problem rather than a genuinely empty calendar, so do not report it as 'no events scheduled'. Note that importance defaults to 'high': pass importance='low' to widen the search before concluding anything.
