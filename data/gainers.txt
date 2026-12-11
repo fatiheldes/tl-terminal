@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-11T03:48:36.910115
+timestamp: 2026-12-11T23:17:37.384263
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -11,14 +11,8 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-HALKB	HALKB	36.58	3.63	22138142	{}
-TCELL	TCELL	78.9	3.54	26561274	{}
-TOASO	TOASO	276	8.13	12480312	{}
-AEFES	AEFES	15.53	4.86	36744446	{}
-AGHOL	AGHOL	24.08	3.35	2864613	{}
-TURSG	TURSG	2.78	4.12	180985372	{}
-ANSGR	ANSGR	20.86	4.61	2494458	{}
-BRYAT	BRYAT	1197	7.55	115291	{}
-ECZYT	ECZYT	143.5	3.99	457022	{}
+THYAO	THYAO	334	6.37	46986641	{}
+TAVHL	TAVHL	291.25	3.1	4159602	{}
+PGSUS	PGSUS	158.9	6.36	18309625	{}
 ```
-total_count: 9
+total_count: 3

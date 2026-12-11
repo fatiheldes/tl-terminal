@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-11T03:48:37.863138
+timestamp: 2026-12-11T23:17:41.951035
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -11,8 +11,15 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-MAVI	MAVI	27.74	-8.15	20952822	{}
-FENER	FENER	1.68	-3.45	38464036	{}
-BINHO	BINHO	2.9	-5.54	33782903	{}
+TUPRS	TUPRS	317.5	-4.44	21666297	{}
+ENKAI	ENKAI	74.75	-4.66	13585691	{}
+AYGAZ	AYGAZ	222.4	-4.96	1294818	{}
+TABGD	TABGD	166	-3.04	286137	{}
+ALARK	ALARK	100.5	-3.09	3297007	{}
+ANSGR	ANSGR	20.08	-3.74	2740356	{}
+BRYAT	BRYAT	1155	-3.51	46072	{}
+ULKER	ULKER	58.25	-4.19	6053823	{}
+KCAER	KCAER	9.42	-3.58	10322436	{}
+PAHOL	PAHOL	0.66	-5.71	150581763	{}
 ```
-total_count: 3
+total_count: 10
