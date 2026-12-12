@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XBANK, XUSIN, XHOLD, XELKT, XGMYO, XULAS, XKMYA, XMANA, XUTEK, XGIDA
-timestamp: 2026-12-12T00:49:13.337926
+timestamp: 2026-12-12T03:44:23.355483
 source: yfinance
 successful_count: 10
 failed_count: 0
