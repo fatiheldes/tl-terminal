@@ -1,4 +1,4 @@
-Bugünün tarihi: 11-12-2026
+Bugünün tarihi: 12-12-2026
 
 | Tarih | YEARWEEK | TP_TRY_MT01 | TP_TRY_MT02 | TP_TRY_MT03 | TP_TRY_MT04 | TP_TRY_MT06 | TP_KTF17 | TP_YIOSBAVADE_C1_D11T | TP_YIOSBAVADE_C1_D122T | TP_YIOSBAVADE_C1_D125T |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

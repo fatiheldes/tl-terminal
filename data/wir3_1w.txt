@@ -1,18 +1,18 @@
 ## metadata
-window: 2026-12-04 .. 2026-12-10
+window: 2026-12-05 .. 2026-12-12
 base_currency: USD
 fx_series: USD (borsapy/canlidoviz)
 resolved: ^N225=us, ^HSI=us, 000001.SS=us, ^KS11=us, ^TWII=us, ^BSESN=us, ^AXJO=us, ^JKSE=us
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-^BSESN	us	USD	last	2026-12-04	2026-12-09	83796.9375	84512.4531	0.0101	0.0085
-^HSI	us	USD	last	2026-12-04	2026-12-09	22272.5195	22443.2891	0.0092	0.0077
-000001.SS	us	USD	last	2026-12-04	2026-12-09	3618.689	3635.071	0.0061	0.0045
-^KS11	us	USD	last	2026-12-04	2026-12-09	5241.5498	5260.8799	0.0052	0.0037
-^AXJO	us	USD	last	2026-12-04	2026-12-09	9161.9004	9084.4004	-0.0069	-0.0085
-^N225	us	USD	last	2026-12-04	2026-12-09	59944.7305	59354.9883	-0.0083	-0.0098
-^JKSE	us	USD	last	2026-12-04	2026-12-09	5410.689	5262.5991	-0.0259	-0.0274
-^TWII	us	USD	last	2026-12-04	2026-12-09	40963.4609	38633.2891	-0.0554	-0.0569
+^N225	us	USD	last	2026-12-07	2026-12-11	59623.3594	nan	nan	nan
+^HSI	us	USD	last	2026-12-07	2026-12-11	22351.8594	nan	nan	nan
+000001.SS	us	USD	last	2026-12-07	2026-12-11	3600.6211	nan	nan	nan
+^KS11	us	USD	last	2026-12-07	2026-12-11	5223.9399	nan	nan	nan
+^TWII	us	USD	last	2026-12-07	2026-12-11	38886.2812	nan	nan	nan
+^BSESN	us	USD	last	2026-12-07	2026-12-11	84478.1328	nan	nan	nan
+^AXJO	us	USD	last	2026-12-07	2026-12-11	9142.0996	8874.7998	-0.0255	-0.0292
+^JKSE	us	USD	last	2026-12-07	2026-12-11	5357.9951	nan	nan	nan
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.

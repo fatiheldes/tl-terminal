@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: BIL, SGOV, SHV, USFR, TFLO, MINT, JPST, ICSH, GBIL, TBLL
-timestamp: 2026-12-10T23:35:15.053955
+timestamp: 2026-12-12T00:00:24.314718
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	dividend_yield	week_52_high	week_52_low	avg_volume
-BIL	State Street SPDR Bloomberg 1-3 Month T-Bill ETF	us	USD	91.48	11582707	3.66	91.71	91.26	12429092
-SGOV	iShares 0-3 Month Treasury Bond ETF	us	USD	100.5	26290594	3.62	100.74	100.27	24328653
-SHV	iShares 0–1 Year Treasury Bond ETF	us	USD	110.12	4209896	3.64	110.45	109.86	3918700
-USFR	WisdomTree Floating Rate Treasury Fund	us	USD	50.43	6093430	3.73	50.54	50.28	7078803
-TFLO	iShares Treasury Floating Rate Bond ETF	us	USD	50.56	2363884	3.73	50.71	50.39	2251765
-MINT	PIMCO Enhanced Short Maturity Active Exchange-Traded Fund	us	USD	100.46	2066453	4.06	100.82	100.23	2175034
-JPST	JPMorgan Ultra-Short Income ETF	us	USD	50.25	8653107	4.13	50.79	50.18	8013260
-ICSH	iShares Ultra Short Duration Bond Active ETF	us	USD	50.32	2146158	4.11	50.75	50.23	1842347
-GBIL	Goldman Sachs Access Treasury 0-1 Year ETF	us	USD	99.93	1598158	3.57	100.26	99.82	848815
-TBLL	Invesco Short Term Treasury ETF	us	USD	105.7	107529	3.6	105.9	105.44	415863
+BIL	State Street SPDR Bloomberg 1-3 Month T-Bill ETF	us	USD	91.51	18412922	3.66	91.71	91.26	12395187
+SGOV	iShares 0-3 Month Treasury Bond ETF	us	USD	100.55	25065448	3.62	100.74	100.27	24444473
+SHV	iShares 0–1 Year Treasury Bond ETF	us	USD	110.16	3177037	3.64	110.45	109.86	3954839
+USFR	WisdomTree Floating Rate Treasury Fund	us	USD	50.45	7099242	3.73	50.54	50.28	6978133
+TFLO	iShares Treasury Floating Rate Bond ETF	us	USD	50.59	1950977	3.73	50.71	50.39	2258974
+MINT	PIMCO Enhanced Short Maturity Active Exchange-Traded Fund	us	USD	100.51	2268333	4.06	100.82	100.23	2190539
+JPST	JPMorgan Ultra-Short Income ETF	us	USD	50.27	8528913	4.13	50.79	50.18	8073122
+ICSH	iShares Ultra Short Duration Bond Active ETF	us	USD	50.34	1202619	4.11	50.75	50.23	1846842
+GBIL	Goldman Sachs Access Treasury 0-1 Year ETF	us	USD	99.97	1012520	3.57	100.26	99.82	863255
+TBLL	Invesco Short Term Treasury ETF	us	USD	105.74	377118	3.6	105.9	105.44	415009
 ```

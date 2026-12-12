@@ -1,4 +1,4 @@
-Bugünün tarihi: 11-12-2026
+Bugünün tarihi: 12-12-2026
 
 | Tarih | YEARWEEK | TP_HPBITABLO6_1 | TP_HPBITABLO6_2 | TP_HPBITABLO6_3 | TP_HPBITABLO6_7 | TP_HPBITABLO6_11 | TP_HPBITABLO6_16 | TP_HPBITABLO6_20 | TP_HPBITABLO6_33 | TP_HPBITABLO6_50 | TP_HPBITABLO6_55 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

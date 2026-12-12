@@ -1,4 +1,4 @@
-Bugünün tarihi: 11-12-2026
+Bugünün tarihi: 12-12-2026
 
 | Tarih | TP_RK_T1_Y | TP_RK_T2_Y | TP_RK_T3_Y |
 | --- | --- | --- | --- |

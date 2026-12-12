@@ -1,6 +1,6 @@
 ## metadata
 source: ESPN · 2026/2027 Turkish Super Lig
-updated: 2026-12-12 02:16 Istanbul
+updated: 2026-12-12 02:52 Istanbul
 ## data
 ```tsv
 rank	team	played	won	drawn	lost	gd	points

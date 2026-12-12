@@ -1,18 +1,18 @@
 ## metadata
-window: 2025-12-11 .. 2026-12-10
+window: 2025-12-12 .. 2026-12-12
 base_currency: USD
 fx_series: USD (borsapy/canlidoviz)
 resolved: ^STOXX50E=us, ^GDAXI=us, ^FTSE=us, ^FCHI=us, ^IBEX=us, FTSEMIB.MI=us, ^AEX=us, ^SSMI=us
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-^AEX	us	USD	last	2025-12-11	2026-12-09	947.02	1121.46	0.4194	0.1842
-^SSMI	us	USD	last	2025-12-11	2026-12-09	12905.1699	15129.1904	0.4052	0.1723
-FTSEMIB.MI	us	USD	last	2025-12-11	2026-12-09	43702	50453	0.3838	0.1545
-^IBEX	us	USD	last	2025-12-11	2026-12-09	16883	19467.1992	0.3821	0.1531
-^FTSE	us	USD	last	2025-12-11	2026-12-09	9703.2002	10978.2002	0.3561	0.1314
-^STOXX50E	us	USD	last	2025-12-11	2026-12-09	5753.96	6210.2998	0.2937	0.0793
-^GDAXI	us	USD	last	2025-12-11	2026-12-09	24294.6094	25975.2598	0.2815	0.0692
-^FCHI	us	USD	last	2025-12-11	2026-12-09	8085.7598	8375.7803	0.2416	0.0359
+^STOXX50E	us	USD	last	2025-12-12	2026-12-11	5720.71	nan	nan	nan
+^GDAXI	us	USD	last	2025-12-12	2026-12-11	24186.4902	nan	nan	nan
+^FTSE	us	USD	last	2025-12-12	2026-12-11	9649	nan	nan	nan
+^FCHI	us	USD	last	2025-12-12	2026-12-11	8068.6201	nan	nan	nan
+^IBEX	us	USD	last	2025-12-12	2026-12-11	16854.4004	nan	nan	nan
+FTSEMIB.MI	us	USD	last	2025-12-12	2026-12-11	43514	nan	nan	nan
+^AEX	us	USD	last	2025-12-12	2026-12-11	939.59	nan	nan	nan
+^SSMI	us	USD	last	2025-12-12	2026-12-11	12887.4805	nan	nan	nan
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.
