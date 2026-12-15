@@ -2,13 +2,15 @@
 market: fx
 symbols: calendar
 source: borsapy
-timestamp: 2026-12-12T03:41:56.488070
+timestamp: 2026-12-15T01:24:34.394829
 ## events
 ```tsv
 date	time	country	event	importance	previous
-2026-12-15	2026-12-15 16:30:00	US	ÜFE (Aylık)	high	%0,3
-2026-12-16	2026-12-16 16:30:00	US	Perakende Satışlar (Aylık)	high	%0,2
-2026-12-17	2026-12-17 16:30:00	US	Yapı Ruhsatları (Öncü)	high	1,295
-2026-12-17	2026-12-17 16:30:00	US	Konut Başlangıçları	high	1,309
+2026-12-15	2026-12-15 00:00:00	US	ÜFE (Aylık)	high	%0,3
+2026-12-15	2026-12-15 00:00:00	US	ÜFE (Aylık)	high	%0,3
+2026-12-15	2026-12-15 00:00:00	US	Perakende Satışlar (Aylık)	high	%0,2
+2026-12-15	2026-12-15 00:00:00	US	Yapı Ruhsatları (Öncü)	high	1,295
+2026-12-15	2026-12-15 00:00:00	US	Konut Başlangıçları	high	1,309
+2026-12-16	2026-12-16 00:00:00	US	Perakende Satışlar (Aylık)	high	%0,2
 ```
 period: this_week
