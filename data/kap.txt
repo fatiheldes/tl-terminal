@@ -1,6 +1,6 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-15 05:34 Istanbul
+updated: 2026-12-15 06:59 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
@@ -17,10 +17,8 @@ date	time	code	type	summary	source	url
 2026-12-12	01:30	EKGYO	Yeni iş	Emlak Konut, Bodrum Turgutreis İhale İlanını KAP’a Bildirdi..	EmlakDream	https://news.google.com/rss/articles/CBMijgFBVV95cUxNc19hRlduZHU4NDdHX0tleERObXU3NDBFQnpJTlRfVVE4REZ5Yllja0ZvMjlYanBlZ2JITENBT0VvU1RVbkt4MUI1Zkd1QlRUVk5KaTE5S1FzYS1sOHZTYnVfMmRQQTNWLXFweE5zZmx4UFB3X3VZZHBPRHRZX3d3dm9oUlB2UUhha1E2WlBR?oc=5
 2026-12-11	20:33	ALTNY	Sermaye	ALTNY: Sermaye Artırımı Fon Kullanım Raporu KAP’ta	Finans Hattı	https://news.google.com/rss/articles/CBMifkFVX3lxTE9Hd0JIYVVLVENQS0JpRENNbFhzcUVkZkpmaWdtMHdWRFhBTGlyRFdkdGxMRUtBUkp0dktrZV9HWWxXSVFzX0tUUDlyN0FzdThMQXBKR01HWk14Y2wtYmtrVTdSM1lqdnV1enV4UUtMRWhkbUFETXFRT080Sm1TUQ?oc=5
 2026-12-11	20:23	KCAER	Diğer	Kocaer Çelik (KCAER) JES Projesi Hakkında Açıklama Yaptı	Finans Hattı	https://news.google.com/rss/articles/CBMie0FVX3lxTE44WE9rSXRoSEVwakpCbmRfdGI5TFVxbVBINkpoOXllakQ0WC02RHpHaTNxT1cwY21rcjlWeEZ6bVNrcUNWb0o2dzR2NXV4TnQwaHNpb2ZLazVRNVdQRTNTQzNuQlRMUVJYWHRUenNXS0RWdDgtZ29Sd2VsSQ?oc=5
-2026-12-11	12:52	DOAS	Diğer	DOAS: Doğuş Otomotiv Kurumsal Yönetim Notu Yükseldi	Finans Hattı	https://news.google.com/rss/articles/CBMidEFVX3lxTE9pb3B0WGNtRE9kbm5wbnloVDViS09GOTMxRzgtQnI5YmFFVzZYazBRZVRQNC1UcFJjQ1pyelh4LVItaUhSeTZrZUlxV2t2ZF8xMlJXbDlONFVnQmJ0UXNWVlh4OGFUSnlCRThIeG8tT1ZmNzdy?oc=5
 2026-12-11	09:11	ZOREN	Birleşme	Zorlu Enerji'den birleşme hamlesi: ZOREN KAP'ta duyurdu	YatırımX	https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2xfWkVSQkdUNVA5T3pRS1dndmE0b21CSEJ1MGJ3SjlLUTV4M0pIbWgwX0x4RVR5ZTJqeElWMXZ2TV9fVEMyWnFyVFJoVUVWbG02ODE4SVJoOUp5aU9kc3RyVjFwdkxROUl1OGNQUGgtY2NRMzV0RW85a0FnaTBBYWtWbHFYV3g5TzZZUGNEc0RjRXFmVHJLT2ZaY2ZKX29TV1lCQjZR?oc=5
 2026-12-10	16:22	SAHOL	Diğer	BofA, SAHOL'deki Payını %3'ün Altına İndirdi: KAP Açıklaması	Finans Hattı	https://news.google.com/rss/articles/CBMicEFVX3lxTE4zUDRzeHlvcEZNNHlHLU9zV25FMjIxUk96QXZRRjNHUEtxenVtUlhVaWFHUndHeTZXb1BNMXFJcXFKZUwzWTlQaEhrODNrR3Y0MERuVnpOWEZ0MVhiSFdhUThSLVR1THc3RkJDaElEMUE?oc=5
 2026-12-10	14:08	ASELS	Diğer	Aselsan (ASELS) Kurumsal Yönetim Notu 9.54'e Yükseldi	Finans Hattı	https://news.google.com/rss/articles/CBMigwFBVV95cUxQWDlQU1RmeE1KeTRUNzhBM3RsVlJYZXNyWTcwX3dhdU03NXo1eU5nb19oNk9Mc0JxaHA5Qlg2ZjBXZkpBYm1rcTQzSDVJcEtCZ3RQcG5CVlp1RlgyVG5yTXYxRnBqNEtXZXZQb3dqYktiaFN0T182WVhkZFFHVHZZZmtZcw?oc=5
 2026-12-10	09:23	CWENE	Yönetim	CWENE: Yönetim Kurulu Başkanı Tarık Sarvan’dan 12 Milyon Lot Hisse Satışı	Finans Hattı	https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnVlVkVIclJBUC1ka2ZJSV93YWxOVGVaUWFpNjVOSXhNanZ4cWRKTmszcHBnVm96ZFpkVkZEZmM3Mk1IR0lBeEJzdzYtMFhHbE15TjA0U21KUU1venZxT0djTlJSZlRDOW1MYXFJb3N5amQwQnBVR1pyeFR6YndGQVgzaW1FdUFERThTYnRuQ1BwSjZfQkJOZS1CMUw?oc=5
-2026-12-10	05:40	THYAO	Diğer	Türk Hava Yolları (THY): tarihçe, kuşaklar, şirketler ve el değiştirmeler | PD Ansiklopedi	Patronlar Dünyası	https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mLWd1NUVBSEpRWkZ6QzdjSWJMMU5vLVh2R243RTBPVzZnb18wUjBpX2FPdmQ2bkNDbWo3N1VIN0FUbzV4OEZuX0FNR0hDcWJIQUJGQjBiLUpjcTltaUFwdQ?oc=5
 ```
