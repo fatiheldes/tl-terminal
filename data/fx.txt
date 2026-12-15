@@ -1,7 +1,7 @@
 ## metadata
 market: fx
 symbols: USD, EUR, GBP, CHF, JPY, gram-altin, BRENT
-timestamp: 2026-12-15T01:23:43.085454
+timestamp: 2026-12-15T02:34:41.756861
 source: borsapy
 successful_count: 1
 failed_count: 0
