@@ -1,6 +1,6 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-16 05:12 Istanbul
+updated: 2026-12-16 06:06 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
@@ -26,7 +26,6 @@ date	time	code	type	summary	source	url
 2026-12-14	08:53	ENKAI	Diğer	Enka İnşaat (ENKAI) Hisse Alım Haberi: Mehmet Sinan Tara'dan Açıklama	Finans Hattı	https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjF0U082NEtaWHRiZEpZc1ZhNTlmbGF2djZjV3RsU0stMzcwdmg3VjhqQ1NoSEhSRWpVeTRIT09iUkpWbFRrcDJEVUhTVDNUSkJCQlVIdmhfTnBxR1hfUmlRdWp5T2JNR0FPUjZBalBmSmZzMXdoTlozRjcxb0dsRTBqWG9rbmtRdHFYejhBSS01UQ?oc=5
 2026-12-12	20:38	ASELS	Sermaye	Aselsan (ASELS) Sermaye Artırımı ve Bedelsiz Geçmişi	Rota Borsa	https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94RFpUdVdvYld3SVItajhleHpsZU9pb2lTWVRSTHJZTW1iTmFDRXBFTzk2cVQtSDZ5RnVWdU5EUzNoa29zSHRfNVE5MDUybkkybklXWHo0WWtaLWlySkFYX2VOR1ZxSW8?oc=5
 2026-12-12	01:30	EKGYO	Yeni iş	Emlak Konut, Bodrum Turgutreis İhale İlanını KAP’a Bildirdi..	EmlakDream	https://news.google.com/rss/articles/CBMijgFBVV95cUxNc19hRlduZHU4NDdHX0tleERObXU3NDBFQnpJTlRfVVE4REZ5Yllja0ZvMjlYanBlZ2JITENBT0VvU1RVbkt4MUI1Zkd1QlRUVk5KaTE5S1FzYS1sOHZTYnVfMmRQQTNWLXFweE5zZmx4UFB3X3VZZHBPRHRZX3d3dm9oUlB2UUhha1E2WlBR?oc=5
-2026-12-11	20:33	ALTNY	Sermaye	ALTNY: Sermaye Artırımı Fon Kullanım Raporu KAP’ta	Finans Hattı	https://news.google.com/rss/articles/CBMifkFVX3lxTE9Hd0JIYVVLVENQS0JpRENNbFhzcUVkZkpmaWdtMHdWRFhBTGlyRFdkdGxMRUtBUkp0dktrZV9HWWxXSVFzX0tUUDlyN0FzdThMQXBKR01HWk14Y2wtYmtrVTdSM1lqdnV1enV4UUtMRWhkbUFETXFRT080Sm1TUQ?oc=5
 2026-12-11	20:23	KCAER	Diğer	Kocaer Çelik (KCAER) JES Projesi Hakkında Açıklama Yaptı	Finans Hattı	https://news.google.com/rss/articles/CBMie0FVX3lxTE44WE9rSXRoSEVwakpCbmRfdGI5TFVxbVBINkpoOXllakQ0WC02RHpHaTNxT1cwY21rcjlWeEZ6bVNrcUNWb0o2dzR2NXV4TnQwaHNpb2ZLazVRNVdQRTNTQzNuQlRMUVJYWHRUenNXS0RWdDgtZ29Sd2VsSQ?oc=5
 2026-12-11	09:11	ZOREN	Birleşme	Zorlu Enerji'den birleşme hamlesi: ZOREN KAP'ta duyurdu	YatırımX	https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2xfWkVSQkdUNVA5T3pRS1dndmE0b21CSEJ1MGJ3SjlLUTV4M0pIbWgwX0x4RVR5ZTJqeElWMXZ2TV9fVEMyWnFyVFJoVUVWbG02ODE4SVJoOUp5aU9kc3RyVjFwdkxROUl1OGNQUGgtY2NRMzV0RW85a0FnaTBBYWtWbHFYV3g5TzZZUGNEc0RjRXFmVHJLT2ZaY2ZKX29TV1lCQjZR?oc=5
 ```
