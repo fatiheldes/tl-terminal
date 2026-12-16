@@ -1,6 +1,6 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-16 20:01 Istanbul
+updated: 2026-12-16 21:33 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
@@ -25,7 +25,7 @@ date	time	code	type	summary	source	url
 2026-12-15	16:51	EKGYO	Yeni iş	Emlak Konut (EKGYO) Van Edremit gelir paylaşımı ihalesine çıkıyor	YatırımX	https://news.google.com/rss/articles/CBMitAFBVV95cUxPWk9PUXJDU2JXdEJuR2RpV184djJxNEdLTWVWd3ZCd1JJaVYwOEdUNmxGdU1rYzBWY01lZXdoYVE3R3M2U0FYNEdSUGRMamhvdV9pLVNCMjByWk1jVGMtb205bXdpOXBjSWVna1BQY2RrdXhvR0tUMGdDVldMZDhhdmF3czQzZlN0cUgwamlWOS1IOUF0VzBvbE5PSW1waUhzbDZ5ejB1UmpDYXByblJBNjhmaUI?oc=5
 2026-12-15	16:37	EKGYO	Yeni iş	Emlak Konut Van Edremit Eminpaşa ihalesine 23 Aralık'ta çıkıyor (EKGYO)	Borsatek	https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZM3hqZHBoV3BqMzAxSTZUR2xxck1RQzNlVS0yNndSQS0wejM2engxbUgyc1YzYTVORkhTeVhVdkx1XzRlUUJCek9ib2lTWTdGcXpfYTF0anFBeHlWRkh2bXlmbEh6OHh1TWZ5dQ?oc=5
 2026-12-15	15:00	THYAO	Diğer	SPK İşlem Yasağı: THYAO Ve Diğer Hisseler İçin KAP Duyurusu	Finans Hattı	https://news.google.com/rss/articles/CBMigwFBVV95cUxNeVpBZFoxc3dyWk5uRXcxMWdVTDlUY28taEtRQlY4THFlZDNtMHh3RWF2OFJGVXZJRWExZEgwTktwRll0QVhJMWFraHVTR0lObmYxRjBOZ0ZaUFEtTWtVQUpRejQ0dmNRQWZRY0hZWldhN3pyN3NObE51ZnRUYlpkTzY5VQ?oc=5
-2026-12-14	22:00	VESTL	Finansman	***VESTL*** VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş. (Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren))	Bigpara	https://news.google.com/rss/articles/CBMirgFBVV95cUxNN0JiUDU3UHdhUldjbGFGNXMzR2NkNFgxZWJjazdkLUN6aGFUUk5VWmtncm1FOWJZbWpkQlBSODh5dkRyUlBYNHp2M2ZLTjUxSXRiSEVsVlRzejBISmczdTZxZ1FOcVZXSkFLQnQ0azg3ZVpfOEx1MmdFQi1JMzRzMllCN0pVY0xiN3NEM0FiSVlwQzVsSDlKREpHTFhZUERXYUtSTmRJZGtkbV9NX3c?oc=5
+2026-12-15	09:40	DOHOL	Diğer	Doğan Holding (DOHOL) Ayrılma Hakkı Fiyatını Açıkladı	Finans Hattı	https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ1NwbUh2Njk3dl82Nnh6cl96WnN0TkozOTVVa0pJRnFoOUpDNGR5djFPcTc2NjZ0TXVpalBna3RpcGRTVDJNa19Yd2wxVktZaUh2LUx5WUxaSkJvZHl5emFtejRZZGNuS3hpOFppbmRCbTgtVnA0bDZqWUNHMDlHMWw5Rk5hZw?oc=5
 2026-12-14	19:23	GARAN	Geri alım	GARAN: Garanti Bankası Geri Alım Açıklaması | 1.77 Milyon TL	Finans Hattı	https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1B6Y3VZWWtXU25hVHIxNlZUaGhiVndlWVJ5WjkyM2xNeFUwMUFtMnR1LXN5blZCbndiUDN4VHJPWlhGUTRieVhlQlktdG5wQUk1MGFRUHJTWkVuTldCTWlUZmRyYVlNbWljY0VibzNWZ2hFOV9sby1MVDkzczE2N0dhS3NQRUU?oc=5
 2026-12-14	18:13	TUKAS	Geri alım	Tukaş 2,17 milyon pay daha geri aldı (TUKAS)	Borsatek	https://news.google.com/rss/articles/CBMibkFVX3lxTE9ibkZCUFRIV1ZmQ3BxQVNSTjlsTlRhR0V6LUwtOTRTZHVsRmVOM25aRzg3dWwtbnZqejdqQjdlX1AxSkZHNmFPWEZWVEpuY3p3U05Hempydm9oTTUyUUJ1emZYUGxpWnM4R3lJRi1R?oc=5
 2026-12-14	16:38	THYAO	Diğer	BofA, THYAO Hisselerindeki Payını %3 Altına Düşürdü	Finans Hattı	https://news.google.com/rss/articles/CBMibEFVX3lxTE5XbmdpWHlNcDBSOUthclgtOW5vcnliR3pxd1F4b0kzemlaeVJVaGlVTXpZWkZpSmhUUThtdno1LTVhcFBkNUZITlNBVUZGQkx3NTVUVW5ySjVCMzgwbXl2MmxMeHFhcUhBLVBUMQ?oc=5
@@ -33,6 +33,4 @@ date	time	code	type	summary	source	url
 2026-12-14	08:53	ENKAI	Diğer	Enka İnşaat (ENKAI) Hisse Alım Haberi: Mehmet Sinan Tara'dan Açıklama	Finans Hattı	https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjF0U082NEtaWHRiZEpZc1ZhNTlmbGF2djZjV3RsU0stMzcwdmg3VjhqQ1NoSEhSRWpVeTRIT09iUkpWbFRrcDJEVUhTVDNUSkJCQlVIdmhfTnBxR1hfUmlRdWp5T2JNR0FPUjZBalBmSmZzMXdoTlozRjcxb0dsRTBqWG9rbmtRdHFYejhBSS01UQ?oc=5
 2026-12-12	20:38	ASELS	Sermaye	Aselsan (ASELS) Sermaye Artırımı ve Bedelsiz Geçmişi	Rota Borsa	https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94RFpUdVdvYld3SVItajhleHpsZU9pb2lTWVRSTHJZTW1iTmFDRXBFTzk2cVQtSDZ5RnVWdU5EUzNoa29zSHRfNVE5MDUybkkybklXWHo0WWtaLWlySkFYX2VOR1ZxSW8?oc=5
 2026-12-12	01:30	EKGYO	Yeni iş	Emlak Konut, Bodrum Turgutreis İhale İlanını KAP’a Bildirdi..	EmlakDream	https://news.google.com/rss/articles/CBMijgFBVV95cUxNc19hRlduZHU4NDdHX0tleERObXU3NDBFQnpJTlRfVVE4REZ5Yllja0ZvMjlYanBlZ2JITENBT0VvU1RVbkt4MUI1Zkd1QlRUVk5KaTE5S1FzYS1sOHZTYnVfMmRQQTNWLXFweE5zZmx4UFB3X3VZZHBPRHRZX3d3dm9oUlB2UUhha1E2WlBR?oc=5
-2026-12-11	20:33	ALTNY	Sermaye	ALTNY: Sermaye Artırımı Fon Kullanım Raporu KAP’ta	Finans Hattı	https://news.google.com/rss/articles/CBMifkFVX3lxTE9Hd0JIYVVLVENQS0JpRENNbFhzcUVkZkpmaWdtMHdWRFhBTGlyRFdkdGxMRUtBUkp0dktrZV9HWWxXSVFzX0tUUDlyN0FzdThMQXBKR01HWk14Y2wtYmtrVTdSM1lqdnV1enV4UUtMRWhkbUFETXFRT080Sm1TUQ?oc=5
-2026-12-11	20:23	KCAER	Diğer	Kocaer Çelik (KCAER) JES Projesi Hakkında Açıklama Yaptı	Finans Hattı	https://news.google.com/rss/articles/CBMie0FVX3lxTE44WE9rSXRoSEVwakpCbmRfdGI5TFVxbVBINkpoOXllakQ0WC02RHpHaTNxT1cwY21rcjlWeEZ6bVNrcUNWb0o2dzR2NXV4TnQwaHNpb2ZLazVRNVdQRTNTQzNuQlRMUVJYWHRUenNXS0RWdDgtZ29Sd2VsSQ?oc=5
 ```
