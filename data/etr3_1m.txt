@@ -1,20 +1,20 @@
 ## metadata
-window: 2026-11-15 .. 2026-12-15
+window: 2026-11-16 .. 2026-12-16
 base_currency: USD
 fx_series: USD (borsapy/canlidoviz)
 resolved: XLRE=us, SMH=us, IBIT=us, GLD=us, SLV=us, USO=us, VUG=us, VTV=us, SCHD=us, MTUM=us
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-XLRE	us	USD	last	2026-11-16	2026-12-14	44.25	43.54	0.0003	-0.016
-MTUM	us	USD	last	2026-11-16	2026-12-14	65.71	63.29	-0.0208	-0.0368
-GLD	us	USD	last	2026-11-16	2026-12-14	352.93	335.36	-0.034	-0.0498
-VTV	us	USD	last	2026-11-16	2026-12-14	227.07	215.58	-0.0348	-0.0506
-VUG	us	USD	last	2026-11-16	2026-12-14	82.12	77.15	-0.0449	-0.0605
-SCHD	us	USD	last	2026-11-16	2026-12-14	35.86	33.63	-0.0466	-0.0622
-USO	us	USD	last	2026-11-16	2026-12-14	140.03	129.57	-0.0593	-0.0747
-SMH	us	USD	last	2026-11-16	2026-12-14	461.9	414.88	-0.0868	-0.1018
-SLV	us	USD	last	2026-11-16	2026-12-14	42.39	37.75	-0.0946	-0.1095
-IBIT	us	USD	last	2026-11-16	2026-12-14	36.79	26.3	-0.2732	-0.2851
+XLRE	us	USD	last	2026-11-16	2026-12-15	44.25	nan	nan	nan
+SMH	us	USD	last	2026-11-16	2026-12-15	461.9	nan	nan	nan
+IBIT	us	USD	last	2026-11-16	2026-12-15	36.79	nan	nan	nan
+GLD	us	USD	last	2026-11-16	2026-12-15	352.93	nan	nan	nan
+SLV	us	USD	last	2026-11-16	2026-12-15	42.39	nan	nan	nan
+USO	us	USD	last	2026-11-16	2026-12-15	140.03	nan	nan	nan
+VUG	us	USD	last	2026-11-16	2026-12-15	82.12	nan	nan	nan
+VTV	us	USD	last	2026-11-16	2026-12-15	227.07	nan	nan	nan
+SCHD	us	USD	last	2026-11-16	2026-12-15	35.86	nan	nan	nan
+MTUM	us	USD	last	2026-11-16	2026-12-15	65.71	nan	nan	nan
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.

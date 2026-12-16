@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: BDRY, BWET, ZIM, MATX, DAC, SBLK, FRO
-timestamp: 2026-12-16T03:10:30.365587
+timestamp: 2026-12-16T04:55:56.951331
 source: yfinance
 successful_count: 7
 failed_count: 0
