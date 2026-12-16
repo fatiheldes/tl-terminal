@@ -6,15 +6,15 @@ resolved: XLK=us, XLF=us, XLE=us, XLV=us, XLI=us, XLY=us, XLP=us, XLU=us, XLB=us
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-XLK	us	USD	last	2026-11-16	2026-12-15	164.76	nan	nan	nan
-XLF	us	USD	last	2026-11-16	2026-12-15	58.18	nan	nan	nan
-XLE	us	USD	last	2026-11-16	2026-12-15	63.69	nan	nan	nan
-XLV	us	USD	last	2026-11-16	2026-12-15	187.88	nan	nan	nan
-XLI	us	USD	last	2026-11-16	2026-12-15	165.66	nan	nan	nan
-XLY	us	USD	last	2026-11-16	2026-12-15	118.15	nan	nan	nan
-XLP	us	USD	last	2026-11-16	2026-12-15	92.6	nan	nan	nan
-XLU	us	USD	last	2026-11-16	2026-12-15	44.12	nan	nan	nan
-XLB	us	USD	last	2026-11-16	2026-12-15	51.47	nan	nan	nan
-XLC	us	USD	last	2026-11-16	2026-12-15	106.82	nan	nan	nan
+XLC	us	USD	last	2026-11-16	2026-12-15	106.82	108.01	0.0284	0.0111
+XLY	us	USD	last	2026-11-16	2026-12-15	118.15	113.66	-0.0216	-0.038
+XLI	us	USD	last	2026-11-16	2026-12-15	165.66	159.19	-0.0227	-0.0391
+XLU	us	USD	last	2026-11-16	2026-12-15	44.12	41.89	-0.0344	-0.0505
+XLP	us	USD	last	2026-11-16	2026-12-15	92.6	87.9	-0.0346	-0.0508
+XLV	us	USD	last	2026-11-16	2026-12-15	187.88	175.89	-0.0479	-0.0638
+XLB	us	USD	last	2026-11-16	2026-12-15	51.47	48	-0.0515	-0.0674
+XLK	us	USD	last	2026-11-16	2026-12-15	164.76	152	-0.0617	-0.0774
+XLF	us	USD	last	2026-11-16	2026-12-15	58.18	52.81	-0.0768	-0.0923
+XLE	us	USD	last	2026-11-16	2026-12-15	63.69	56.96	-0.0904	-0.1057
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.

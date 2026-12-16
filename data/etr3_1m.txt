@@ -6,15 +6,15 @@ resolved: XLRE=us, SMH=us, IBIT=us, GLD=us, SLV=us, USO=us, VUG=us, VTV=us, SCHD
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-XLRE	us	USD	last	2026-11-16	2026-12-15	44.25	nan	nan	nan
-SMH	us	USD	last	2026-11-16	2026-12-15	461.9	nan	nan	nan
-IBIT	us	USD	last	2026-11-16	2026-12-15	36.79	nan	nan	nan
-GLD	us	USD	last	2026-11-16	2026-12-15	352.93	nan	nan	nan
-SLV	us	USD	last	2026-11-16	2026-12-15	42.39	nan	nan	nan
-USO	us	USD	last	2026-11-16	2026-12-15	140.03	nan	nan	nan
-VUG	us	USD	last	2026-11-16	2026-12-15	82.12	nan	nan	nan
-VTV	us	USD	last	2026-11-16	2026-12-15	227.07	nan	nan	nan
-SCHD	us	USD	last	2026-11-16	2026-12-15	35.86	nan	nan	nan
-MTUM	us	USD	last	2026-11-16	2026-12-15	65.71	nan	nan	nan
+XLRE	us	USD	last	2026-11-16	2026-12-15	44.25	43.51	2.24419e-05	-0.0167
+GLD	us	USD	last	2026-11-16	2026-12-15	352.93	339.13	-0.0227	-0.0391
+MTUM	us	USD	last	2026-11-16	2026-12-15	65.71	62.58	-0.0314	-0.0476
+VTV	us	USD	last	2026-11-16	2026-12-15	227.07	212.48	-0.0483	-0.0643
+VUG	us	USD	last	2026-11-16	2026-12-15	82.12	76.3	-0.055	-0.0709
+SCHD	us	USD	last	2026-11-16	2026-12-15	35.86	33.04	-0.0629	-0.0786
+SLV	us	USD	last	2026-11-16	2026-12-15	42.39	38.58	-0.0744	-0.0899
+USO	us	USD	last	2026-11-16	2026-12-15	140.03	127.39	-0.0748	-0.0903
+SMH	us	USD	last	2026-11-16	2026-12-15	461.9	409.58	-0.0982	-0.1133
+IBIT	us	USD	last	2026-11-16	2026-12-15	36.79	25.67	-0.2904	-0.3023
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.

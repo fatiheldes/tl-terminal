@@ -2,7 +2,7 @@
 market: fx
 symbols: calendar
 source: borsapy
-timestamp: 2026-12-16T04:52:01.675892
+timestamp: 2026-12-16T20:02:07.639904
 ## events
 date: 2026-12-30
 time: 2026-12-30 10:00:00

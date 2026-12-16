@@ -6,15 +6,15 @@ resolved: EWJ=us, EWG=us, EWU=us, FXI=us, INDA=us, EWZ=us, EWW=us, TUR=us, EWY=u
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-EWJ	us	USD	last	2026-12-09	2026-12-15	90.12	nan	nan	nan
-EWG	us	USD	last	2026-12-09	2026-12-15	41.02	nan	nan	nan
-EWU	us	USD	last	2026-12-09	2026-12-15	48.04	nan	nan	nan
-FXI	us	USD	last	2026-12-09	2026-12-15	31.3	nan	nan	nan
-INDA	us	USD	last	2026-12-09	2026-12-15	53.09	nan	nan	nan
-EWZ	us	USD	last	2026-12-09	2026-12-15	31.18	nan	nan	nan
-EWW	us	USD	last	2026-12-09	2026-12-15	72.74	nan	nan	nan
-TUR	us	USD	last	2026-12-09	2026-12-15	29.1	nan	nan	nan
-EWY	us	USD	last	2026-12-09	2026-12-15	150.86	nan	nan	nan
-EZU	us	USD	last	2026-12-09	2026-12-15	64.86	nan	nan	nan
+INDA	us	USD	last	2026-12-09	2026-12-15	53.09	53.23	0.0063	0.0026
+FXI	us	USD	last	2026-12-09	2026-12-15	31.3	30.26	-0.0297	-0.0332
+EZU	us	USD	last	2026-12-09	2026-12-15	64.86	61.59	-0.047	-0.0504
+EWG	us	USD	last	2026-12-09	2026-12-15	41.02	38.84	-0.0497	-0.0531
+TUR	us	USD	last	2026-12-09	2026-12-15	29.1	27.46	-0.0529	-0.0564
+EWJ	us	USD	last	2026-12-09	2026-12-15	90.12	85	-0.0534	-0.0568
+EWW	us	USD	last	2026-12-09	2026-12-15	72.74	67.91	-0.063	-0.0664
+EWU	us	USD	last	2026-12-09	2026-12-15	48.04	44.72	-0.0657	-0.0691
+EWZ	us	USD	last	2026-12-09	2026-12-15	31.18	28.71	-0.0759	-0.0792
+EWY	us	USD	last	2026-12-09	2026-12-15	150.86	119.32	-0.2062	-0.2091
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.
