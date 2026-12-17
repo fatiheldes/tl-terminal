@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-17T18:22:16.753432
+timestamp: 2026-12-17T19:55:58.352933
 source: borsapy
 successful_count: 1
 failed_count: 0
