@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: XLRE, SMH, IBIT, GLD, SLV, USO, VUG, VTV, SCHD, MTUM
-timestamp: 2026-12-17T14:38:18.765845
+timestamp: 2026-12-17T17:24:30.051434
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	dividend_yield	week_52_high	week_52_low	avg_volume	pb_ratio
-XLRE	State Street Real Estate Select Sector SPDR ETF	us	USD	43.845	1017878	30.63	3.3	46.455	39.725	7586084	
-SMH	VanEck Semiconductor ETF	us	USD	453.615	911133	29.49	0.25	671.83	345.83	10130538	
-IBIT	iShares Bitcoin Trust ETF	us	USD	25.6	11378904		0	55.6	24.02	57271761	
-GLD	SPDR Gold Shares	us	USD	336.14	754582		0	509.7	313.96	9283084	1.98
-SLV	iShares Silver Trust	us	USD	39.08	2638836		0	109.83	34.48	20099590	1.83
-USO	United States Oil Fund, LP	us	USD	136.08	322471	41.17	0	171.82	67.1	4521782	1.97
-VUG	Vanguard Morningstar Growth ETF	us	USD	79.32	525541	25.76	0.42	93	69.6333	7775828	0.37
-VTV	Vanguard Morningstar Value ETF	us	USD	215.1212	138097	18.09	1.87	231.99	190.47	3088188	2.84
-SCHD	Schwab U.S. Dividend Equity ETF	us	USD	33.375	2217991	18	2.98	36.38	27.28	25712812	
-MTUM	iShares MSCI USA Momentum Factor ETF	us	USD	65.5039	88005	24.21	0.71	86.3975	57.355	5121331	
+XLRE	State Street Real Estate Select Sector SPDR ETF	us	USD	44.08	3057695	30.79	3.3	46.455	39.725	7586084	
+SMH	VanEck Semiconductor ETF	us	USD	461.12	6611373	29.98	0.25	671.83	345.83	10130538	
+IBIT	iShares Bitcoin Trust ETF	us	USD	26.155	38307905		0	55.6	24.02	57271761	
+GLD	SPDR Gold Shares	us	USD	338.12	3615347		0	509.7	313.96	9283084	1.99
+SLV	iShares Silver Trust	us	USD	39.09	7701009		0	109.83	34.48	20099590	1.83
+USO	United States Oil Fund, LP	us	USD	136.77	1291993	41.38	0	171.82	67.1	4521782	1.98
+VUG	Vanguard Morningstar Growth ETF	us	USD	80.425	4640896	26.12	0.42	93	69.6333	7775828	0.37
+VTV	Vanguard Morningstar Value ETF	us	USD	216.89	1313808	18.24	1.87	231.99	190.47	3088188	2.86
+SCHD	Schwab U.S. Dividend Equity ETF	us	USD	33.57	14307431	18.11	2.98	36.38	27.28	25712812	
+MTUM	iShares MSCI USA Momentum Factor ETF	us	USD	66.34	1224198	24.52	0.71	86.3975	57.355	5121331	
 ```
