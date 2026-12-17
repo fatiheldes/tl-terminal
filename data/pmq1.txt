@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: BX, KKR, APO, ARES, CG, TPG, BAM, OWL, III.L, PGHN.SW
-timestamp: 2026-12-17T22:48:23.340111
+timestamp: 2026-12-17T23:51:18.394997
 source: yfinance
 successful_count: 10
 failed_count: 0

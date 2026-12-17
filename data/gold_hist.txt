@@ -1,7 +1,7 @@
 ## metadata
 market: fx
 symbols: gram-altin
-timestamp: 2026-12-17T22:44:57.671783
+timestamp: 2026-12-17T23:47:46.160098
 source: borsapy
 successful_count: 1
 failed_count: 0
