@@ -1,9 +1,10 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-17 16:41 Istanbul
+updated: 2026-12-17 17:34 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
+2026-12-17	17:04	ZOREN	Diğer	Zorlu Enerji (ZOREN) yönetici sigortası %25 üzeri limitli oldu	YatırımX	https://news.google.com/rss/articles/CBMirwFBVV95cUxNanEyeUlJWTItbmRUd2pwUUlGXzRBNV82a2VSOTNiaW15WVZUSkFaU0R3Uk93bzVhZ1cxUjBZaW5mLXNBRFNOWGFVVW5FMV9tX0lVb25jcXlBWW53aUdmNWlFNmtlN2plQ3Z1Z0R1M2hlTjVEUkFzRHdhbUJCcTY2T3VQS1ljNHlYa1VoUzJnT2ZfSWFHWGdRTG9zTFpuMUZOY2hlU2tZMlprc1VrZlIw?oc=5
 2026-12-17	03:30	ALTNY	Diğer	Altınay Savunma: Pay Bazında Devre Kesici Bildirimi	ssbulten.com.tr	https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QVHZxR0lFYlp6TS1Qb3dpbUhYUWxPVVd4YkZSMldTVXM4TGRUUXQwZUwyQVZjSV9Fa0ZEV1cxYVEwUE4xU3FHSkpvNlN2T0s0dGhUd0plSGpfUQ?oc=5
 2026-12-16	22:38	GUBRF	Geri alım	***GUBRF*** GÜBRE FABRİKALARI T.A.Ş. (Payların Geri Alınmasına İlişkin Bildirim)	Bigpara	https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZXBybnAwZUxtRzk5c1FLR2cyWXF1WVd1cGtvYlZVdmtjT2ZGMXdqbmJ0V2U3VFFGWkZUaElISE9uelpGWnVSbjNkYVN6SU42dzFlb3BHTWxNdFU3dnVkM0ZZS0VpZXM1RnBXZ1MxdmlFQjh2aHRCcVFlQ2dCbTBOLVZJZ1pQN005bl9SOFUtbElFaTFjT01zRGdqTFpXbFhFYl9BVGJsYXhQZw?oc=5
 2026-12-16	17:47	TSKB	Sermaye	TSKB'den 2031 hamlesi: Kayıtlı sermaye tavanı için SPK başvurusu	YatırımX	https://news.google.com/rss/articles/CBMiswFBVV95cUxNWG55aFNwTFRua0pXMXo2dEdmOTZhSUMyYUV5bGYtN3I5ZGRCZ0ZrQjM1SGRkWWF0Mm5CdTJNbVVTUWhmSGFtQmc0ai1DbE43dVRISndyRWxVYXNOakk3a09ud2M3ZDAzalFDdVBJRjB3Qi1IeVk4MXEzY1I1LTU5cDRJNDhQcGtHdUx6eGVxdTZZb1M5QmZaMHpBYjB2TFB3LVhWZ2p2V1loaXd6bVZacllObw?oc=5

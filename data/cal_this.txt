@@ -2,7 +2,7 @@
 market: fx
 symbols: calendar
 source: borsapy
-timestamp: 2026-12-17T13:44:49.421380
+timestamp: 2026-12-17T14:35:29.405115
 ## events
 ```tsv
 date	time	country	event	importance	previous
