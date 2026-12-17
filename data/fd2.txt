@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: AFT
-timestamp: 2026-12-15T02:46:52.436118
+timestamp: 2026-12-17T13:57:45.765862
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -10,44 +10,25 @@ code: AFT
 name: AK PORTFÖY YENİ TEKNOLOJİLER YABANCI HİSSE SENEDİ FONU
 category: Hisse Senedi Fonu
 company: 
-price: 0.788
-total_assets: 12789796160.64
-investor_count: 121916
-daily_return: -3.3776
-weekly_return: -1.58
-return_1m: -11.2102
-return_3m: -21.692
-return_6m: -17.5285
-return_ytd: -8.021
-return_1y: -7.0935
-return_3y: 140.9348
-return_5y: 351.106
-category_rank: 125
+price: 0.7983
+total_assets: 12933911600.8
+investor_count: 121563
+daily_return: 0.4825
+weekly_return: -0.93
+return_1m: -6.089
+return_3m: -18.6968
+return_6m: -18.9896
+return_ytd: -6.8279
+return_1y: -2.821
+return_3y: 140.936
+return_5y: 332.1031
+category_rank: 108
 category_fund_count: 202
-market_share: 9.67
+market_share: 9.83
 isin: TRYAKBK00144
 kap_link: https://www.kap.org.tr/tr/fon-bilgileri/genel/aft-ak-portfoy-yeni-teknolojiler-yabanci-hisse-senedi-fonu
 order_cutoff_time: 17:45
 order_open_time: 09:00
 buy_valor_days: 1
 sell_valor_days: 2
-## portfolio
-date: 2026-12-14
-### allocation
-```tsv
-code	label	weight
-yhs	Yabancı Hisse Senedi	99.35
-tr	Ters-Repo	0.5
-yyf	Yatırım Fonları Katılma Payları	0.15
-```
-## recent_prices
-```tsv
-date	price
-2026-12-14	0.788
-2026-12-11	0.8156
-2026-12-10	0.8057
-2026-12-09	0.8091
-2026-12-08	0.8007
-2026-12-07	0.8266
-2026-12-04	0.8427
-```
+> Not: Portfolio allocation unavailable: Server disconnected without sending a response.

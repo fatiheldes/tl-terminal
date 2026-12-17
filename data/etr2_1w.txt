@@ -1,20 +1,20 @@
 ## metadata
-window: 2026-12-09 .. 2026-12-16
+window: 2026-12-10 .. 2026-12-17
 base_currency: USD
 fx_series: USD (borsapy/canlidoviz)
 resolved: XLK=us, XLF=us, XLE=us, XLV=us, XLI=us, XLY=us, XLP=us, XLU=us, XLB=us, XLC=us
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-XLY	us	USD	last	2026-12-09	2026-12-15	116.71	113.66	-0.0226	-0.0261
-XLC	us	USD	last	2026-12-09	2026-12-15	111.34	108.01	-0.0264	-0.0299
-XLP	us	USD	last	2026-12-09	2026-12-15	91.39	87.9	-0.0347	-0.0382
-XLU	us	USD	last	2026-12-09	2026-12-15	43.72	41.89	-0.0384	-0.0419
-XLV	us	USD	last	2026-12-09	2026-12-15	183.81	175.89	-0.0396	-0.0431
-XLK	us	USD	last	2026-12-09	2026-12-15	160.87	152	-0.0517	-0.0551
-XLI	us	USD	last	2026-12-09	2026-12-15	168.58	159.19	-0.0523	-0.0557
-XLF	us	USD	last	2026-12-09	2026-12-15	56.2	52.81	-0.0569	-0.0603
-XLB	us	USD	last	2026-12-09	2026-12-15	51.78	48	-0.0697	-0.073
-XLE	us	USD	last	2026-12-09	2026-12-15	62.82	56.96	-0.09	-0.0933
+XLK	us	USD	last	2026-12-10	2026-12-16	154.2	156.54	0.0187	0.0152
+XLC	us	USD	last	2026-12-10	2026-12-16	109.53	108.8	-0.0032	-0.0067
+XLY	us	USD	last	2026-12-10	2026-12-16	114.36	113.33	-0.0055	-0.009
+XLI	us	USD	last	2026-12-10	2026-12-16	162.46	160.12	-0.0109	-0.0144
+XLV	us	USD	last	2026-12-10	2026-12-16	179.64	176.34	-0.0149	-0.0184
+XLU	us	USD	last	2026-12-10	2026-12-16	42.88	41.96	-0.018	-0.0215
+XLP	us	USD	last	2026-12-10	2026-12-16	89.91	87.72	-0.0209	-0.0244
+XLF	us	USD	last	2026-12-10	2026-12-16	54.67	53.17	-0.024	-0.0274
+XLB	us	USD	last	2026-12-10	2026-12-16	49.75	47.94	-0.033	-0.0364
+XLE	us	USD	last	2026-12-10	2026-12-16	61.79	57.19	-0.0712	-0.0744
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.

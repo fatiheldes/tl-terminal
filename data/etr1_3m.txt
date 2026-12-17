@@ -1,20 +1,20 @@
 ## metadata
-window: 2026-09-15 .. 2026-12-15
+window: 2026-09-17 .. 2026-12-17
 base_currency: USD
 fx_series: USD (borsapy/canlidoviz)
 resolved: SPY=us, QQQ=us, IWM=us, VTI=us, ACWI=us, EFA=us, EEM=us, VEA=us, VWO=us, VXUS=us
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-EFA	us	USD	last	2026-09-15	2026-12-14	105.4	97.53	-0.0255	-0.0747
-VTI	us	USD	last	2026-09-15	2026-12-14	372.84	344.55	-0.0267	-0.0759
-SPY	us	USD	last	2026-09-15	2026-12-14	757.39	697.43	-0.0302	-0.0792
-ACWI	us	USD	last	2026-09-15	2026-12-14	158.2	144.99	-0.0348	-0.0835
-IWM	us	USD	last	2026-09-15	2026-12-14	285.14	260.92	-0.0363	-0.0849
-VEA	us	USD	last	2026-09-15	2026-12-14	71.53	65.19	-0.0402	-0.0886
-VXUS	us	USD	last	2026-09-15	2026-12-14	85.69	77.42	-0.0485	-0.0965
-QQQ	us	USD	last	2026-09-15	2026-12-14	704.54	631.8	-0.0555	-0.1032
-VWO	us	USD	last	2026-09-15	2026-12-14	59.22	52.43	-0.0676	-0.1147
-EEM	us	USD	last	2026-09-15	2026-12-14	65.76	56.46	-0.0958	-0.1414
+VTI	us	USD	last	2026-09-17	2026-12-16	375.34	343.82	-0.038	-0.084
+SPY	us	USD	last	2026-09-17	2026-12-16	762.6	696.15	-0.0414	-0.0871
+IWM	us	USD	last	2026-09-17	2026-12-16	285.43	258.54	-0.0488	-0.0942
+EFA	us	USD	last	2026-09-17	2026-12-16	106.04	95.67	-0.0525	-0.0978
+ACWI	us	USD	last	2026-09-17	2026-12-16	159.57	143.66	-0.0546	-0.0997
+VEA	us	USD	last	2026-09-17	2026-12-16	72.15	64.54	-0.0606	-0.1055
+QQQ	us	USD	last	2026-09-17	2026-12-16	716.92	638.94	-0.0641	-0.1088
+VXUS	us	USD	last	2026-09-17	2026-12-16	86.5	76.91	-0.0663	-0.1109
+VWO	us	USD	last	2026-09-17	2026-12-16	59.91	52.6	-0.078	-0.122
+EEM	us	USD	last	2026-09-17	2026-12-16	66.91	55.85	-0.1234	-0.1653
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.

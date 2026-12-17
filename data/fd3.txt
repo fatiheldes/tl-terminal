@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: GTA
-timestamp: 2026-12-15T02:46:53.828116
+timestamp: 2026-12-17T13:57:46.780080
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -10,47 +10,25 @@ code: GTA
 name: GARANTİ PORTFÖY ALTIN FONU
 category: Altın Fonu
 company: 
-price: 1.447
-total_assets: 20924820464.8
-investor_count: 69142
-daily_return: -1.4883
-weekly_return: -1.55
-return_1m: -2.9175
-return_3m: -9.5914
-return_6m: -2.7608
-return_ytd: -1.572
-return_1y: 1.3226
-return_3y: 192.6651
-return_5y: 549.1096
+price: 1.4332
+total_assets: 20667618359.64
+investor_count: 68919
+daily_return: -0.8077
+weekly_return: -2.25
+return_1m: -3.4075
+return_3m: -10.4807
+return_6m: -7.7526
+return_ytd: -2.5093
+return_1y: 0.38
+return_3y: 181.2606
+return_5y: 503.9586
 category_rank: 16
 category_fund_count: 30
-market_share: 12.71
+market_share: 12.72
 isin: TRYGRAN00027
 kap_link: https://www.kap.org.tr/tr/fon-bilgileri/genel/gta-garanti-portfoy-altin-fonu
 order_cutoff_time: 17:45
 order_open_time: 09:00
 buy_valor_days: 1
 sell_valor_days: 1
-## portfolio
-date: 2026-12-14
-### allocation
-```tsv
-code	label	weight
-kmkks	Kıymetli Madenler Cinsinden İhraç Edilen Kamu Kira Sertifikaları	52.82
-km	Kıymetli Madenler	44.12
-kmkba	Kıymetli Madenler Cinsinden İhraç Edilen Kamu Borçlanma Araçları	2.91
-vmd	Mevduat (Döviz)	0.07
-vmtl	Mevduat (TL)	0.06
-vint	Vadeli İşlemler Nakit Teminatları	0.01
-```
-## recent_prices
-```tsv
-date	price
-2026-12-14	1.447
-2026-12-11	1.4689
-2026-12-10	1.4662
-2026-12-09	1.4712
-2026-12-08	1.4698
-2026-12-07	1.4238
-2026-12-04	1.4377
-```
+> Not: Portfolio allocation unavailable: Server disconnected without sending a response.
