@@ -1,6 +1,6 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-19 00:53 Istanbul
+updated: 2026-12-19 02:50 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
@@ -17,7 +17,6 @@ date	time	code	type	summary	source	url
 2026-12-16	17:47	TSKB	Sermaye	TSKB'den 2031 hamlesi: Kayıtlı sermaye tavanı için SPK başvurusu	YatırımX	https://news.google.com/rss/articles/CBMiswFBVV95cUxNWG55aFNwTFRua0pXMXo2dEdmOTZhSUMyYUV5bGYtN3I5ZGRCZ0ZrQjM1SGRkWWF0Mm5CdTJNbVVTUWhmSGFtQmc0ai1DbE43dVRISndyRWxVYXNOakk3a09ud2M3ZDAzalFDdVBJRjB3Qi1IeVk4MXEzY1I1LTU5cDRJNDhQcGtHdUx6eGVxdTZZb1M5QmZaMHpBYjB2TFB3LVhWZ2p2V1loaXd6bVZacllObw?oc=5
 2026-12-16	11:00	SAHOL	Diğer	BofA, Sabancı Holding (SAHOL) hisselerinde %3 sınırının altında	YatırımX	https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnFSMzRhNVRIcGhJS0NZVnAzMzdFZmtHTjBXclhxa1VUUlRwS01mYld1UjRDUzF4MGdfX2t2aUl3SFl3ZEhvLXdQaWJFQmxQcXN2ekFDV0xzblV2N19NT3RqdFU3RGQybUZudXJ1ZU1hcUc1cmRxUnAzZG1FUmVNMlFFVnNURmNsY200b1FHN09mTVlBbVRlMGZOVzMyU184TFZ3VC05SnJWVGlLTnJF?oc=5
 2026-12-16	09:37	BIMAS	Temettü	BIMAS Ve NTHOL Temettü Ödemeleri Sonrası Fiyat Düzeltmesi	Finans Hattı	https://news.google.com/rss/articles/CBMihAFBVV95cUxOdTFKaU9jSzZkSjJya2JLTG1QUjVEbzZMRkhHd0YyMUoxMlNOaURHUmtFRlhBUWxqOWM4dVFYTENVWndCMTNKanpHUFY5eUFFOFQ3TXQwSUhRN3QwazFDR3ZmNDNhVVd1azI1TFYtaGlkLWtRNnZoZU9sQU9JZ0stSXdtcG4?oc=5
-2026-12-16	09:23	THYAO	Diğer	BofA Türk Hava Yolları (THYAO) Hisselerinde Payını Artırdı	Finans Hattı	https://news.google.com/rss/articles/CBMibEFVX3lxTE9wQTQ2UkJyUTFvbHc4NHp4QXVqREs1YXU0eFF6c1hySFZrUjA3SS1yZGdiNTN6aTNIRWdTM0lETXFQTjB4S21nWDkxNzhQV3lrVDkxbDk2SGZjMDN5MU1ZQjdIT29KMzlWTXZDRg?oc=5
 2026-12-16	05:01	ALTNY	Pay işlemi	Altınay Savunma: Pay Alım Satım Bildirimi	ssbulten.com.tr	https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OcU05ME5CTUV1UUJ3OWJwMXZZeUVQQ2VlTlJWZU9hNDZ6LVhpTFYtVEM2ay16R1ZjMFowUFJnN2p1UkhwMnBvVlNTbklPU3p4Q01TSTZYUE5Cdw?oc=5
 2026-12-16	03:15	EKGYO	Yeni iş	Emlak Konut, Edremit Eminpaşa ihale ilanını KAP’a bildirdi..	EmlakDream	https://news.google.com/rss/articles/CBMijAFBVV95cUxQbkljeXRZWDIwMHVuaUREcXNuYXZxYzhHLXN1SEFoUElYaXYyZFBnUElmaTBrRExERnRsS2JOaXRGOExPY1pTV0dmNnRkNTcwemlRMnhSX0VWbjl0LWtrQ1lXRUp4aUhVeWdBSW1KQTdfZnJnSGJnUWNvTjd2VkVxbDl0X1MzYmx2TmdpYw?oc=5
 2026-12-16	00:04	SISE	Diğer	TURK SISE CAM - KAP Haberleri - 2026-12-15 tarihli	Bloomberght	https://news.google.com/rss/articles/CBMie0FVX3lxTE9IQVZRTFBZSXA4bFFGWEFGTWRrbFVGcy1xQ3RyTThpU25JLVV6SWlPM2VHMDlIVGRWa1Flcm1GbjljaVBPbzdZMk53SDZiRDN1Y3Z3T3F2dzZkTVVqb2RoS2JlbDd0U0dSQ1Y4VWE3c0JFa3FQZ2FRYzF3QQ?oc=5
@@ -29,6 +28,7 @@ date	time	code	type	summary	source	url
 2026-12-15	15:00	THYAO	Diğer	SPK İşlem Yasağı: THYAO Ve Diğer Hisseler İçin KAP Duyurusu	Finans Hattı	https://news.google.com/rss/articles/CBMigwFBVV95cUxNeVpBZFoxc3dyWk5uRXcxMWdVTDlUY28taEtRQlY4THFlZDNtMHh3RWF2OFJGVXZJRWExZEgwTktwRll0QVhJMWFraHVTR0lObmYxRjBOZ0ZaUFEtTWtVQUpRejQ0dmNRQWZRY0hZWldhN3pyN3NObE51ZnRUYlpkTzY5VQ?oc=5
 2026-12-15	09:40	DOHOL	Diğer	Doğan Holding (DOHOL) Ayrılma Hakkı Fiyatını Açıkladı	Finans Hattı	https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ1NwbUh2Njk3dl82Nnh6cl96WnN0TkozOTVVa0pJRnFoOUpDNGR5djFPcTc2NjZ0TXVpalBna3RpcGRTVDJNa19Yd2wxVktZaUh2LUx5WUxaSkJvZHl5emFtejRZZGNuS3hpOFppbmRCbTgtVnA0bDZqWUNHMDlHMWw5Rk5hZw?oc=5
 2026-12-14	20:37	DOHOL	Satış	Doğan Holding (DOHOL) Sigorta Satışını Duyurdu	Finans Hattı	https://news.google.com/rss/articles/CBMikwFBVV95cUxQajhFQW1RSHdTS3FKTkM1SUQwU1RZSGItbXlVbU1mdDBsV242RndUT1BZdHFkVzZ3ZVlNeXJ0anFoeGdVMHRyN3ZNNXVNS1ozSU9IcE9GWG5TcFBxcF8wRU5BNzhnSW1sUU1JOEwyU1VyX1ZzU2hBTVhMNTBCUGFZTlgzRDJuZGV3T3ZScG8xRnFlVzA?oc=5
+2026-12-14	19:23	GARAN	Geri alım	GARAN: Garanti Bankası Geri Alım Açıklaması | 1.77 Milyon TL	Finans Hattı	https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1B6Y3VZWWtXU25hVHIxNlZUaGhiVndlWVJ5WjkyM2xNeFUwMUFtMnR1LXN5blZCbndiUDN4VHJPWlhGUTRieVhlQlktdG5wQUk1MGFRUHJTWkVuTldCTWlUZmRyYVlNbWljY0VibzNWZ2hFOV9sby1MVDkzczE2N0dhS3NQRUU?oc=5
 2026-12-14	15:56	EKGYO	Yeni iş	Bodrum Turgutreis Arsa İhalesi İçin Tarih Açıklandı! Emlak Konut’tan KAP Bildirimi	Taşınmaz Haber	https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTXgwZWhuUHRsZmhSV2pQVzhvOTJUQTh3RjFyQTFGQzhjanZQUTdacjZjS2dLVHhYYkpZbmdQUnpGN3JwZkoyRzJuenFDNEdTTVR3cWhpQ0dyMFh0LXVVWGpMbUN3cTFHLVVFYVZTRjJtcXFUSmd3ZXFqVm5kZXdqNUExRGJGUERNQ1EtMGRlcUxOYUE4VEZHNWE4djJYWjA2R25nXzI0Q0Q2YWs?oc=5
 2026-12-14	08:53	ENKAI	Diğer	Enka İnşaat (ENKAI) Hisse Alım Haberi: Mehmet Sinan Tara'dan Açıklama	Finans Hattı	https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjF0U082NEtaWHRiZEpZc1ZhNTlmbGF2djZjV3RsU0stMzcwdmg3VjhqQ1NoSEhSRWpVeTRIT09iUkpWbFRrcDJEVUhTVDNUSkJCQlVIdmhfTnBxR1hfUmlRdWp5T2JNR0FPUjZBalBmSmZzMXdoTlozRjcxb0dsRTBqWG9rbmtRdHFYejhBSS01UQ?oc=5
 ```
