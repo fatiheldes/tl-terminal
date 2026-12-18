@@ -1,11 +1,17 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-17T23:48:12.925370
+timestamp: 2026-12-18T12:34:19.869007
 source: borsapy
 successful_count: 1
 failed_count: 0
 index: XU100
 preset: big_losers
 timeframe: 1d
-total_count: 0
+## stocks
+```tsv
+symbol	name	close	change	volume	additional_indicators
+CVKMD	CVKMD	10.09	-3.63	14461895	{}
+VESTL	VESTL	11.62	-3.17	2866360	{}
+```
+total_count: 2

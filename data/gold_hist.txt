@@ -1,7 +1,7 @@
 ## metadata
 market: fx
 symbols: gram-altin
-timestamp: 2026-12-17T23:47:46.160098
+timestamp: 2026-12-18T12:32:58.207355
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -10,7 +10,6 @@ period: 3mo
 ## data
 ```tsv
 date	open	high	low	close
-2026-09-18	6794.41	6901.227	6793.313	6871.651
 2026-09-19	6870.585	6873.908	6862.885	6865.886
 2026-09-21	6865.9	6876.543	6783.14	6812.904
 2026-09-22	6813.202	6868.615	6736.483	6837.282
@@ -89,4 +88,4 @@ date	open	high	low	close
 2026-12-16	6102.44	6116.518	5957.868	6015.368
 2026-12-17	6015.433	6134.996	6015.075	6119.813
 ```
-data_points: 78
+data_points: 77
