@@ -1,6 +1,6 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-18 19:28 Istanbul
+updated: 2026-12-18 21:03 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
@@ -19,9 +19,10 @@ date	time	code	type	summary	source	url
 2026-12-16	09:23	THYAO	Diğer	BofA Türk Hava Yolları (THYAO) Hisselerinde Payını Artırdı	Finans Hattı	https://news.google.com/rss/articles/CBMibEFVX3lxTE9wQTQ2UkJyUTFvbHc4NHp4QXVqREs1YXU0eFF6c1hySFZrUjA3SS1yZGdiNTN6aTNIRWdTM0lETXFQTjB4S21nWDkxNzhQV3lrVDkxbDk2SGZjMDN5MU1ZQjdIT29KMzlWTXZDRg?oc=5
 2026-12-16	03:15	EKGYO	Yeni iş	Emlak Konut, Edremit Eminpaşa ihale ilanını KAP’a bildirdi..	EmlakDream	https://news.google.com/rss/articles/CBMijAFBVV95cUxQbkljeXRZWDIwMHVuaUREcXNuYXZxYzhHLXN1SEFoUElYaXYyZFBnUElmaTBrRExERnRsS2JOaXRGOExPY1pTV0dmNnRkNTcwemlRMnhSX0VWbjl0LWtrQ1lXRUp4aUhVeWdBSW1KQTdfZnJnSGJnUWNvTjd2VkVxbDl0X1MzYmx2TmdpYw?oc=5
 2026-12-16	00:04	SISE	Diğer	TURK SISE CAM - KAP Haberleri - 2026-12-15 tarihli	Bloomberght	https://news.google.com/rss/articles/CBMie0FVX3lxTE9IQVZRTFBZSXA4bFFGWEFGTWRrbFVGcy1xQ3RyTThpU25JLVV6SWlPM2VHMDlIVGRWa1Flcm1GbjljaVBPbzdZMk53SDZiRDN1Y3Z3T3F2dzZkTVVqb2RoS2JlbDd0U0dSQ1Y4VWE3c0JFa3FQZ2FRYzF3QQ?oc=5
+2026-12-15	23:08	ASELS	Diğer	Özel Emirle İşlem Gören Hisseler: ASELS, THYAO, KCHOL Detayları	Finans Hattı	https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFB2eHFIc2NZSkdMenRBQktZSUpiN0RxMWdMdG45aHBfMXdFckgyZ2cxQjhoYTBYLXhMMS1ES1Y0LS1teUZRaHNGQ2JNLXZ6NGVaLV9fcWtXNGhrSEpfQk82QXpBTXR0M1o0Q0FIbXdmcTE5WU55RksyNmZpWGlnd0ZnNkZkQzN3N2s5SQ?oc=5
 2026-12-15	21:29	SISE	Diğer	Şişecam’dan (SISE) yeni şirket hamlesi ve kısmi bölünme duyurusu	Rota Borsa	https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3pKdkdTRmpTZm9nZ1RyN29HUkctRWNtYmx1ZlZQNDF6d2RMNnJOVnljLS1ncTIzVzBQblZZQ1Yxa3dBSnp6QTE3MWZnMTBDRzYwS1RxdTgtRktzdVkwQU43WTV5enNwaXlrVlV5NV9QZ2Y1RGhsZWN1OUZtT0RHS0FXcEd0SkRNbS1hVw?oc=5
+2026-12-15	18:23	MAVI	Geri alım	Mavi Giyim (MAVI) Geri Alım Açıklaması: 400 Bin Lot İşlem	Finans Hattı	https://news.google.com/rss/articles/CBMiigFBVV95cUxQRUw0UTFwTmFIWFhBWDV4UEt1VkFCVDJaS0tmWVJiZ3RwRGl0a2dRUXlYX0tOODc3VTFlZVowVTBHTHc3WTUxSEg0d1Y0MklySWpidXdneV9xbVVWTHhNUUwxcXVxMEVEbngtcjVLUTV0ejI3NU5MTWlqc0NVTzFZN1VaaDhPVXVHMmc?oc=5
 2026-12-15	18:23	TUKAS	Geri alım	Tukaş Gıda'dan (TUKAS) 3 Milyon TL'lik Geri Alım Açıklaması	Finans Hattı	https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejA5ZDlPcVdBRDJ4YW1zRlgyYkZmaUJ1d2daTXUwOFFRMU1hamZad3ZIRWNkUmZTbi1sNC1EMVN6dHlkVnNha1NlSF9HcDNwVEN4WU83bnZnajVtb2N6TEpmeGg5NHBLMWlXMEY2S2Z3YlBfZzhpTHhuU3pXZUw2M2pXVHN3M0JG?oc=5
-2026-12-15	18:11	TUKAS	Geri alım	Tukaş 3 milyon adet payı daha geri aldı (TUKAS)	Borsatek	https://news.google.com/rss/articles/CBMibEFVX3lxTE9EUmswWGhyUkl1ZWNXSWI4a1lXMU1sNkFBUHFtdnJKWkc0UGRLcUhjQVAyRGFQUzZ0c2VLelBOOTlpWnozWTRwWktFWnRobmFzdmo5YkV5NXdPcVJaY2M0WGpHa3lmZDV1WTAzVA?oc=5
 2026-12-15	16:37	EKGYO	Yeni iş	Emlak Konut Van Edremit Eminpaşa ihalesine 23 Aralık'ta çıkıyor (EKGYO)	Borsatek	https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZM3hqZHBoV3BqMzAxSTZUR2xxck1RQzNlVS0yNndSQS0wejM2engxbUgyc1YzYTVORkhTeVhVdkx1XzRlUUJCek9ib2lTWTdGcXpfYTF0anFBeHlWRkh2bXlmbEh6OHh1TWZ5dQ?oc=5
 2026-12-15	15:00	THYAO	Diğer	SPK İşlem Yasağı: THYAO Ve Diğer Hisseler İçin KAP Duyurusu	Finans Hattı	https://news.google.com/rss/articles/CBMigwFBVV95cUxNeVpBZFoxc3dyWk5uRXcxMWdVTDlUY28taEtRQlY4THFlZDNtMHh3RWF2OFJGVXZJRWExZEgwTktwRll0QVhJMWFraHVTR0lObmYxRjBOZ0ZaUFEtTWtVQUpRejQ0dmNRQWZRY0hZWldhN3pyN3NObE51ZnRUYlpkTzY5VQ?oc=5
 2026-12-15	09:40	DOHOL	Diğer	Doğan Holding (DOHOL) Ayrılma Hakkı Fiyatını Açıkladı	Finans Hattı	https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ1NwbUh2Njk3dl82Nnh6cl96WnN0TkozOTVVa0pJRnFoOUpDNGR5djFPcTc2NjZ0TXVpalBna3RpcGRTVDJNa19Yd2wxVktZaUh2LUx5WUxaSkJvZHl5emFtejRZZGNuS3hpOFppbmRCbTgtVnA0bDZqWUNHMDlHMWw5Rk5hZw?oc=5

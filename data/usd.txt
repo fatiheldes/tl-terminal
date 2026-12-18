@@ -1,7 +1,7 @@
 ## metadata
 market: fx
 symbols: USD
-timestamp: 2026-12-18T16:44:41.698223
+timestamp: 2026-12-18T18:06:16.637534
 source: borsapy
 successful_count: 1
 failed_count: 0
