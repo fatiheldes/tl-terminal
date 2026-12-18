@@ -1,9 +1,11 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-18 17:17 Istanbul
+updated: 2026-12-18 19:28 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
+2026-12-18	19:08	GARAN	Geri alım	GARAN: Garanti Bankası'ndan 170 Milyon TL'lik Geri Alım Açıklaması	Finans Hattı	https://news.google.com/rss/articles/CBMijAFBVV95cUxNdXlPVndzUlFzVFVpVHE4V1NxSkJaZ3BvTEN0dFVyTUZ1VlVxYnBPM2N3T1hfZ2ozZXU5YzJfbmpkc3BQOGVzTXhvZk5aVFB1OW5VODdYVl9wZWZBOGoxZWJUUlJYbU1GbS15QmV0aC00eloxeUpFcEU0cEg4S3F0S1NOQUNXWmFqT3k5MA?oc=5
+2026-12-18	18:16	TUKAS	Geri alım	Tukaş, geri alım programı kapsamında 3,9 milyon pay aldı (TUKAS)	Borsatek	https://news.google.com/rss/articles/CBMickFVX3lxTE5RdmdCdC1va3d0aGRmWFBnTUFzdE1fcEM2SDNOeENCSmxnS0N1VEhYYjE3YlhxSlBpN09WWnlRMkpiSlgwcjNzODM3bTFFU0ZJdFFkV2o3ZUlaWk12cWVmT1J3TVJfR0RrSC05dFFHT0NQUQ?oc=5
 2026-12-18	09:07	SAHOL	Diğer	BofA, SAHOL Hisselerindeki Payını %2.98’e İndirdi	Finans Hattı	https://news.google.com/rss/articles/CBMie0FVX3lxTE5zYVFXNFNrLU9uVGV3MlZuMnF4WFRzeDJDY19QTzhYUXJGSzh0cVdlNk0yU3o5WEg2WmxuWnMzODV2NDV0aXc2d2MwS2dyZUVHVG9LTzQxUHVzcjRWc1lIUW0zc3VHMlBQR3ByMF9KdDY3NHljdHI3UE5QWQ?oc=5
 2026-12-17	20:29	CWENE	Özel durum	***CWENE*** CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş. (Özel Durum Açıklaması (Genel))	Bigpara	https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2tCcVBrdlZxZUlYNFNIYW82LVpjaDZDV0lFTnRNR0JRRmFhbWw5Z3Mya2QxcDV6N3Nyb0NJYU5LbmcwcXNGdjAyVDJDQS15N0l4WXY5RS11ODhka0dGYjduTGFlTmZacUY3OF9DNGNETzN1WVQxcktDT21DeWk4ck9TR1Q1NVhhWWZGYXU5UFgyeEIzQTJfWmw0X1c0OWUxU0Z3ZVZaMkY4Tmdwa2c?oc=5
 2026-12-17	18:24	TUKAS	Geri alım	Tukaş 3,5 milyon adet payını daha geri aldı (TUKAS)	Borsatek	https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xMlo3eUM5ZFJqWkFCZkRPSEY3alRIQWIyZEdub2tvckdldXhmQnl0MmEtSmtIR0ptd0pEVDVuYmZVdm9GVmtyY1poRTRQLWVlY1lhQ09KNS0tYk8yVEhISjd4ZDFERFk?oc=5
@@ -25,7 +27,6 @@ date	time	code	type	summary	source	url
 2026-12-15	09:40	DOHOL	Diğer	Doğan Holding (DOHOL) Ayrılma Hakkı Fiyatını Açıkladı	Finans Hattı	https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ1NwbUh2Njk3dl82Nnh6cl96WnN0TkozOTVVa0pJRnFoOUpDNGR5djFPcTc2NjZ0TXVpalBna3RpcGRTVDJNa19Yd2wxVktZaUh2LUx5WUxaSkJvZHl5emFtejRZZGNuS3hpOFppbmRCbTgtVnA0bDZqWUNHMDlHMWw5Rk5hZw?oc=5
 2026-12-14	20:37	DOHOL	Satış	Doğan Holding (DOHOL) Sigorta Satışını Duyurdu	Finans Hattı	https://news.google.com/rss/articles/CBMikwFBVV95cUxQajhFQW1RSHdTS3FKTkM1SUQwU1RZSGItbXlVbU1mdDBsV242RndUT1BZdHFkVzZ3ZVlNeXJ0anFoeGdVMHRyN3ZNNXVNS1ozSU9IcE9GWG5TcFBxcF8wRU5BNzhnSW1sUU1JOEwyU1VyX1ZzU2hBTVhMNTBCUGFZTlgzRDJuZGV3T3ZScG8xRnFlVzA?oc=5
 2026-12-14	19:23	GARAN	Geri alım	GARAN: Garanti Bankası Geri Alım Açıklaması | 1.77 Milyon TL	Finans Hattı	https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1B6Y3VZWWtXU25hVHIxNlZUaGhiVndlWVJ5WjkyM2xNeFUwMUFtMnR1LXN5blZCbndiUDN4VHJPWlhGUTRieVhlQlktdG5wQUk1MGFRUHJTWkVuTldCTWlUZmRyYVlNbWljY0VibzNWZ2hFOV9sby1MVDkzczE2N0dhS3NQRUU?oc=5
-2026-12-14	18:13	TUKAS	Geri alım	Tukaş 2,17 milyon pay daha geri aldı (TUKAS)	Borsatek	https://news.google.com/rss/articles/CBMibkFVX3lxTE9ibkZCUFRIV1ZmQ3BxQVNSTjlsTlRhR0V6LUwtOTRTZHVsRmVOM25aRzg3dWwtbnZqejdqQjdlX1AxSkZHNmFPWEZWVEpuY3p3U05Hempydm9oTTUyUUJ1emZYUGxpWnM4R3lJRi1R?oc=5
 2026-12-14	15:56	EKGYO	Yeni iş	Bodrum Turgutreis Arsa İhalesi İçin Tarih Açıklandı! Emlak Konut’tan KAP Bildirimi	Taşınmaz Haber	https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTXgwZWhuUHRsZmhSV2pQVzhvOTJUQTh3RjFyQTFGQzhjanZQUTdacjZjS2dLVHhYYkpZbmdQUnpGN3JwZkoyRzJuenFDNEdTTVR3cWhpQ0dyMFh0LXVVWGpMbUN3cTFHLVVFYVZTRjJtcXFUSmd3ZXFqVm5kZXdqNUExRGJGUERNQ1EtMGRlcUxOYUE4VEZHNWE4djJYWjA2R25nXzI0Q0Q2YWs?oc=5
 2026-12-14	08:53	ENKAI	Diğer	Enka İnşaat (ENKAI) Hisse Alım Haberi: Mehmet Sinan Tara'dan Açıklama	Finans Hattı	https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjF0U082NEtaWHRiZEpZc1ZhNTlmbGF2djZjV3RsU0stMzcwdmg3VjhqQ1NoSEhSRWpVeTRIT09iUkpWbFRrcDJEVUhTVDNUSkJCQlVIdmhfTnBxR1hfUmlRdWp5T2JNR0FPUjZBalBmSmZzMXdoTlozRjcxb0dsRTBqWG9rbmtRdHFYejhBSS01UQ?oc=5
 ```
