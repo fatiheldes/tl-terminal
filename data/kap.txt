@@ -1,10 +1,9 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-22 01:30 Istanbul
+updated: 2026-12-22 02:46 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
-2026-12-21	19:17	TTKOM	Geri alım	Türk Telekom (TTKOM) kendi Eurobond'unu geri aldı	Borsatek	https://news.google.com/rss/articles/CBMiakFVX3lxTE5lZ3NrOFVtZW5ySFpMMmZiYS1YUTFaLUxaWU5XVlJGNGNLblNybjV0R3gwRFp3NGNtYkNyRHk4QjU1UnQ3eTIwck9WOElleV9hMlhNbjAyMk9Pb3VWN0dXclo1czJFS3hUVEE?oc=5
 2026-12-21	18:52	MAVI	Geri alım	Mavi Giyim 21 Aralık’ta 400 bin TL nominal değerli B grubu payı geri aldı	Borsatek	https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HN0RrN1o0Uno3M0lVem1QM3p5WC10blZaREpLaFgtVFMzMWJTS1NESnJFZTdTNEx3cHVUN0VlN2oyOF93eTdWZjlqNHBfajdZVTI5dFVYbVRIMzM4THphS3Y3c3g?oc=5
 2026-12-21	18:14	TUKAS	Geri alım	Tukaş Gıda'nın (TUKAS) geri aldığı pay sayısı 325 milyon adede ulaştı	Borsatek	https://news.google.com/rss/articles/CBMibEFVX3lxTFB4a0J3UXlscWNMQzhEUGIwLVRqWTBaZHlPdTBranFEUzFEWm83WEhJRjRJX1BSeHM2UVNEQk82SGpCaFBDWWVtX1VPV3pHQU11bExqUVpLOHNBT2J5ZEdQb0Ezd3kxa0E4NUJtOA?oc=5
 2026-12-21	17:31	CWENE	Yeni iş	CW Enerji (CWENE) bağlı ortaklığından 1,53 milyar TL'lik satış sözleşmesi	Borsatek	https://news.google.com/rss/articles/CBMicEFVX3lxTE9QVDBDeGxoell1WG0wS2pOVUY3T2JMMFRwcWJ5RG0xRUlMMVRHdW5udDRhRUtHaXFXd0lwWnBzT21weEM0MzNVREw3bno3dWlsbjNVNUNLaEJTYWFsU3RFZzQxb1lad3RBUGxsWGxCblE?oc=5
