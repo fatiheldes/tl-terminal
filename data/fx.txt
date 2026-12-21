@@ -1,7 +1,7 @@
 ## metadata
 market: fx
 symbols: USD, EUR, GBP, CHF, JPY, gram-altin, BRENT
-timestamp: 2026-12-18T23:50:42.210731
+timestamp: 2026-12-21T14:56:22.765340
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -10,9 +10,10 @@ failed_count: 0
 symbol	name	last	as_of
 USD	USD	51.4241	2026-12-18
 EUR	EUR	54.8823	2026-12-18
-GBP	GBP	65.6894	2026-12-18
-CHF	CHF	59.3283	2026-12-18
-JPY	JPY	31.8591	2026-12-18
-gram-altin	gram-altin	6041.118	2026-12-18
+GBP	GBP	65.7812	2026-12-19
+CHF	CHF	59.2703	2026-12-19
+JPY	JPY	31.8385	2026-12-19
+gram-altin	gram-altin	6029.718	2026-12-19
 BRENT	BRENT	90.42	2026-12-18
 ```
+> Not: These are the last published closes, not live quotes, and they are stale: USD (2026-12-18, 3 days old), EUR (2026-12-18, 3 days old), GBP (2026-12-19, 2 days old), CHF (2026-12-19, 2 days old), JPY (2026-12-19, 2 days old), gram-altin (2026-12-19, 2 days old), BRENT (2026-12-18, 3 days old). Do not treat them as the price right now.
