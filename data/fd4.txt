@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: TCD
-timestamp: 2026-12-17T13:57:47.242008
+timestamp: 2026-12-21T16:35:19.288999
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -10,25 +10,52 @@ code: TCD
 name: TACİRLER PORTFÖY DEĞIŞKEN FON
 category: Değişken Fon
 company: 
-price: 40.8671
-total_assets: 1053371640.06
-investor_count: 9756
-daily_return: -1.5376
-weekly_return: -1.07
-return_1m: -8.6945
-return_3m: -11.4301
-return_6m: -16.7111
-return_ytd: 9.9415
-return_1y: 9.2992
-return_3y: 61.2457
-return_5y: 496.979
-category_rank: 110
+price: 41.789
+total_assets: 1073532894.79
+investor_count: 9740
+daily_return: 0.8033
+weekly_return: 1.58
+return_1m: -0.863
+return_3m: -12.1514
+return_6m: -15.7011
+return_ytd: 12.4218
+return_1y: 11.7833
+return_3y: 69.2034
+return_5y: 569.9977
+category_rank: 107
 category_fund_count: 190
-market_share: 1.29
+market_share: 1.3
 isin: TRMTCDWWWWW8
 kap_link: https://www.kap.org.tr/tr/fon-bilgileri/genel/tcd-tacirler-portfoy-degisken-fon
 order_cutoff_time: 17:30
 order_open_time: 09:00
 buy_valor_days: 1
 sell_valor_days: 2
-> Not: Portfolio allocation unavailable: Server disconnected without sending a response.
+## portfolio
+date: 2026-12-21
+### allocation
+```tsv
+code	label	weight
+hs	Hisse Senedi	67.87
+tr	Ters-Repo	17.97
+yyf	Yatırım Fonları Katılma Payları	5.5
+yhs	Yabancı Hisse Senedi	3.54
+byf	Borsa Yatırım Fonları Katılma Payları	1.64
+vint	Vadeli İşlemler Nakit Teminatları	1.56
+osdb	Özel Sektör Dış Borçlanma Araçları	0.98
+ybyf	Yabancı Borsa Yatırım Fonları	0.89
+tpp	Takasbank Para Piyasası	0.02
+vmtl	Mevduat (TL)	0.02
+dt	Devlet Tahvili	0.01
+```
+## recent_prices
+```tsv
+date	price
+2026-12-21	41.789
+2026-12-18	41.456
+2026-12-17	40.8671
+2026-12-16	41.5052
+2026-12-15	41.5419
+2026-12-14	41.141
+2026-12-11	41.3576
+```
