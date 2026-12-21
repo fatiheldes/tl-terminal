@@ -1,14 +1,14 @@
 ## metadata
 market: bist
 symbols: XBANK, XUSIN, XHOLD, XELKT, XGMYO, XULAS, XKMYA, XMANA, XUTEK, XGIDA
-timestamp: 2026-12-21T15:24:53.032694
+timestamp: 2026-12-21T22:34:46.166971
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	week_52_high	week_52_low
-XBANK	XBANK	bist	TRY	14292.35	1269304392	20940.2	12848.24
+XBANK	XBANK	bist	TRY	14292.35	1270000338	20940.2	12848.24
 XUSIN	XUSIN	bist	TRY	13022.73		20480.66	12605.23
 XHOLD	XHOLD	bist	TRY	8667.21		16246.42	8426.73
 XELKT	XELKT	bist	TRY	516.19		884.78	496.06

@@ -1,12 +1,14 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-21 22:55 Istanbul
+updated: 2026-12-22 01:30 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
 2026-12-21	19:17	TTKOM	Geri alım	Türk Telekom (TTKOM) kendi Eurobond'unu geri aldı	Borsatek	https://news.google.com/rss/articles/CBMiakFVX3lxTE5lZ3NrOFVtZW5ySFpMMmZiYS1YUTFaLUxaWU5XVlJGNGNLblNybjV0R3gwRFp3NGNtYkNyRHk4QjU1UnQ3eTIwck9WOElleV9hMlhNbjAyMk9Pb3VWN0dXclo1czJFS3hUVEE?oc=5
 2026-12-21	18:52	MAVI	Geri alım	Mavi Giyim 21 Aralık’ta 400 bin TL nominal değerli B grubu payı geri aldı	Borsatek	https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HN0RrN1o0Uno3M0lVem1QM3p5WC10blZaREpLaFgtVFMzMWJTS1NESnJFZTdTNEx3cHVUN0VlN2oyOF93eTdWZjlqNHBfajdZVTI5dFVYbVRIMzM4THphS3Y3c3g?oc=5
 2026-12-21	18:14	TUKAS	Geri alım	Tukaş Gıda'nın (TUKAS) geri aldığı pay sayısı 325 milyon adede ulaştı	Borsatek	https://news.google.com/rss/articles/CBMibEFVX3lxTFB4a0J3UXlscWNMQzhEUGIwLVRqWTBaZHlPdTBranFEUzFEWm83WEhJRjRJX1BSeHM2UVNEQk82SGpCaFBDWWVtX1VPV3pHQU11bExqUVpLOHNBT2J5ZEdQb0Ezd3kxa0E4NUJtOA?oc=5
+2026-12-21	17:31	CWENE	Yeni iş	CW Enerji (CWENE) bağlı ortaklığından 1,53 milyar TL'lik satış sözleşmesi	Borsatek	https://news.google.com/rss/articles/CBMicEFVX3lxTE9QVDBDeGxoell1WG0wS2pOVUY3T2JMMFRwcWJ5RG0xRUlMMVRHdW5udDRhRUtHaXFXd0lwWnBzT21weEM0MzNVREw3bno3dWlsbjNVNUNLaEJTYWFsU3RFZzQxb1lad3RBUGxsWGxCblE?oc=5
+2026-12-21	17:04	CANTE	Yönetim	Çan2 Termik (CANTE) yönetim kurulunda iki bağımsız üye değişikliği yapıldı	Borsatek	https://news.google.com/rss/articles/CBMickFVX3lxTE5SWnBwZWpLZWthWXp6eGJFaW9xLVJiMVlMZGFhb21zd1ZreTZEV0NTLTFlYWhtNHpDRGt4dF9abXB1S0tYLUR1d2FDWEtEd0RYS1V1dTA5cVVrOUgwSlNzQ3A3c0lqTjBrZk5XN0huWXRhQQ?oc=5
 2026-12-21	16:55	ODAS	Yönetim	Odaş Elektrik (ODAS) yönetim kurulunda iki bağımsız üye değişti	Borsatek	https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZTHRGLUx3T25pUFJ1cUNNLW9XNEVBSkRESEpmQ2dWS1dTTHk2YVU3MEhBaUhvUEloSDdGT2RyVTIyWmtpeWlZT2VyQUtLMFFITV9PUHF6SFg4VjlWMllSOFdiWjRVNVVWRkFleHJVQi1yMzA2LXo0?oc=5
 2026-12-21	16:22	EKGYO	Yeni iş	Emlak Konut GYO (EKGYO) Bodrum Turgutreis ihalesinin ilk oturumunu tamamladı	Borsatek	https://news.google.com/rss/articles/CBMieEFVX3lxTE1GZFlDdFowMWVsNmI3UW9HZVZuTzFadWdjZnl3bENKQUV0N0U2Y3NMVktERkVabmt1R3plb3BSeW9lYTBScWVPODcwdy1NaW1ERjJLcGdOWGhJYUZaS19vb1FsUlFHNVZBdkh2QzBoVmY1RXlFNFlrRg?oc=5
 2026-12-21	14:00	AKSA	Özel durum	Aksa Enerji 'Özel Durum Açıklaması yaptı' Depolamalı RES	Enerji Ekonomisi	https://news.google.com/rss/articles/CBMilwFBVV95cUxObUo5aVR2NmplVERtdVNDU08yVDdBeC1JQUtaLVJ1TDdEb20xUzF4OFlxWG12YWUtNTRhRzBPT2E1amJremJnanU3RHJtUUFiNXlRR19XNDFCYjJUTktQX3dOSHBNMVhUWW9mRVJ6UVB1ZlFYdVBWbXNfaTl3WTZvcXFXalFZb3otdDQzanRJX2I1TFFya1hj?oc=5
