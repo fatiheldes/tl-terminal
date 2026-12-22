@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^IRX, ^FVX, ^TNX, ^TYX, TLT, IEF, SHY, EMB, EMLC, HYG
-timestamp: 2026-12-22T17:48:06.035818
+timestamp: 2026-12-22T20:22:31.094920
 source: yfinance
 successful_count: 10
 failed_count: 0
@@ -9,13 +9,13 @@ failed_count: 0
 ```tsv
 symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume	pb_ratio	dividend_yield	pe_ratio
 ^IRX	13 WEEK TREASURY BILL	us	USD	4.33	0	4.307	3.507	0			
-^FVX	Treasury Yield 5 Years	us	USD	4.847	0	5.153	3.507	0			
-^TNX	CBOE Interest Rate 10 Year T Note	us	USD	5.009	0	5.364	3.956	0			
-^TYX	Treasury Yield 30 Years	us	USD	5.406	0	5.732	4.627	0			
-TLT	iShares 20+ Year Treasury Bond ETF	us	USD	79.955	10828246	90.86	76.43	41864555	0.54	4.8	
-IEF	iShares 7-10 Year Treasury Bond ETF	us	USD	90.775	2374458	98.05	88.64	11875366	0.77	4.06	
-SHY	iShares 1-3 Year Treasury Bond ETF	us	USD	81.095	1424701	83.2	80.95	5048380	0.94	3.6	3686.14
-EMB	iShares J.P. Morgan USD Emerging Markets Bond ETF	us	USD	89.795	2204226	97.8	89.54	8018952		5.41	
-EMLC	VanEck J.P. Morgan EM Local Currency Bond ETF	us	USD	23.8461	1026785	26.63	23.75	2445477		6.13	
-HYG	iShares iBoxx $ High Yield Corporate Bond ETF	us	USD	76.06	11051825	81.24	75.84	50750404	0.86	6.12	10.46
+^FVX	Treasury Yield 5 Years	us	USD	4.853	0	5.153	3.507	0			
+^TNX	CBOE Interest Rate 10 Year T Note	us	USD	5.011	0	5.364	3.956	0			
+^TYX	Treasury Yield 30 Years	us	USD	5.41	0	5.732	4.627	0			
+TLT	iShares 20+ Year Treasury Bond ETF	us	USD	79.894	15831067	90.86	76.43	41864555	0.54	4.8	
+IEF	iShares 7-10 Year Treasury Bond ETF	us	USD	90.755	4329062	98.05	88.64	11875366	0.77	4.06	
+SHY	iShares 1-3 Year Treasury Bond ETF	us	USD	81.08	3471895	83.2	80.95	5048380	0.94	3.6	3685.45
+EMB	iShares J.P. Morgan USD Emerging Markets Bond ETF	us	USD	89.81	2882865	97.8	89.54	8018952		5.41	
+EMLC	VanEck J.P. Morgan EM Local Currency Bond ETF	us	USD	23.865	1603756	26.63	23.75	2445477		6.13	
+HYG	iShares iBoxx $ High Yield Corporate Bond ETF	us	USD	76.0955	16311707	81.24	75.84	50750404	0.87	6.12	10.46
 ```
