@@ -1,21 +1,11 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-21T23:46:45.233004
+timestamp: 2026-12-22T14:53:06.243315
 source: borsapy
 successful_count: 1
 failed_count: 0
 index: XU100
 preset: big_gainers
 timeframe: 1d
-## stocks
-```tsv
-symbol	name	close	change	volume	additional_indicators
-AKBNK	AKBNK	58.85	3.16	97434017	{}
-HALKB	HALKB	36.24	3.6	51266470	{}
-ENERY	ENERY	15.81	5.4	44414327	{}
-AHGAZ	AHGAZ	46.64	6.1	6875798	{}
-GLYHO	GLYHO	14.91	8.2	12017283	{}
-ALBRK	ALBRK	6.9	4.23	18140656	{}
-```
-total_count: 6
+total_count: 0
