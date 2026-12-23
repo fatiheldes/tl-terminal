@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ^IRX, ^FVX, ^TNX, ^TYX, TLT, IEF, SHY, EMB, EMLC, HYG
-timestamp: 2026-12-23T13:36:43.819869
+timestamp: 2026-12-23T15:19:10.347869
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume	pb_ratio	dividend_yield	pe_ratio
-^IRX	13 WEEK TREASURY BILL	us	USD	4.327	0	4.307	3.507	0			
-^FVX	Treasury Yield 5 Years	us	USD	4.864	0	5.153	3.507	0			
-^TNX	CBOE Interest Rate 10 Year T Note	us	USD	5.024	0	5.364	3.956	0			
-^TYX	Treasury Yield 30 Years	us	USD	5.418	0	5.732	4.627	0			
-TLT	iShares 20+ Year Treasury Bond ETF	us	USD	79.88	22130315	90.86	76.43	41678858	0.54	4.8	
-IEF	iShares 7-10 Year Treasury Bond ETF	us	USD	90.76	5958164	98.05	88.64	11832954	0.77	4.06	
-SHY	iShares 1-3 Year Treasury Bond ETF	us	USD	81.07	4888421	83.2	80.95	5039145	0.94	3.6	3685
-EMB	iShares J.P. Morgan USD Emerging Markets Bond ETF	us	USD	89.81	4289188	97.8	89.54	7989288		5.41	
-EMLC	VanEck J.P. Morgan EM Local Currency Bond ETF	us	USD	23.88	1770202	26.63	23.75	2452762		6.13	
-HYG	iShares iBoxx $ High Yield Corporate Bond ETF	us	USD	76.12	21717147	81.24	75.84	50456743	0.87	6.12	10.47
+^IRX	13 WEEK TREASURY BILL	us	USD	4.34	0	4.307	3.507	0			
+^FVX	Treasury Yield 5 Years	us	USD	4.88	0	5.153	3.507	0			
+^TNX	CBOE Interest Rate 10 Year T Note	us	USD	5.034	0	5.364	3.956	0			
+^TYX	Treasury Yield 30 Years	us	USD	5.425	0	5.732	4.627	0			
+TLT	iShares 20+ Year Treasury Bond ETF	us	USD	79.86	5580668	90.86	76.43	41678858	0.54	4.8	
+IEF	iShares 7-10 Year Treasury Bond ETF	us	USD	90.705	1212677	98.05	88.64	11832954	0.77	4.06	
+SHY	iShares 1-3 Year Treasury Bond ETF	us	USD	81.0697	498928	83.2	80.95	5039145	0.94	3.6	3684.99
+EMB	iShares J.P. Morgan USD Emerging Markets Bond ETF	us	USD	89.795	435752	97.8	89.54	7989288		5.41	
+EMLC	VanEck J.P. Morgan EM Local Currency Bond ETF	us	USD	23.855	123219	26.63	23.75	2452762		6.13	
+HYG	iShares iBoxx $ High Yield Corporate Bond ETF	us	USD	76.09	3165172	81.24	75.84	50456743	0.86	6.12	10.46
 ```
