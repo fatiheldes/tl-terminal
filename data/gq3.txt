@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: 2YY=F, ZT=F, ZN=F, ZB=F, TUR, CEW
-timestamp: 2026-12-23T17:58:41.815004
+timestamp: 2026-12-23T20:01:54.601188
 source: yfinance
 successful_count: 6
 failed_count: 0
@@ -9,9 +9,9 @@ failed_count: 0
 ```tsv
 symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume	pe_ratio	dividend_yield
 2YY=F	2YY=F	us	USD	4.82	0	4.885	3.376	22		
-ZT=F	ZT=F	us	USD	101.7461	275325	104.5391	101.5469	909860		
-ZN=F	ZN=F	us	USD	105.9219	726596	114.375	103.8906	2138242		
-ZB=F	ZB=F	us	USD	105.8125	204523	119.5938	101.1562	488169		
-TUR	iShares MSCI Turkey ETF	us	USD	27.49	20273	43.98	26.94	174425	8.89	2.85
-CEW	WisdomTree Emerging Currency Strategy Fund	us	USD	19.1726	290	20.56	17.8	5333		2.43
+ZT=F	ZT=F	us	USD	101.7227	314506	104.5391	101.5469	909860		
+ZN=F	ZN=F	us	USD	105.8906	815093	114.375	103.8906	2138242		
+ZB=F	ZB=F	us	USD	105.7188	235676	119.5938	101.1562	488169		
+TUR	iShares MSCI Turkey ETF	us	USD	27.5	30583	43.98	26.94	174425	8.89	2.85
+CEW	WisdomTree Emerging Currency Strategy Fund	us	USD	19.23	567	20.56	17.8	5333		2.43
 ```

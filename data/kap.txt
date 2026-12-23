@@ -1,12 +1,13 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-23 20:31 Istanbul
+updated: 2026-12-23 22:53 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
 2026-12-23	18:40	KCAER	Diğer	Kocaer Çelik'in (KCAER) Aliağa projesi ÇED onayını aldı	Borsatek	https://news.google.com/rss/articles/CBMibEFVX3lxTFBEZjhFRU05OV94ZkI5YkcxRUxud0lnTW50X2tmR3I4anFZbV9OUFludGVINi03S3FPUE9sTE56Vi1JeVVpSFZ6UHVPWnhST1N5X2FBLU1VN2ZnZ3NTSmNJdG1UVEtuMUVPd3NxZA?oc=5
 2026-12-23	09:17	CWENE	Diğer	CW Enerji (CWENE) yeni güneş hücresi tasarımı için patent aldı	YatırımX	https://news.google.com/rss/articles/CBMisAFBVV95cUxQenViaHVKY2FON0t3aU13U1NUUEJFemJ0SlYtSTktbFhndkM0VEt0TU1sY3hMUGU1RmREN1g3NXl4Yk1yUE1DQVdOOHVpU0RYNGdMZ0xjN0E2OEZhODAzQzhMZXpibS04SDcxYUp4OWJaSGtuSkI5OTk1dDlkQXhSaW9wNk5vSWpGYTA1RzNKNXV6cTVCZjdMeEZZX3huZW9zSzRvN1RVSXVsb3ZvV2VSNA?oc=5
 2026-12-23	09:10	AYGAZ	Temettü	Temettü Ödemeleriyle SDTTR, AYGAZ, FORTE Hisselerinde Fiyat Düzeltmesi	Finans Hattı	https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmdOTnZUSkpSazRGdHFwSFBPUTlrT3p3TmhzbGM1dUMtTjNkT2FHOUNOLWRhaTI5a2RUb3VBTjdoVVBGNzIyZUhhT21TRHQyY2xoTVRHckFXenFVR0RtX2pUSC1ZR2cxUU5OdlZ0N010dXhwQ20wSVlxM0Y0ZkVER0VVY2xmWlpPS1lRalFNbVduQ0Np?oc=5
+2026-12-23	09:04	CWENE	Diğer	CW Enerji'nin (CWENE) yüksek verimli güneş hücresi patenti tescil edildi	Borsatek	https://news.google.com/rss/articles/CBMiY0FVX3lxTE55TWtTSGZ3WnpRdGlSZ0VBRklUQ2g0YlJrQ1R2VWhwajB3UkJOR2xCYWxyWDQySkRwbXlnaW9lMTVNQW4yV0J6dmdkdkt1ckZBNXZ0aERqMmZpMmlDNW84anlQSQ?oc=5
 2026-12-23	08:24	HEKTS	Diğer	Hektaş (HEKTS) TURQUALITY kapsamında: 22 Aralık 2026 KAP	Sabır Gazetesi	https://news.google.com/rss/articles/CBMilAFBVV95cUxPQWtjak5LWnRCMER1NDlpRWZMNVhhdU9NVEdMUXkwTVFzVjdjWnhDcmVRWTFfRFVsZnNYbmdHbXZCQlpPZDBURXBTUVpRS0VUM1o1NVBQTi1PSzAtYVZVNVVyZ0pPc0dYVjFuQk1Sb2U2V05wTUJwT2NoZ3MwV1BOM05ySDFELVR4V1hhTUUwQ1ZCZEQ4?oc=5
 2026-12-22	22:41	FROTO	Diğer	Ford Otomotiv'e (FROTO) Rekabet Kurulu soruşturması açıldı	Borsatek	https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OLUhRd2lEZzZwOFhFWk9xRjliUkh6Z0RaRG9PcWNLc0FwY3l0QmRJZHZpa1ZmVE5NNHpwMUdnLTdlR0x3Uzkydkh2Y19qUVlHcGJTWmotd1dWay1lZ3J3cTJGZndBc29v?oc=5
 2026-12-22	22:17	ASTOR	Diğer	Borsa İstanbul Astor Enerji'nin Başvurusunu Reddetti: Hisse Taban Oldu	Memur 365	https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2RjV3kxRDRaU0lHSVNMS2xTQXd1TFhTUno0SmxCYTM4SXh4a2NfWkl0dGlzTzM5ODQxeGUzMEs3RFkyaTRLSjFtamlLRXloajhJal9XSXkzbUZHVFBnZ0w5ZkM5YWkzUURlUXZDT1BfRS1ORDRnUklXN0VXQ2phQ053eUFyc3pjOVE2OVlPVEJfYUQ5YlVQVDNsY3lHcHI2ajZRVUZQONIBrAFBVV95cUxNV3NldTJnbE1XTS1pRjlibTZFdDlFQmRRVUxzaFJrUzJaMC1TeHlUTHRKZE95NkJtNzlkbWNVWWJYVktZR1FzWmJyR1JHV0FJR1hUc0loV0dFbHFkOGxKbmFESVBSVVlVMEk3bmtuSzZzUVVTRFZjYy1nTDdTWTNmSUs0ckNlMTJLWmJWLXJZcnBLLTlqeWtReGhWR19pN2czbzhVVWxjNGY0d3Y0?oc=5
