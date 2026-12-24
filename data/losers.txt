@@ -1,22 +1,11 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-24T00:20:47.558400
+timestamp: 2026-12-24T13:46:35.187951
 source: borsapy
 successful_count: 1
 failed_count: 0
 index: XU100
 preset: big_losers
 timeframe: 1d
-## stocks
-```tsv
-symbol	name	close	change	volume	additional_indicators
-ASTOR	ASTOR	125.9	-4.19	123390119	{}
-OYAKC	OYAKC	16.41	-3.47	9208254	{}
-TKFEN	TKFEN	168.2	-3.56	2629943	{}
-CIMSA	CIMSA	38.38	-3.81	3647506	{}
-AKSA	AKSA	9.4	-3.09	14960775	{}
-PAHOL	PAHOL	0.6	-3.23	82866364	{}
-VESTL	VESTL	10.36	-5.82	8638468	{}
-```
-total_count: 7
+total_count: 0

@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ^IRX, ^FVX, ^TNX, ^TYX, TLT, IEF, SHY, EMB, EMLC, HYG
-timestamp: 2026-12-24T00:20:57.253235
+timestamp: 2026-12-24T13:47:42.590379
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
-symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume	pb_ratio	dividend_yield	pe_ratio
-^IRX	13 WEEK TREASURY BILL	us	USD	4.335	0	4.307	3.507	0			
-^FVX	Treasury Yield 5 Years	us	USD	4.869	0	5.153	3.507	0			
-^TNX	CBOE Interest Rate 10 Year T Note	us	USD	5.028	0	5.364	3.956	0			
-^TYX	Treasury Yield 30 Years	us	USD	5.426	0	5.732	4.627	0			
-TLT	iShares 20+ Year Treasury Bond ETF	us	USD	79.89	23491413	90.86	76.43	41678858	0.54	4.8	
-IEF	iShares 7-10 Year Treasury Bond ETF	us	USD	90.75	7503699	98.05	88.64	11832954	0.77	4.06	
-SHY	iShares 1-3 Year Treasury Bond ETF	us	USD	81.08	3204938	83.2	80.95	5039145	0.94	3.6	3685.45
-EMB	iShares J.P. Morgan USD Emerging Markets Bond ETF	us	USD	89.93	3297168	97.8	89.54	7989288		5.41	
-EMLC	VanEck J.P. Morgan EM Local Currency Bond ETF	us	USD	23.92	1284360	26.63	23.75	2452762		6.13	
-HYG	iShares iBoxx $ High Yield Corporate Bond ETF	us	USD	76.2	23316544	81.24	75.84	50456743	0.87	6.12	10.48
+symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_volume	pb_ratio	dividend_yield
+^IRX	13 WEEK TREASURY BILL	us	USD	4.327	0	4.34	3.507	0		
+^FVX	Treasury Yield 5 Years	us	USD	4.87	0	5.153	3.507	0		
+^TNX	CBOE Interest Rate 10 Year T Note	us	USD	5.028	0	5.364	3.956	0		
+^TYX	Treasury Yield 30 Years	us	USD	5.425	0	5.732	4.627	0		
+TLT	iShares 20+ Year Treasury Bond ETF	us	USD	79.89	23499600	90.86	76.43	40803630	0.54	4.8
+IEF	iShares 7-10 Year Treasury Bond ETF	us	USD	90.75	7503700	98.05	88.64	11685880		4.06
+SHY	iShares 1-3 Year Treasury Bond ETF	us	USD	81.08	3205300	83.2	80.95	5007296		3.6
+EMB	iShares J.P. Morgan USD Emerging Markets Bond ETF	us	USD	89.93	3297200	97.8	89.54	7761161		5.41
+EMLC	VanEck J.P. Morgan EM Local Currency Bond ETF	us	USD	23.92	1284400	26.63	23.75	2405328		6.13
+HYG	iShares iBoxx $ High Yield Corporate Bond ETF	us	USD	76.2	23316500	81.24	75.84	49180952		6.12
 ```
