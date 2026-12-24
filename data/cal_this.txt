@@ -2,13 +2,12 @@
 market: fx
 symbols: calendar
 source: borsapy
-timestamp: 2026-12-23T20:55:14.435960
+timestamp: 2026-12-24T00:20:57.252183
 ## events
-date: 2026-12-30
-time: 2026-12-30 10:00:00
-country: TR
-event: İşsizlik Oranı
-importance: high
-previous: %8,3
+```tsv
+date	time	country	event	importance	previous
+2026-12-30	2026-12-30 10:00:00	TR	İşsizlik Oranı	high	%8,3
+2026-12-31	2026-12-31 10:00:00	TR	Dış Ticaret Dengesi (Final)	high	-6,71
+```
 period: this_week
 country_filter: TR
