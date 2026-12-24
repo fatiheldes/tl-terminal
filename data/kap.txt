@@ -1,6 +1,6 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-24 22:55 Istanbul
+updated: 2026-12-24 23:48 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
@@ -23,5 +23,6 @@ date	time	code	type	summary	source	url
 2026-12-22	09:25	ENKAI	Sermaye	Mehmet Sinan Tara’dan ENKAI’de Hisse Alımı: Sermayedeki Payı %1,288’e Yükseldi	Finans Hattı	https://news.google.com/rss/articles/CBMingFBVV95cUxQbzZwV1phLVJuc1dTVG1XUDcyUzhZblFrLTZDdVJmZ0VYSEhkWERHZWo0NWZnMkZGckJsS2llbi1yQjlFTF9qYnpsaTc0WFN6dEktd1owQ3FCYUIzanpaZGxMQXBVcFhLd2ZFLVlITk1LdVdDcnlXSmhncmk5RDZzY25fa01samlhQ2ZFNXZvMWktYWtsNFhOZUwzbVpUdw?oc=5
 2026-12-21	21:46	KARSN	Finansman	***KARSN*** KARSAN OTOMOTİV SANAYİİ VE TİCARET A.Ş. (İhraç Tavanına İlişkin Bildirim)	Bigpara	https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmV3Rm9vN2MyV1dKdVNqbVc1dlRfYU9wWEZPdENXS1BtS0t1b0t3OUdDeWllT1d5RnljZURjR2dZcTNQVExUbkNYcE12QkItbW4xbHowMnpId21GTXI5U2RpMUR2NUZQa3NBVjZyZ1FzRGpuNEtwWmxsckx0bm9SWUNJMFh2elV6ZGxoUGVYV0s1NkVuVXNrT0RNTWZ0WmUtWUtsWXJ5aXZVSjV0?oc=5
 2026-12-21	14:00	AKSA	Özel durum	Aksa Enerji 'Özel Durum Açıklaması yaptı' Depolamalı RES	Enerji Ekonomisi	https://news.google.com/rss/articles/CBMilwFBVV95cUxObUo5aVR2NmplVERtdVNDU08yVDdBeC1JQUtaLVJ1TDdEb20xUzF4OFlxWG12YWUtNTRhRzBPT2E1amJremJnanU3RHJtUUFiNXlRR19XNDFCYjJUTktQX3dOSHBNMVhUWW9mRVJ6UVB1ZlFYdVBWbXNfaTl3WTZvcXFXalFZb3otdDQzanRJX2I1TFFya1hj?oc=5
+2026-12-21	09:58	ODAS	Diğer	Odaş Elektrik (ODAS) payları BIST Sürdürülebilirlik Endeksi'ne alındı	Borsatek	https://news.google.com/rss/articles/CBMiekFVX3lxTFBMS0FJaElkTVd1ODR6Tnc2Vm1FSld5ZkFBTjB0MHFxOW1GNFFVNU4zSWR0cFdHSE5fT0tfQkZRSUxZU3ZvOFNmSDE2bzhIUnNGcGVfWGVLRmF0a1BhTkJ1aV9fNmk3cm5PYThJaXcxcHlWZm9qenlBMmln?oc=5
 2026-12-20	20:04	ASTOR	Diğer	ASTOR TRANSFORMA - KAP Haberleri - 2026-12-20 tarihli	Bloomberght	https://news.google.com/rss/articles/CBMif0FVX3lxTE9kR1FEanZJTG85NHBJZW1YRElSd1I1ZmhPTmd2eXBYT3RCUFRZOVFQWTdERkdIaTFsUTJDQXNEVGlJWlVqWmFJczRFVjhuSEJPc1kwd043VWtlMndjYTdnNkpiWDU0cnJuQ3V4dmhhZzRMWGdUcnNfYlFkd2pIaWs?oc=5
 ```
