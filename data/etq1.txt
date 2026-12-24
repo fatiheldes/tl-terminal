@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: SPY, QQQ, IWM, VTI, ACWI, EFA, EEM, VEA, VWO, VXUS
-timestamp: 2026-12-24T13:58:20.270858
+timestamp: 2026-12-24T20:13:00.844783
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-SPY	State Street SPDR S&P 500 ETF Trust	us	USD	734.44	34046700	22.28	1.71	1.03	781.62	629.28	51699069
-QQQ	Invesco QQQ Trust	us	USD	677.26	30358800	25.44	1.89	0.47	762.86	555.6	47605049
-IWM	iShares Russell 2000 ETF	us	USD	266.77	15743900	13.98	1.22	1	305.18	238.69	25494215
-VTI	Vanguard Morningstar Total Stock Market ETF	us	USD	362.11	3682400	21.77		1.09	385.12	310.4	3920617
-ACWI	iShares MSCI ACWI ETF	us	USD	150.76	2369800	18.93		1.48	162.8	133.65	3211612
-EFA	iShares MSCI EAFE ETF	us	USD	99.75	10139800	16.61	1.38	3.35	108.89	93.08	16098577
-EEM	iShares MSCI Emerging Markets ETF	us	USD	56.94	17734600	4.18		1.86	71.57	53.65	27278987
-VEA	Vanguard FTSE Developed Markets Index Fund ETF Shares	us	USD	65.97	16077300	14.29		2.54	74.04	61.68	13249565
-VWO	Vanguard FTSE Emerging Markets Index Fund ETF Shares	us	USD	52.36	19100000	4.44	1.09	2.21	61.54	50.5	11582330
-VXUS	Vanguard Total International Stock Index Fund ETF Shares	us	USD	77.96	9998500	9.06		2.48	88.62	74.3	6911757
+SPY	State Street SPDR S&P 500 ETF Trust	us	USD	740.23	27672854	22.46	1.72	1.03	781.62	629.28	51699069
+QQQ	Invesco QQQ Trust	us	USD	680.84	18104718	25.57	1.9	0.47	762.86	555.6	47605049
+IWM	iShares Russell 2000 ETF	us	USD	268.07	8311939	14.05	1.23	1	305.18	238.69	25494215
+VTI	Vanguard Morningstar Total Stock Market ETF	us	USD	364.72	3928086	21.92		1.09	385.12	310.4	3920617
+ACWI	iShares MSCI ACWI ETF	us	USD	151.95	1351712	19.08		1.48	162.8	133.65	3211612
+EFA	iShares MSCI EAFE ETF	us	USD	100.62	8450489	16.76	1.39	3.35	108.89	93.08	16098577
+EEM	iShares MSCI Emerging Markets ETF	us	USD	57.11	11081217	4.19		1.86	71.57	53.65	27278987
+VEA	Vanguard FTSE Developed Markets Index Fund ETF Shares	us	USD	66.49	9139107	14.41		2.54	74.04	61.68	13249565
+VWO	Vanguard FTSE Emerging Markets Index Fund ETF Shares	us	USD	52.53	8902192	4.46	1.09	2.21	61.54	50.5	11582330
+VXUS	Vanguard Total International Stock Index Fund ETF Shares	us	USD	78.5	4439892	9.12		2.48	88.62	74.3	6911757
 ```
