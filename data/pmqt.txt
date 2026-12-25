@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: ISGYO, TRGYO, ZRGYO, OZKGY, ISGSY, GOZDE, HDFGS, VERTU, KLGYO, SNGYO
-timestamp: 2026-12-24T21:01:42.604588
+timestamp: 2026-12-25T00:12:27.096776
 source: yfinance
 successful_count: 10
 failed_count: 0
