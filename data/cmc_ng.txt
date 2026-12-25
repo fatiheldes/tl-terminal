@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: NGG27.NYM, NGH27.NYM, NGJ27.NYM, NGK27.NYM, NGM27.NYM, NGQ27.NYM, NGU27.NYM, NGX27.NYM, NGZ27.NYM, NGG28.NYM
-timestamp: 2026-12-25T20:02:51.945274
+timestamp: 2026-12-25T20:52:18.812267
 source: yfinance
 successful_count: 10
 failed_count: 0

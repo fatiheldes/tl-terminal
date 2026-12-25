@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^STOXX50E, ^GDAXI, ^FTSE, ^FCHI, ^IBEX, FTSEMIB.MI, ^AEX, ^SSMI
-timestamp: 2026-12-25T19:45:15.810558
+timestamp: 2026-12-25T20:49:22.582384
 source: yfinance
 successful_count: 8
 failed_count: 0
