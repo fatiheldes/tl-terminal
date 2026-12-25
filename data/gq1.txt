@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^IRX, ^FVX, ^TNX, ^TYX, TLT, IEF, SHY, EMB, EMLC, HYG
-timestamp: 2026-12-25T00:06:11.139242
+timestamp: 2026-12-25T13:36:49.531278
 source: yfinance
 successful_count: 10
 failed_count: 0
@@ -12,10 +12,10 @@ symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	avg_vo
 ^FVX	Treasury Yield 5 Years	us	USD	4.862	0	5.153	3.507	0		
 ^TNX	CBOE Interest Rate 10 Year T Note	us	USD	5.028	0	5.364	3.956	0		
 ^TYX	Treasury Yield 30 Years	us	USD	5.432	0	5.732	4.627	0		
-TLT	iShares 20+ Year Treasury Bond ETF	us	USD	79.67	15262663	90.86	76.43	40803630	0.54	4.8
-IEF	iShares 7-10 Year Treasury Bond ETF	us	USD	90.73	3014338	98.05	88.64	11685880		4.06
-SHY	iShares 1-3 Year Treasury Bond ETF	us	USD	81.13	3382812	83.2	80.95	5007296		3.6
-EMB	iShares J.P. Morgan USD Emerging Markets Bond ETF	us	USD	89.96	1383137	97.8	89.54	7761161		5.41
-EMLC	VanEck J.P. Morgan EM Local Currency Bond ETF	us	USD	24	1142224	26.63	23.75	2405328		6.13
-HYG	iShares iBoxx $ High Yield Corporate Bond ETF	us	USD	76.37	14497119	81.24	75.84	49180952		6.12
+TLT	iShares 20+ Year Treasury Bond ETF	us	USD	79.67	15262700	90.86	76.43	40055022	0.54	4.8
+IEF	iShares 7-10 Year Treasury Bond ETF	us	USD	90.73	3014300	98.05	88.64	11458803		4.06
+SHY	iShares 1-3 Year Treasury Bond ETF	us	USD	81.13	3382800	83.2	80.95	5007839		3.6
+EMB	iShares J.P. Morgan USD Emerging Markets Bond ETF	us	USD	89.96	1383100	97.8	89.54	7602844		5.41
+EMLC	VanEck J.P. Morgan EM Local Currency Bond ETF	us	USD	24	1142200	26.63	23.75	2392947		6.13
+HYG	iShares iBoxx $ High Yield Corporate Bond ETF	us	USD	76.37	14497100	81.24	75.84	48485265		6.12
 ```
