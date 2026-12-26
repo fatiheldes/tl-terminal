@@ -1,6 +1,6 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-25 23:47 Istanbul
+updated: 2026-12-26 02:52 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
@@ -10,7 +10,6 @@ date	time	code	type	summary	source	url
 2026-12-25	15:05	EKGYO	Diğer	Emlak Konut GYO, Senfoni Etiler projesinde şirket payını 2,8 milyar TL'den 5,8 milyar TL'ye çıkardı	Borsatek	https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MczYzSWJfT2lESklSSE04alpfNzJiV19NX01uaHpnUXpCQXhZTERURGcxZHdYRnJ4cVVSTmhvaEF3bFR5WmpSbVZ3Rzg1alZIUmFLa2RhbHVHS2R1bHItazlGemJIY2dD?oc=5
 2026-12-25	14:15	EKGYO	Finansal	Emlak Konut, Ataşehir 173 projesi gelir payı 1,16 milyar TL’ye yükseldi	Borsatek	https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FVFgwRDdzeTZPYjJ6TmZIVk8xb1F1TFdUVVpLRm9iYjNoUkdjVGgxREg1ZTNhTWliRjNKYmpsUFRDT2d2a3phTGpSbDlkamxRNC1iV1hKc2c3dkVWNkw1RnppUFY3dw?oc=5
 2026-12-24	19:15	PGSUS	Diğer	PEGASUS HAVA TAS - KAP Haberleri - 2026-12-24 tarihli	Bloomberght	https://news.google.com/rss/articles/CBMif0FVX3lxTE5JVEpQaHZxUnpCMVVZdjRoOTJvX0xCeXdyai16T3FpOW0zc0FXSHpNNk16aWw0N1MzenBmNTMzRnk0N1YxbGdvWG1CRy12bGJyRkxjTmoxSTU0MXNLWTdBb1MtVjJqZHEwSVA1NHlYdXNpZkNTSHNZQzRHbWJwdlE?oc=5
-2026-12-24	18:00	KORDS	Yönetim	Kordsa'da (KORDS) genel müdürlük görevine vekaleten Şermin Mutlu getirildi	Borsatek	https://news.google.com/rss/articles/CBMie0FVX3lxTE1RNTVSbmFaaEE4MXNmaG9mVU52eVljdlhadkVwQVJJdEY2Rzc1S0c4SjNZekM4ZG9HYnI0TmNjaGd6YWJhYUJpd3BKX3ZMSGJ5VXpPMktRX2hZNzdkazFxSzZTUVBYcUd6d1RGRGJZVURncXh5UkhhOXdfTQ?oc=5
 2026-12-24	17:00	CVKMD	Finansman	CVK Maden (CVKMD) kredi notu belli oldu: JCR Avrasya açıkladı	YatırımX	https://news.google.com/rss/articles/CBMirgFBVV95cUxNUHF5dTdSRVFrUXpZR2MzblhNd2JvdTI1LVluU0YtN2Fvc1lpTEphMFRJWGFubGxsR0lXbWlCTjB5bnJKQWF1dlFoNzdBNXJVa24yT05kaUtwd1g2aEs1MTB4OWNBOXJoeGtzRk50Mjh3bVRaaGp4cmVlZ2V6QlNNMlAtNkJmNjY3Q3FNdTZmU1U1R0lWaG8zRVRRTnktWEVBeDV4MG1SZkxBcW14TVE?oc=5
 2026-12-24	15:04	DOHOL	Özel durum	***DOHOL*** DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş. (Özel Durum Açıklaması)	CNN Türk Finans	https://news.google.com/rss/articles/CBMijgFBVV95cUxQVEYtYzB5Sm5PdHNHSUs2UzFvMGpZRHhvamFKTERVMURVYUpxZW5NTks3YXlKa0d1Sm9RLUcwb2g2QlVPWElOaVNLTjJUc3Z5c21iUjhxX2hjM2w2Z0R2UmZ1QkdWOUhWZWJQZHZnajJHQ1hHTlhJODkteUxUSUZuYjU3MXFZYkNILXhHNE9B?oc=5
 2026-12-24	11:28	EKGYO	Yeni iş	Emlak Konut, Esenler Atışalanı Kuzey 1. etap ihalesi 2. oturum tarihini KAP’a bildirdi..	EmlakDream	https://news.google.com/rss/articles/CBMirwFBVV95cUxPdHBVRVdVRU5BTmRzNjc0QWwyRG1oREdmYl9EVzNoQkcxNmdEU2JDX3BUcG1HV3k3WVEybjhTOG0zQzVMSU5DeEdWMnU2aDh4Z0o2UXV3RmtleS1rbHI3OWRDcnZISnViNGJOTXdSOG1zQjY0UjFRRzRndXF1TnhWNkg2c3hOd2dLajdOT0FBV0dUcVJ1emFKNGxTcHZYUUx0ekNmMEExSnVLOUpaT2Jr?oc=5

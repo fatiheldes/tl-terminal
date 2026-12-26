@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: TAVHL, TCELL, THYAO, TOASO, TRALT, TRMET, TTKOM, TUPRS, VAKBN, YKBNK
-timestamp: 2026-12-25T20:54:55.491126
+timestamp: 2026-12-26T00:01:43.918767
 source: yfinance
 successful_count: 10
 failed_count: 0
@@ -9,7 +9,7 @@ failed_count: 0
 ```tsv
 symbol	name	market	currency	current_price	volume	market_cap	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low
 TAVHL	TAVHL	bist	TRY	281.5	1354888	102263700000	11.3	1.1	1.28	369	217.6
-TCELL	TCELL	bist	TRY	80.4	7201819	176880000000	8.1	0.5	7.24	129.6	75.15
+TCELL	TCELL	bist	TRY	80.4	7201819	176880000000	8.1	0.5	4.98	129.6	75.15
 THYAO	THYAO	bist	TRY	337.25	6383002	465405000000	3.2	0.4		355.5	242.2
 TOASO	TOASO	bist	TRY	286.5	1126481	143250000000	8.2	2	6.98	358.25	204.9
 TRALT	TRALT	bist	TRY	32.64	28922766	104529600000	22.4	1.9	1.53	64	21.66
