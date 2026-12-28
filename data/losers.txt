@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-25T23:54:13.022434
+timestamp: 2026-12-28T21:07:47.226834
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -11,7 +11,10 @@ timeframe: 1d
 ## stocks
 ```tsv
 symbol	name	close	change	volume	additional_indicators
-KRDMD	KRDMD	32.18	-3.83	44113214	{}
-GWIND	GWIND	16.33	-5.11	2173101	{}
+CVKMD	CVKMD	10.48	-4.73	37157093	{}
+ECILC	ECILC	44	-7.37	28428252	{}
+GLYHO	GLYHO	15.27	-3.42	5757722	{}
+ECZYT	ECZYT	133.6	-8.18	1519903	{}
+BTCIM	BTCIM	1.47	-6.37	148169471	{}
 ```
-total_count: 2
+total_count: 5

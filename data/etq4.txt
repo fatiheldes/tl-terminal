@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: EWJ, EWG, EWU, FXI, INDA, EWZ, EWW, TUR, EWY, EZU
-timestamp: 2026-12-25T23:57:03.282857
+timestamp: 2026-12-28T21:09:09.967005
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
-symbol	name	market	currency	current_price	volume	pe_ratio	dividend_yield	week_52_high	week_52_low	avg_volume	pb_ratio
-EWJ	iShares MSCI Japan ETF	us	USD	89.87	1002700	16.85	3.95	99.98	80.54	4421912	
-EWG	iShares MSCI Germany ETF	us	USD	41.24	607500	18.45	2.07	44.85	37.98	1148309	1.28
-EWU	iShares MSCI United Kingdom ETF	us	USD	46.53	771800	12.98	3.22	49.39	43.59	1211831	
-FXI	iShares China Large-Cap ETF	us	USD	31.77	13015600	9.6	2.13	41.17	30.17	21358141	
-INDA	iShares MSCI India ETF	us	USD	51.94	2267100	23.27	0	54.58	45.21	6642615	
-EWZ	iShares MSCI Brazil ETF	us	USD	30.32	6417100	0.23	4.39	43.9	28.46	46763714	0.83
-EWW	iShares MSCI Mexico ETF	us	USD	71.22	481900	12.36	3.35	81.65	66.92	1200695	1.39
-TUR	iShares MSCI Turkey ETF	us	USD	27.84	30700	9	2.85	43.98	26.94	167617	
-EWY	iShares MSCI South Korea ETF	us	USD	126.69	5754500	5.9	1.4	220.89	95.05	15950680	
-EZU	iShares MSCI Eurozone ETF	us	USD	64.84	464600	17.17	2.89	72.2	59.92	1100017	
+symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
+EWJ	iShares MSCI Japan ETF	us	USD	89.505	1844678	16.78	1.32	3.95	99.98	80.54	4411633
+EWG	iShares MSCI Germany ETF	us	USD	40.91	1550125	18.3	1.27	2.07	44.85	37.98	1149250
+EWU	iShares MSCI United Kingdom ETF	us	USD	46.475	1480093	12.96	1.41	3.22	49.39	43.59	1217379
+FXI	iShares China Large-Cap ETF	us	USD	31.41	17766836	9.49	0.78	2.13	41.17	30.17	21439488
+INDA	iShares MSCI India ETF	us	USD	51.735	3821949	22.02		0	54.58	45.21	6677403
+EWZ	iShares MSCI Brazil ETF	us	USD	30.11	10811887	0.23	0.82	4.39	43.9	28.46	47195374
+EWW	iShares MSCI Mexico ETF	us	USD	71.38	809024	12.39	1.39	3.35	81.65	66.92	1198077
+TUR	iShares MSCI Turkey ETF	us	USD	27.76	226960	8.97		2.85	43.98	26.94	164533
+EWY	iShares MSCI South Korea ETF	us	USD	124.815	8420901	5.82	1.42	1.4	220.89	97.22	16029488
+EZU	iShares MSCI Eurozone ETF	us	USD	64.46	621157	17.07	1.27	2.89	72.2	59.92	1109732
 ```
