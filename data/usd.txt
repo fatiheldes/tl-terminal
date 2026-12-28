@@ -1,7 +1,7 @@
 ## metadata
 market: fx
 symbols: USD
-timestamp: 2026-12-25T23:53:33.766696
+timestamp: 2026-12-28T17:24:10.863518
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -10,7 +10,6 @@ period: 3mo
 ## data
 ```tsv
 date	open	high	low	close
-2026-09-28	49.0102	49.1733	48.9702	48.9824
 2026-09-29	48.9993	49.1021	48.9791	49.0102
 2026-09-30	49.0263	49.119	48.993	49.0319
 2026-10-01	49.0421	49.1683	49.0249	49.1605
@@ -77,4 +76,4 @@ date	open	high	low	close
 2026-12-24	51.4872	51.8027	51.4817	51.621
 2026-12-25	51.6422	51.7788	51.5622	51.6242
 ```
-data_points: 66
+data_points: 65
