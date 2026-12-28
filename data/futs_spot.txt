@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^NDX
-timestamp: 2026-12-28T17:23:58.010790
+timestamp: 2026-12-28T18:05:21.573620
 source: yfinance
 successful_count: 1
 failed_count: 0
@@ -10,8 +10,8 @@ symbol: ^NDX
 name: NASDAQ-100
 market: us
 currency: USD
-current_price: 27817.7305
-volume: 445598334
+current_price: 27789.0645
+volume: 492843574
 week_52_high: 31361.3691
 week_52_low: 22841.4199
 avg_volume: 8955091935
