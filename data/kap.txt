@@ -1,9 +1,10 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2026-12-29 03:58 Istanbul
+updated: 2026-12-29 05:03 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
+2026-12-28	20:39	KLGYO	Özel durum	KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.(KLGYO) Özel Durum Açıklaması 28 Aralık 2026	Mynet Finans	https://news.google.com/rss/articles/CBMidkFVX3lxTFAyM2FHREI0MXNQeUdZVnN6aThybXRqVEZYblpsM1FQWWthWm03WDJreFZEazBVUExMSnJkeFJ2d0xsX0tWak1CT1RJcFFXRDBmeWxQLVE0TEhadDhXbU5aTm1sZjRlWmRfNEdoM1J1UEZ3SnhGakE?oc=5
 2026-12-28	19:11	ALTNY	Pay işlemi	Altınay Savunma: Fon Kurucusu Tarafından Yapılan Pay Alım Satım Bildirimi	ssbulten.com.tr	https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxbkV2T1J4RTFvM1pVRm1GM0xOYTFSMnJYMjd3MnRJOGtKVXh4R1hXUmFfZ3BCR04wMzhkNngyRkYxTzZabU1PWXFTLVZWMmVzbWhmbkFyZ2d1QQ?oc=5
 2026-12-28	19:11	ALTNY	Diğer	Altınay Savunma: Pay Bazında Devre Kesici Bildirimi	ssbulten.com.tr	https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tdDhvanRZNUcwaFg4SV9WTmxQTUxpQ0F5aHRJQjJpQTlyTXZ6QmFWMUtWTEJRdTdWS0FYazUwRm0zenJVam16eVRWREwzQWdkV0xpTHBDTlh5UQ?oc=5
 2026-12-28	17:31	KORDS	Finansal	Kordsa (KORDS), sel felaketi için 50 milyon dolar sigorta geliri elde etti	Borsatek	https://news.google.com/rss/articles/CBMicEFVX3lxTE4tMlFrOXQyNk5HdElnekFWck1jRC1wZHRZZWJUMmdmTjBXQUNWZ3RBV0hDc3hzZEdoaVpzTFZkNlpZWGJsMVNHaXVEUXhCMHlmdmZFbVVxM2hPTzlsYWJCVWJ5dFdObWVBQzFFV2lVOXM?oc=5
@@ -16,6 +17,7 @@ date	time	code	type	summary	source	url
 2026-12-25	18:15	TSKB	Halka arz	TÜRKİYE (TSKB) Beta Enerji halka arz fiyat raporu hazırladı	Borsatek	https://news.google.com/rss/articles/CBMic0FVX3lxTE9nSURtWTEyZ3NhdUt0ZkpFWVd5Vy1LTEdnMTlhbUdqbld5SS1qRFdQTFFMcE42cS1DMDdfU3FyeGdHNE5Ud1Zkc3gwYnF0czFfWEotaHZxQ0lpRWJ5TXJ3YkREcUtBb011SkF0TUNZeHBlc2s?oc=5
 2026-12-25	17:43	OTKAR	Satış	Otokar (OTKAR) hisselerinde toptan alış satış bildirimi	Rota Borsa	https://news.google.com/rss/articles/CBMiggFBVV95cUxNbUhxdDdXdEZXdmh4YXVNWHlTVnZLbFZYb3RXbXZtOUtUZ08wUXVocE1BUW53Mm8wdGE4S0o0bVBITllzYUhKNkxmSXllWTgtSnVvTV9zWXItUVA5TEhPM1oyWUlQZW1CcFB6M1BuSktETUduS1JkMXhpM1VpUVFMQ09R?oc=5
 2026-12-25	15:05	EKGYO	Diğer	Emlak Konut GYO, Senfoni Etiler projesinde şirket payını 2,8 milyar TL'den 5,8 milyar TL'ye çıkardı	Borsatek	https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MczYzSWJfT2lESklSSE04alpfNzJiV19NX01uaHpnUXpCQXhZTERURGcxZHdYRnJ4cVVSTmhvaEF3bFR5WmpSbVZ3Rzg1alZIUmFLa2RhbHVHS2R1bHItazlGemJIY2dD?oc=5
+2026-12-25	14:15	EKGYO	Finansal	Emlak Konut, Ataşehir 173 projesi gelir payı 1,16 milyar TL’ye yükseldi	Borsatek	https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FVFgwRDdzeTZPYjJ6TmZIVk8xb1F1TFdUVVpLRm9iYjNoUkdjVGgxREg1ZTNhTWliRjNKYmpsUFRDT2d2a3phTGpSbDlkamxRNC1iV1hKc2c3dkVWNkw1RnppUFY3dw?oc=5
 2026-12-24	19:15	PGSUS	Diğer	Pegasus (PGSUS), 6 Airbus A321neo uçağının finansmanı için karar aldı	Borsatek	https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WS1VTTEtKQVpQYVJLUDZCeWljYy1rYW05QmFsRUR1UHlfYUppdHpTS3Y3cUl6VlJNNUFycWVObjlVcV8zUmJpUW5JMWNOb3FST1Awb25PeXZhdWppekVz?oc=5
 2026-12-24	19:15	PGSUS	Diğer	PEGASUS HAVA TAS - KAP Haberleri - 2026-12-24 tarihli	Bloomberght	https://news.google.com/rss/articles/CBMif0FVX3lxTE5JVEpQaHZxUnpCMVVZdjRoOTJvX0xCeXdyai16T3FpOW0zc0FXSHpNNk16aWw0N1MzenBmNTMzRnk0N1YxbGdvWG1CRy12bGJyRkxjTmoxSTU0MXNLWTdBb1MtVjJqZHEwSVA1NHlYdXNpZkNTSHNZQzRHbWJwdlE?oc=5
 2026-12-24	18:13	TABGD	Diğer	Rekabet Kurulu, Tab Gıda dahil 27 şirkete soruşturma açtı (TABGD)	Borsatek	https://news.google.com/rss/articles/CBMia0FVX3lxTE12QUdHUTZSLTRzam5taVAzWTNQNlpMcldpaHpyeHBjQTY0XzZ6QVN0bm5rRmdMMWlmd2ppTFVTNDg2Wmx5N3FiOFVHdXhfYWpHeXM0SHl2UUYtVExGcW9GUmc0SGQwczZxZ05Z?oc=5
