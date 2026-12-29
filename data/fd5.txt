@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: IPV
-timestamp: 2026-12-22T14:50:59.267081
+timestamp: 2026-12-29T15:27:37.892993
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -9,20 +9,19 @@ failed_count: 0
 code: IPV
 name: İŞ PORTFÖY EUROBOND BORÇLANMA ARAÇLARI (DÖVİZ) FONU
 category: Borçlanma Araçları Fonu
-company: 
-price: 82.914
-total_assets: 2380690403.55
-investor_count: 11689
-daily_return: 0.236
-weekly_return: 0.3
-return_1m: 0.9525
-return_3m: 4.5647
-return_6m: 10.5973
-return_ytd: 20.6634
-return_1y: 21.6794
-return_3y: 109.8245
-return_5y: 442.2783
-category_rank: 69
+price: 83.3573
+total_assets: 2393525937.67
+investor_count: 11718
+daily_return: 0.2138
+weekly_return: 0.53
+return_1m: 1.3159
+return_3m: 5.4369
+return_6m: 10.5838
+return_ytd: 21.3085
+return_1y: 21.6517
+return_3y: 108.4592
+return_5y: 490.5963
+category_rank: 68
 category_fund_count: 87
 market_share: 1.13
 isin: TRYISPO00100
@@ -32,25 +31,24 @@ order_open_time: 09:00
 buy_valor_days: 1
 sell_valor_days: 3
 ## portfolio
-date: 2026-12-22
+date: 2026-12-29
 ### allocation
 ```tsv
 code	label	weight
-osdb	Özel Sektör Dış Borçlanma Araçları	53.75
-kba	Kamu Dış Borçlanma Araçları	24.23
-oksyd	Özel Sektör Yurt Dışı Kira Sertifikaları	9.1
-vint	Vadeli İşlemler Nakit Teminatları	8.45
-gsykb	Girişim Sermayesi Yatırım Fonları Katılma Payları	3.57
-gykb	Gayrimenkul Yatırım Fonları Katılma Payları	0.9
+osdb	Özel Sektör Dış Borçlanma Araçları	65.07
+kba	Kamu Dış Borçlanma Araçları	25
+oksyd	Özel Sektör Yurt Dışı Kira Sertifikaları	9.38
+tr	Ters-Repo	0.53
+vint	Vadeli İşlemler Nakit Teminatları	0.02
 ```
 ## recent_prices
 ```tsv
 date	price
+2026-12-29	83.3573
+2026-12-28	83.1795
+2026-12-25	83.0842
+2026-12-24	83.0554
+2026-12-23	83.0019
 2026-12-22	82.914
 2026-12-21	82.7188
-2026-12-18	82.7511
-2026-12-17	82.7599
-2026-12-16	82.7387
-2026-12-15	82.6667
-2026-12-14	82.4627
 ```

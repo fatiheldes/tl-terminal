@@ -1,7 +1,7 @@
 ## metadata
 market: fx
 symbols: inflation
-timestamp: 2026-12-17T14:15:25.662699
+timestamp: 2026-12-29T15:26:30.073907
 source: tcmb
 successful_count: 1
 failed_count: 0

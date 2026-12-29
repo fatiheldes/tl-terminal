@@ -1,18 +1,18 @@
 ## metadata
 market: us
 symbols: BDRY, BWET, ZIM, MATX, DAC, SBLK, FRO
-timestamp: 2026-12-29T14:58:40.462934
+timestamp: 2026-12-29T15:44:12.808835
 source: yfinance
-successful_count: 6
-failed_count: 1
+successful_count: 7
+failed_count: 0
 ## data
 ```tsv
-symbol	name	market	currency	current_price	previous_close	change_percent	volume	pe_ratio	dividend_yield	week_52_high	week_52_low	market_cap	pb_ratio	roe	avg_volume	beta
-BWET	Breakwave Tanker Shipping ETF	us	USD	770.83	749.01	2.91	16008	7.83	0	1051.939	18.33					
-ZIM	ZIM Integrated Shipping Services Ltd.	us	USD	33.68	33.6	0.24	96268	4.78	9.52	33.82	20.07	4063460781.7792	0.86	0.194	1385972	1.18
-MATX	Matson, Inc.	us	USD	198.69	197.43	0.64	6917	11.33	0.77	240.87	122.34	5888431353.4142	2.01	0.1917	325061	1.373
-DAC	Danaos Corporation	us	USD	151.98	151.46	0.34	2938	4.74	2.64	172.76	93.34	2766583962.1058	0.66	0.1479	155945	0.954
-SBLK	Star Bulk Carriers Corp.	us	USD	29.18	28.78	1.39	113842	7.97	6.53	32.88	19.08	3386963078.9022	1.26	0.1612	1378400	0.864
-FRO	Frontline plc	us	USD	53.165	52.05	2.14	479691	5.67	14.53	59.75	20.47	11835746150.6673	3.9	0.7786	3600901	0.238
+symbol	name	market	currency	current_price	previous_close	change_percent	volume	pe_ratio	dividend_yield	week_52_high	week_52_low	avg_volume	market_cap	pb_ratio	roe	beta
+BDRY	Breakwave Dry Bulk Shipping ETF	us	USD	15.2	14.11	7.73	8751	10.14	0	16.71	8.45	47927				
+BWET	Breakwave Tanker Shipping ETF	us	USD	771.015	749.01	2.94	24375	7.83	0	1051.939	18.33	71088				
+ZIM	ZIM Integrated Shipping Services Ltd.	us	USD	33.855	33.6	0.76	224415	4.8	9.52	33.82	20.07	1385972	4084574277.3312	0.87	0.194	1.18
+MATX	Matson, Inc.	us	USD	198.41	197.43	0.5	22793	11.31	0.77	240.87	122.34	325061	5880133232.8713	2.01	0.1917	1.373
+DAC	Danaos Corporation	us	USD	153.67	151.46	1.46	18843	4.79	2.64	172.76	93.34	155945	2797348100.6882	0.66	0.1479	0.954
+SBLK	Star Bulk Carriers Corp.	us	USD	29.29	28.78	1.77	207970	8	6.53	32.88	19.08	1378400	3399731002.2065	1.27	0.1612	0.864
+FRO	Frontline plc	us	USD	53.72	52.05	3.21	745877	5.73	14.53	59.75	20.47	3600901	11959301922.5565	3.94	0.7786	0.238
 ```
-> Not: BDRY: Too Many Requests. Rate limited. Try after a while.
