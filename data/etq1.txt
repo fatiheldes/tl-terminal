@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: SPY, QQQ, IWM, VTI, ACWI, EFA, EEM, VEA, VWO, VXUS
-timestamp: 2026-12-29T16:00:19.143811
+timestamp: 2026-12-29T18:22:16.037385
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
-symbol	name	market	currency	current_price	previous_close	change_percent	volume	week_52_high	week_52_low
-		us	USD	736.38	738.449	-0.28	5941515	781.62	629.28
-		us	USD	677.87	678.81	-0.14	5895545	762.86	555.6
-		us	USD	266.66	267.2	-0.2	4099208	305.18	238.69
-		us	USD	362.94	363.99	-0.29	1094906	385.12	310.4
-		us	USD	151.085	151.28	-0.13	435683	162.8	133.65
-		us	USD	100.055	100.21	-0.15	2509832	108.89	93.08
-		us	USD	56.825	56.77	0.1	3615304	71.57	53.65
-		us	USD	66.065	66.16	-0.14	5372617	74.04	61.68
-		us	USD	52.275	52.22	0.11	4914198	61.54	50.5
-		us	USD	78.045	78.1995	-0.2	2239078	88.62	74.3
+symbol	name	market	currency	current_price	previous_close	change_percent	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
+SPY	State Street SPDR S&P 500 ETF Trust	us	USD	735.63	738.449	-0.38	12809237	22.32	1.71	1.03	781.62	629.28	51726106
+QQQ	Invesco QQQ Trust	us	USD	675.345	678.81	-0.51	11064235	25.37	1.89	0.47	762.86	555.6	47530430
+IWM	iShares Russell 2000 ETF	us	USD	266.09	267.2	-0.42	6245871	13.94	1.22	1	305.18	238.69	25134824
+VTI	Vanguard Morningstar Total Stock Market ETF	us	USD	362.5	363.99	-0.41	2115498	21.79	2.6	1.09	385.12	310.4	3947622
+ACWI	iShares MSCI ACWI ETF	us	USD	150.875	151.28	-0.27	1853209	18.94		1.48	162.8	133.65	3240766
+EFA	iShares MSCI EAFE ETF	us	USD	99.83	100.21	-0.38	5846443	16.63	1.38	3.35	108.89	93.08	15918816
+EEM	iShares MSCI Emerging Markets ETF	us	USD	56.78	56.77	0.02	9439606	4.17	1.08	1.86	71.57	53.65	27253743
+VEA	Vanguard FTSE Developed Markets Index Fund ETF Shares	us	USD	65.965	66.16	-0.29	9308094	14.29		2.54	74.04	61.68	13572880
+VWO	Vanguard FTSE Emerging Markets Index Fund ETF Shares	us	USD	52.27	52.22	0.1	8283072	4.44	1.09	2.21	61.54	50.5	11856372
+VXUS	Vanguard Total International Stock Index Fund ETF Shares	us	USD	77.945	78.1995	-0.33	4993634	9.06		2.48	88.62	74.3	6978233
 ```

@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^IRX, ^FVX, ^TNX, ^TYX
-timestamp: 2026-12-29T15:26:28.817966
+timestamp: 2026-12-29T18:18:22.271665
 source: mixed
 successful_count: 1
 failed_count: 3
@@ -38,7 +38,7 @@ date	open	high	low	close
 2026-12-11T00:00:00-06:00	5.371	5.389	5.248	5.267
 2026-12-18T00:00:00-06:00	5.258	5.385	5.227	5.372
 2026-12-24T00:00:00-06:00	5.4	5.439	5.393	5.432
-2026-12-29T00:00:00-06:00	5.436	5.472	5.421	5.455
+2026-12-29T00:00:00-06:00	5.436	5.472	5.421	5.466
 ```
 data_points: 27
 bar_interval: weekly
