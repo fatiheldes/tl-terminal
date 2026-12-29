@@ -1,14 +1,17 @@
 ## metadata
 market: fx
 symbols: calendar
-source: borsapy
-timestamp: 2026-12-28T21:25:13.294860
+source: doviz.com
+timestamp: 2026-12-29T00:59:04.040098
+period: this_week
+start_date: 2026-12-28
+end_date: 2027-01-03
+country_filter: TR
 ## events
 ```tsv
 date	time	country	event	importance	previous
-2026-12-30	2026-12-30 00:00:00	TR	İşsizlik Oranı	high	%8,3
-2026-12-30	2026-12-30 00:00:00	TR	İşsizlik Oranı	high	%8,3
-2026-12-30	2026-12-30 00:00:00	TR	Dış Ticaret Dengesi (Final)	high	-6,71
+2026-12-30	10:00	TR	İşsizlik Oranı	high	%8,3
+2026-12-31	10:00	TR	Dış Ticaret Dengesi (Final)	high	-6,71
 ```
-period: this_week
-country_filter: TR
+> Not: 5 events below importance='high' are not shown; pass importance='low' to include them.
+> Not: The source currently covers 2026-12-01 to 2026-12-31; nothing outside it is included.

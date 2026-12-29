@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: LQD, BWX, BNDX, TIP, AGG, IGOV, JNK, VWOB, DX-Y.NYB, ^VIX
-timestamp: 2026-12-28T21:20:01.117670
+timestamp: 2026-12-29T00:59:06.694595
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
-symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-LQD	iShares iBoxx $ Investment Grade Corporate Bond ETF	us	USD	102.92	13836739	31.12	0.76	4.85	111.93	101.2	30347403
-BWX	State Street SPDR Bloomberg International Treasury Bond ETF	us	USD	20.69	3247095			2.5	23.12	20.67	924143
-BNDX	Vanguard Total International Bond Index Fund ETF Shares	us	USD	46.96	6668160			4.63	49.23	46.63	5818017
-TIP	iShares TIPS Bond ETF	us	USD	104.19	1730472	11.71	0.83	4.27	111.98	103.76	2209614
-AGG	iShares Core U.S. Aggregate Bond ETF	us	USD	95.34	13899742	121.61	0.83	4.14	101.46	93.84	12335300
-IGOV	iShares International Treasury Bond ETF	us	USD	37.75	597244			1.48	43.12	37.66	201535
-JNK	State Street SPDR Bloomberg High Yield Bond ETF	us	USD	91.36	2140210	19.14	0.84	6.9	98.03	90.81	4526727
-VWOB	Vanguard Emerging Markets Government Bond Index Fund ETF Shares	us	USD	62.5	669499			6.16	68.41	62.21	715577
-DX-Y.NYB	US Dollar Index	us	USD	106.442	0				106.65	95.55	0
-^VIX	CBOE Volatility Index	us	USD	15.46	0				40.03	13.8	0
+symbol	name	market	currency	current_price	previous_close	change_percent	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
+LQD	iShares iBoxx $ Investment Grade Corporate Bond ETF	us	USD	102.92	103.05	-0.13	13836804	31.12	0.76	4.85	111.93	101.2	30347403
+BWX	State Street SPDR Bloomberg International Treasury Bond ETF	us	USD	20.69	20.81	-0.58	3247095			2.5	23.12	20.67	924143
+BNDX	Vanguard Total International Bond Index Fund ETF Shares	us	USD	46.96	46.9788	-0.04	6668387			4.63	49.23	46.63	5818017
+TIP	iShares TIPS Bond ETF	us	USD	104.19	104.1349	0.05	1730525	11.71	0.83	4.27	111.98	103.76	2209614
+AGG	iShares Core U.S. Aggregate Bond ETF	us	USD	95.34	95.4252	-0.09	13900174	121.61	0.83	4.14	101.46	93.84	12335300
+IGOV	iShares International Treasury Bond ETF	us	USD	37.75	37.9	-0.4	597244			1.48	43.12	37.66	201535
+JNK	State Street SPDR Bloomberg High Yield Bond ETF	us	USD	91.36	91.46	-0.11	2140220	19.14	0.84	6.9	98.03	90.81	4526727
+VWOB	Vanguard Emerging Markets Government Bond Index Fund ETF Shares	us	USD	62.5	62.51	-0.02	669509			6.16	68.41	62.21	715577
+DX-Y.NYB	US Dollar Index	us	USD	106.36	106.274	0.08	0				106.65	95.55	0
+^VIX	CBOE Volatility Index	us	USD	15.43	14.82	4.12	0				40.03	13.8	0
 ```

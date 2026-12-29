@@ -1,18 +1,18 @@
 ## metadata
 market: us
 symbols: SPY, QQQ, DIA, AAPL, NVDA, MSFT, TSLA
-timestamp: 2026-12-28T21:07:50.644670
+timestamp: 2026-12-29T00:59:03.403147
 source: yfinance
 successful_count: 7
 failed_count: 0
 ## data
 ```tsv
-symbol	name	market	currency	current_price	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume	market_cap	roe	beta
-SPY	State Street SPDR S&P 500 ETF Trust	us	USD	738.64	32243892	22.41	1.72	1.03	781.62	629.28	51706154			
-QQQ	Invesco QQQ Trust	us	USD	678.67	26130819	25.49	1.9	0.47	762.86	555.6	47513162			
-DIA	State Street SPDR Dow Jones Industrial Average ETF Trust	us	USD	504.07	1238193	19.54	1.41	1.41	546.75	450.44	3396938			
-AAPL	Apple Inc.	us	USD	343.76	19937916	38.28	44.57	0.31	360.83	243.42	44356241	4995583026235.8398	1.4226	1.071
-NVDA	NVIDIA Corporation	us	USD	141.85	135326319	15.24	12.8	0.71	243.37	118.25	234132043	3404400146484.375	1.1736	2.318
-MSFT	Microsoft Corporation	us	USD	463.73	10350835	24.2	7.32	0.84	559.15	349.2	25915177	3443749281185.5703	0.3422	1.057
-TSLA	Tesla, Inc.	us	USD	385.83	21292140	423.99	17.08	0	469.4	297.38	35588051	1525092545228.5962	0.0384	1.713
+symbol	name	market	currency	current_price	previous_close	change_percent	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume	market_cap	roe	beta
+SPY	State Street SPDR S&P 500 ETF Trust	us	USD	738.58	739.8415	-0.17	37379774	22.41	1.72	1.03	781.62	629.28	51706154			
+QQQ	Invesco QQQ Trust	us	USD	678.67	679.749	-0.16	27203225	25.49	1.9	0.47	762.86	555.6	47513162			
+DIA	State Street SPDR Dow Jones Industrial Average ETF Trust	us	USD	504.08	504.09	-0	1593011	19.54	1.41	1.41	546.75	450.44	3396938			
+AAPL	Apple Inc.	us	USD	343.76	345.53	-0.51	22678170	38.28	44.57	0.31	360.83	243.42	44356241	4995583026235.8398	1.4226	1.071
+NVDA	NVIDIA Corporation	us	USD	141.85	140.86	0.7	139791083	15.24	12.8	0.71	243.37	118.25	234132043	3404400146484.375	1.1736	2.318
+MSFT	Microsoft Corporation	us	USD	463.73	465.23	-0.32	11003117	24.2	7.32	0.84	559.15	349.2	25915177	3443749281185.5703	0.3422	1.057
+TSLA	Tesla, Inc.	us	USD	385.83	392.14	-1.61	21754201	423.99	17.08	0	469.4	297.38	35588051	1525092545228.5962	0.0384	1.713
 ```

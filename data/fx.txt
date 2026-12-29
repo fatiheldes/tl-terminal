@@ -1,19 +1,18 @@
 ## metadata
 market: fx
 symbols: USD, EUR, GBP, CHF, JPY, gram-altin, BRENT
-timestamp: 2026-12-28T21:05:57.738097
+timestamp: 2026-12-29T00:58:48.664116
 source: borsapy
 successful_count: 1
 failed_count: 0
 ## rates
 ```tsv
-symbol	name	last	as_of
-USD	USD	51.6242	2026-12-25
-EUR	EUR	55.2974	2026-12-26
-GBP	GBP	65.846	2026-12-26
-CHF	CHF	59.7054	2026-12-28
-JPY	JPY	31.7451	2026-12-28
-gram-altin	gram-altin	6035.867	2026-12-26
-BRENT	BRENT	90.83	2026-12-25
+symbol	name	last	currency	as_of
+USD	ABD Doları / US Dollar	51.6528	TRY	2026-12-28
+EUR	Euro / Avro	55.1514	TRY	2026-12-28
+GBP	İngiliz Sterlini / British Pound	65.9812	TRY	2026-12-28
+CHF	İsviçre Frangı / Swiss Franc	59.7054	TRY	2026-12-28
+JPY	Japon Yeni / Japanese Yen	31.7451	TRY	2026-12-28
+gram-altin	Gram Altın / Gold per gram	5967.413	TRY	2026-12-28
+BRENT	Brent Petrol / Brent crude oil	88.25	USD	2026-12-28
 ```
-> Not: These are the last published closes, not live quotes, and they are stale: USD (2026-12-25, 3 days old), EUR (2026-12-26, 2 days old), GBP (2026-12-26, 2 days old), gram-altin (2026-12-26, 2 days old), BRENT (2026-12-25, 3 days old). Do not treat them as the price right now.
