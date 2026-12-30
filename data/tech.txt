@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100, THYAO, GARAN, AKBNK, YKBNK, ASELS, KCHOL, BIMAS, TUPRS, SISE
-timestamp: 2026-12-30T20:44:43.776271
+timestamp: 2026-12-30T21:36:50.694427
 source: mixed
 successful_count: 10
 failed_count: 0
@@ -16,7 +16,7 @@ AKBNK	1d	60.25	{"sma_5": 59.1, "sma_10": 58.39, "sma_20": 57.4725, "sma_50": 62.
 YKBNK	1d	34.56	{"sma_5": 33.592, "sma_10": 32.476, "sma_20": 31.911, "sma_50": 34.2272, "sma_200": 35.6351, "ema_12": 32.8095, "ema_26": 32.9205}	{"rsi_14": 78.4387, "macd": -0.111, "macd_signal": -0.6473, "macd_histogram": 0.5363, "bb_upper": 34.2093, "bb_middle": 31.911, "bb_lower": 29.6127}	{"trend": "sideways", "rsi_signal": "overbought", "macd_signal": "bullish", "bb_signal": "above_upper"}
 ASELS	1d	394.75	{"sma_5": 377.35, "sma_10": 366.525, "sma_20": 354.425, "sma_50": 344.24, "sma_200": 367.8325, "ema_12": 367.4222, "ema_26": 355.9768}	{"rsi_14": 76.2463, "macd": 11.4453, "macd_signal": 6.717, "macd_histogram": 4.7283, "bb_upper": 390.4499, "bb_middle": 354.425, "bb_lower": 318.4001}	{"trend": "up", "rsi_signal": "overbought", "macd_signal": "bullish", "bb_signal": "above_upper"}
 KCHOL	1d	184.2	{"sma_5": 181.42, "sma_10": 180.76, "sma_20": 181.555, "sma_50": 191.124, "sma_200": 199.5825, "ema_12": 181.6493, "ema_26": 184.4608}	{"rsi_14": 51.6667, "macd": -2.8115, "macd_signal": -3.8956, "macd_histogram": 1.0841, "bb_upper": 187.5076, "bb_middle": 181.555, "bb_lower": 175.6024}	{"trend": "sideways", "rsi_signal": "neutral", "macd_signal": "bullish", "bb_signal": "inside"}
-BIMAS	1d	408.75	{"sma_5": 398.9, "sma_10": 395.675, "sma_20": 386.45, "sma_50": 378.715, "sma_200": 384.4975, "ema_12": 394.4181, "ema_26": 387.9363}	{"rsi_14": 68.2451, "macd": 6.4817, "macd_signal": 4.2061, "macd_histogram": 2.2756, "bb_upper": 411.5485, "bb_middle": 386.45, "bb_lower": 361.3515}	{"trend": "up", "rsi_signal": "neutral", "macd_signal": "bullish", "bb_signal": "inside"}
+BIMAS	1d	406	{"sma_5": 398.35, "sma_10": 395.4, "sma_20": 386.3125, "sma_50": 378.66, "sma_200": 384.4837, "ema_12": 393.995, "ema_26": 387.7326}	{"rsi_14": 66.2162, "macd": 6.2624, "macd_signal": 4.1622, "macd_histogram": 2.1001, "bb_upper": 410.922, "bb_middle": 386.3125, "bb_lower": 361.703}	{"trend": "up", "rsi_signal": "neutral", "macd_signal": "bullish", "bb_signal": "inside"}
 TUPRS	1d	357.75	{"sma_5": 352.85, "sma_10": 349.225, "sma_20": 338.65, "sma_50": 340.725, "sma_200": 312.784, "ema_12": 347.4718, "ema_26": 343.0551}	{"rsi_14": 65.5488, "macd": 4.4167, "macd_signal": 1.1022, "macd_histogram": 3.3146, "bb_upper": 365.148, "bb_middle": 338.65, "bb_lower": 312.152}	{"trend": "sideways", "rsi_signal": "neutral", "macd_signal": "bullish", "bb_signal": "inside"}
 SISE	1d	32.12	{"sma_5": 31.372, "sma_10": 31.048, "sma_20": 30.648, "sma_50": 32.4472, "sma_200": 40.6258, "ema_12": 31.0981, "ema_26": 31.3901}	{"rsi_14": 61.3365, "macd": -0.292, "macd_signal": -0.6341, "macd_histogram": 0.3421, "bb_upper": 32.1149, "bb_middle": 30.648, "bb_lower": 29.1811}	{"trend": "sideways", "rsi_signal": "neutral", "macd_signal": "bullish", "bb_signal": "above_upper"}
 ```

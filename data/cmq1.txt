@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: CL=F, BZ=F, NG=F, RB=F, HO=F, GC=F, SI=F, HG=F, PL=F, PA=F
-timestamp: 2026-12-30T20:44:56.641866
+timestamp: 2026-12-30T21:37:28.367177
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	previous_close	change_percent	volume	week_52_high	week_52_low	avg_volume
-CL=F	CL=F	us	USD	76.35	78.93	-3.27	0	119.48	55.76	242805
-BZ=F	Brent Crude Oil Last Day Financial Futures	us	USD	84.39	87.18	-3.2	0	126.1	59.45	30604
-NG=F	NG=F	us	USD	2.758	2.766	-0.29	0	7.827	2.483	181468
-RB=F	RB=F	us	USD	2.4172	2.4268	-0.4	0	3.8232	1.6656	40206
-HO=F	HO=F	us	USD	2.9925	3.096	-3.34	0	5.4275	2.0469	38601
+CL=F	CL=F	us	USD	77.07	78.93	-2.36	0	119.48	55.76	242805
+BZ=F	Brent Crude Oil Last Day Financial Futures	us	USD	85.1	87.18	-2.39	0	126.1	59.45	30604
+NG=F	NG=F	us	USD	2.762	2.766	-0.14	0	7.827	2.483	181468
+RB=F	RB=F	us	USD	2.4312	2.4268	0.18	0	3.8232	1.6656	40206
+HO=F	HO=F	us	USD	3.0188	3.096	-2.49	0	5.4275	2.0469	38601
 GC=F	GC=F	us	USD	3532.3999	3564.2	-0.89	0	5586.2002	3425.2	156779
-SI=F	SI=F	us	USD	40.575	41.472	-2.16	0	121.3	40.052	1825
-HG=F	HG=F	us	USD	5.477	5.4355	0.76	0	6.83	5.191	1975
-PL=F	PL=F	us	USD	1370.4	1388.6	-1.31	0	2852.3999	1241.4	6
-PA=F	PA=F	us	USD	893.5	922.9	-3.19	0	2169.8999	831.1	162
+SI=F	SI=F	us	USD	40.57	41.472	-2.17	0	121.3	40.052	1825
+HG=F	HG=F	us	USD	5.482	5.4355	0.86	0	6.83	5.191	1975
+PL=F	PL=F	us	USD	1371.7	1388.6	-1.22	0	2852.3999	1241.4	6
+PA=F	PA=F	us	USD	894.5	922.9	-3.08	0	2169.8999	831.1	162
 ```
