@@ -1,19 +1,19 @@
 ## metadata
 market: us
 symbols: VNQ, REET, IGF, IPO, ARKK, PAVE, VNQI, SRVR
-timestamp: 2026-12-30T17:58:45.374469
+timestamp: 2026-12-30T20:45:16.863494
 source: yfinance
 successful_count: 8
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	previous_close	change_percent	volume	pe_ratio	pb_ratio	dividend_yield	week_52_high	week_52_low	avg_volume
-VNQ	Vanguard Real Estate Index Fund ETF Shares	us	USD	96.435	97.44	-1.03	1565041	29.39	1.66	3.58	101.8	86.84	3950517
-REET	iShares Global REIT ETF	us	USD	26.805	27.065	-0.96	957899	19.67		3.49	29.06	24.675	2977340
-IGF	iShares Global Infrastructure ETF	us	USD	64.94	65.37	-0.66	635980	19.31		2.93	69.6	60.91	889835
-IPO	Renaissance IPO ETF	us	USD	47.6105	47.83	-0.46	6590	27.93		0.13	60.33	39.31	24833
-ARKK	ARK Innovation ETF	us	USD	74.48	75.34	-1.14	1164656	39.33		0	94.82	62.685	4970762
-PAVE	Global X U.S. Infrastructure Development ETF	us	USD	52.24	53.0963	-1.61	583303	25.02		0.82	60.43	47.77	1788591
-VNQI	Vanguard Global ex-U.S. Real Estate Index Fund ETF Shares	us	USD	41.745	41.99	-0.58	78606	9.93		5.02	50.88	41.03	334795
-SRVR	Pacer Data & Infrastructure Real Estate ETF	us	USD	28.075	28.47	-1.39	64823	32.24		5.19	35.81	25.532	121174
+VNQ	Vanguard Real Estate Index Fund ETF Shares	us	USD	96.27	97.44	-1.2	2300636	29.34	1.66	3.58	101.8	86.84	3950517
+REET	iShares Global REIT ETF	us	USD	26.78	27.065	-1.05	2205987	19.65		3.49	29.06	24.675	2977340
+IGF	iShares Global Infrastructure ETF	us	USD	64.925	65.37	-0.68	1301715	19.31		2.93	69.6	60.91	889835
+IPO	Renaissance IPO ETF	us	USD	47.7	47.83	-0.27	10733	27.98		0.13	60.33	39.31	24833
+ARKK	ARK Innovation ETF	us	USD	74.51	75.34	-1.1	2304926	39.34		0	94.82	62.685	4970762
+PAVE	Global X U.S. Infrastructure Development ETF	us	USD	52.255	53.0963	-1.58	1060821	25.03		0.82	60.43	47.77	1788591
+VNQI	Vanguard Global ex-U.S. Real Estate Index Fund ETF Shares	us	USD	41.71	41.99	-0.67	210232	9.92		5.02	50.88	41.03	334795
+SRVR	Pacer Data & Infrastructure Real Estate ETF	us	USD	28.05	28.47	-1.48	95188	32.21		5.19	35.81	25.532	121174
 ```

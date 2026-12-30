@@ -1,18 +1,18 @@
 ## metadata
 market: us
 symbols: BDRY, BWET, ZIM, MATX, DAC, SBLK, FRO
-timestamp: 2026-12-30T17:58:47.789703
+timestamp: 2026-12-30T20:45:19.166683
 source: yfinance
 successful_count: 7
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	previous_close	change_percent	volume	pe_ratio	dividend_yield	week_52_high	week_52_low	avg_volume	market_cap	pb_ratio	roe	beta
-BDRY	Breakwave Dry Bulk Shipping ETF	us	USD	15.4	15.45	-0.32	18323	10.27	0	16.71	8.45	49409				
-BWET	Breakwave Tanker Shipping ETF	us	USD	807.71	770.1	4.88	30703	8.21	0	1051.939	18.33	70406				
-ZIM	ZIM Integrated Shipping Services Ltd.	us	USD	33.795	33.91	-0.34	594865	4.79	9.45	33.98	20.07	1377737	4077335167.325	0.87	0.194	1.18
-MATX	Matson, Inc.	us	USD	199.71	200.09	-0.19	103117	11.39	0.76	240.87	122.34	322135	5918660479.514	2.02	0.1917	1.373
-DAC	Danaos Corporation	us	USD	155.18	154.73	0.29	34658	4.84	2.58	172.76	93.34	156288	2824835445.7528	0.67	0.1479	0.954
-SBLK	Star Bulk Carriers Corp.	us	USD	29.915	29.7899	0.42	389054	8.17	6.31	32.88	19.08	1359430	3472275618.4565	1.3	0.1612	0.864
-FRO	Frontline plc	us	USD	55.01	54.28	1.34	1225970	5.87	13.96	59.75	20.47	3602190	12246484805.2349	4.03	0.7786	0.238
+BDRY	Breakwave Dry Bulk Shipping ETF	us	USD	15.669	15.45	1.42	26045	10.45	0	16.71	8.45	49409				
+BWET	Breakwave Tanker Shipping ETF	us	USD	806.6946	770.1	4.75	34155	8.2	0	1051.939	18.33	70406				
+ZIM	ZIM Integrated Shipping Services Ltd.	us	USD	33.725	33.91	-0.55	820123	4.78	9.45	33.98	20.07	1377737	4068889769.1041	0.87	0.194	1.18
+MATX	Matson, Inc.	us	USD	199.29	200.09	-0.4	143879	11.36	0.76	240.87	122.34	322135	5906212846.486	2.02	0.1917	1.373
+DAC	Danaos Corporation	us	USD	154.06	154.73	-0.43	65888	4.8	2.58	172.76	93.34	156288	2804447495.9176	0.66	0.1479	0.954
+SBLK	Star Bulk Carriers Corp.	us	USD	29.43	29.7899	-1.21	680781	8.04	6.31	32.88	19.08	1359430	3415980925.4022	1.28	0.1612	0.864
+FRO	Frontline plc	us	USD	54.32	54.28	0.07	2111711	5.8	13.96	59.75	20.47	3602190	12092875316.8609	3.98	0.7786	0.238
 ```
