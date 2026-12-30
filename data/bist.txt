@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100
-timestamp: 2026-12-30T13:10:25.249872
+timestamp: 2026-12-30T14:10:29.421772
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -9,11 +9,11 @@ failed_count: 0
 code: XU100
 name: BIST 100
 market: bist
-value: 11519.48
-change: 43.56
+value: 11519.08
+change: 43.16
 change_percent: 0.38
 open: 11503.99
 high: 11557.93
 low: 11462.83
 previous_close: 11475.92
-volume: 4508615175
+volume: 4761905037

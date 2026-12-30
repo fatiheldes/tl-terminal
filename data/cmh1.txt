@@ -1,19 +1,52 @@
 ## metadata
 market: us
 symbols: CL=F, BZ=F, NG=F, RB=F, HO=F, GC=F, SI=F, HG=F, PL=F, PA=F
-timestamp: 2026-12-29T15:27:24.593807
+timestamp: 2026-12-30T14:43:16.040103
 source: mixed
-successful_count: 2
-failed_count: 8
+successful_count: 1
+failed_count: 9
 tickers: CL=F, BZ=F, NG=F, RB=F, HO=F, GC=F, SI=F, HG=F, PL=F, PA=F
 ## data
+symbol: PA=F
+period: 6mo
+### data
 ```tsv
-symbol	period	data	data_points	bar_interval
-CL=F	6mo	[{"date": "2026-07-02", "close": 68.69}, {"date": "2026-07-10", "close": 71.41}, {"date": "2026-07-17", "close": 82.49}, {"date": "2026-07-24", "close": 89.31}, {"date": "2026-07-31", "close": 84.67}, {"date": "2026-08-07", "close": 78.18}, {"date": "2026-08-14", "close": 82.4}, {"date": "2026-08-21", "close": 87.06}, {"date": "2026-08-28", "close": 83.4}, {"date": "2026-09-04", "close": 91.48}, {"date": "2026-09-11", "close": 100.05}, {"date": "2026-09-18", "close": 100.3}, {"date": "2026-09-25", "close": 92.41}, {"date": "2026-10-02", "close": 91.11}, {"date": "2026-10-09", "close": 91.85}, {"date": "2026-10-16", "close": 101.41}, {"date": "2026-10-23", "close": 103.27}, {"date": "2026-10-30", "close": 104.12}, {"date": "2026-11-06", "close": 90.83}, {"date": "2026-11-13", "close": 88.56}, {"date": "2026-11-20", "close": 83.98}, {"date": "2026-11-27", "close": 83.08}, {"date": "2026-12-04", "close": 83.15}, {"date": "2026-12-11", "close": 77.2}, {"date": "2026-12-18", "close": 81.25}, {"date": "2026-12-24", "close": 80.93}, {"date": "2026-12-29", "close": 80.11}]	27	weekly
-BZ=F	6mo	[{"date": "2026-07-02", "close": 71.8}, {"date": "2026-07-10", "close": 76.01}, {"date": "2026-07-17", "close": 88.1}, {"date": "2026-07-24", "close": 96.78}, {"date": "2026-07-31", "close": 90.12}, {"date": "2026-08-07", "close": 83.55}, {"date": "2026-08-14", "close": 88.52}, {"date": "2026-08-21", "close": 94.39}, {"date": "2026-08-28", "close": 89.31}, {"date": "2026-09-04", "close": 96.28}, {"date": "2026-09-11", "close": 104.61}, {"date": "2026-09-18", "close": 103.87}, {"date": "2026-09-25", "close": 104.32}, {"date": "2026-10-02", "close": 102.25}, {"date": "2026-10-09", "close": 104.72}, {"date": "2026-10-16", "close": 109.86}, {"date": "2026-10-23", "close": 116.72}, {"date": "2026-10-30", "close": 117.64}, {"date": "2026-11-06", "close": 98.32}, {"date": "2026-11-13", "close": 95.84}, {"date": "2026-11-20", "close": 92.57}, {"date": "2026-11-27", "close": 95.44}, {"date": "2026-12-04", "close": 91.63}, {"date": "2026-12-11", "close": 84.77}, {"date": "2026-12-18", "close": 90.02}, {"date": "2026-12-24", "close": 90.8}, {"date": "2026-12-29", "close": 88.36}]	27	weekly
+date	open	high	low	close	volume
+2026-07-02T00:00:00-04:00	1200	1261.9	1200	1261.9	0
+2026-07-10T00:00:00-04:00	1260.4	1270.6	1213.4	1266.3	0
+2026-07-17T00:00:00-04:00	1242.7	1298.6	1242.7	1244	0
+2026-07-24T00:00:00-04:00	1261	1302.9	1246.7	1246.7	0
+2026-07-31T00:00:00-04:00	1289.6	1302.2	1244.5	1275.6	15
+2026-08-07T00:00:00-04:00	1250.9	1378	1250.9	1374.1	8
+2026-08-14T00:00:00-04:00	1377.2	1377.2	1322.5	1322.5	7
+2026-08-21T00:00:00-04:00	1334.1	1348.5	1291.2	1348.5	0
+2026-08-28T00:00:00-04:00	1361.8	1469.5	1325.1	1428.6	2997
+2026-09-04T00:00:00-04:00	1398.5	1426	1317.2	1390.1	119
+2026-09-11T00:00:00-04:00	1399.5	1404	1281.3	1310.9	12
+2026-09-18T00:00:00-04:00	1294.6	1306.2	1289.2	1306.2	2
+2026-09-25T00:00:00-04:00	1302.9	1302.9	1257.9	1263.7	2
+2026-10-02T00:00:00-04:00	1219	1219.5	1161.1	1161.1	26
+2026-10-09T00:00:00-04:00	1167.2	1167.2	1114.9	1140.5	5
+2026-10-16T00:00:00-04:00	1136.1	1136.1	1086.5	1113.3	20
+2026-10-23T00:00:00-04:00	1116.1	1116.1	1046.6	1046.6	0
+2026-10-30T00:00:00-04:00	1047.9	1047.9	984.6	984.6	13
+2026-11-06T00:00:00-05:00	965.1	1041	930	1014.1	0
+2026-11-13T00:00:00-05:00	1018.9	1043.7	989.7	1006	0
+2026-11-20T00:00:00-05:00	971.8	974.6	891.7	891.7	47
+2026-11-27T00:00:00-05:00	895.2	905	831.1	878.8	5557
+2026-12-04T00:00:00-05:00	888	966	871	956.3	26
+2026-12-11T00:00:00-05:00	940.6	940.6	898.8	898.8	19
+2026-12-18T00:00:00-05:00	870.3	913.2	855.7	908.1	5
+2026-12-24T00:00:00-05:00	903.9	920.6	886	920.6	1
+2026-12-30T00:00:00-05:00	910.5	921.5	881.5	900	3374
 ```
-successful_count: 2
-failed_count: 8
+data_points: 27
+bar_interval: weekly
+warnings: Resampled from 128 daily bars to 27 weekly bars to bound response size. These are NOT daily candles. For daily bars, request a period of 1mo or shorter, or pass an explicit start_date/end_date range.
+successful_count: 1
+failed_count: 9
+> Not: CL=F: No historical data for 'CL=F' (us) over 6mo
+> Not: BZ=F: No historical data for 'BZ=F' (us) over 6mo
 > Not: NG=F: No historical data for 'NG=F' (us) over 6mo
 > Not: RB=F: No historical data for 'RB=F' (us) over 6mo
 > Not: HO=F: No historical data for 'HO=F' (us) over 6mo
@@ -21,4 +54,3 @@ failed_count: 8
 > Not: SI=F: No historical data for 'SI=F' (us) over 6mo
 > Not: HG=F: No historical data for 'HG=F' (us) over 6mo
 > Not: PL=F: No historical data for 'PL=F' (us) over 6mo
-> Not: PA=F: No historical data for 'PA=F' (us) over 6mo

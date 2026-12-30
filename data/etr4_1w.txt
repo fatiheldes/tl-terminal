@@ -1,20 +1,20 @@
 ## metadata
-window: 2026-12-22 .. 2026-12-29
+window: 2026-12-23 .. 2026-12-30
 base_currency: USD
 fx_series: USD (borsapy/canlidoviz)
 resolved: EWJ=us, EWG=us, EWU=us, FXI=us, INDA=us, EWZ=us, EWW=us, TUR=us, EWY=us, EZU=us
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-EWU	us	USD	last	2026-12-22	2026-12-28	45.67	46.49	0.0216	0.018
-EWG	us	USD	last	2026-12-22	2026-12-28	40.3	40.92	0.019	0.0154
-EZU	us	USD	last	2026-12-22	2026-12-28	63.63	64.48	0.017	0.0134
-EWW	us	USD	last	2026-12-22	2026-12-28	70.65	71.35	0.0135	0.0099
-TUR	us	USD	last	2026-12-22	2026-12-28	27.53	27.76	0.012	0.0084
-FXI	us	USD	last	2026-12-22	2026-12-28	31.2	31.42	0.0107	0.0071
-EWZ	us	USD	last	2026-12-22	2026-12-28	29.94	30.12	0.0096	0.006
-EWY	us	USD	last	2026-12-22	2026-12-28	124.61	124.96	0.0064	0.0028
-EWJ	us	USD	last	2026-12-22	2026-12-28	89.46	89.5	0.004	0.0004
-INDA	us	USD	last	2026-12-22	2026-12-28	52.29	51.74	-0.007	-0.0105
+TUR	us	USD	last	2026-12-23	2026-12-29	27.58	28.73	0.0455	0.0417
+EWW	us	USD	last	2026-12-23	2026-12-29	71.05	71.18	0.0055	0.0018
+EWG	us	USD	last	2026-12-23	2026-12-29	40.69	40.76	0.0054	0.0017
+EZU	us	USD	last	2026-12-23	2026-12-29	64.08	64.14	0.0046	0.0009
+EWZ	us	USD	last	2026-12-23	2026-12-29	30.23	30.25	0.0043	0.0007
+EWU	us	USD	last	2026-12-23	2026-12-29	46.11	46.14	0.0043	0.0007
+EWJ	us	USD	last	2026-12-23	2026-12-29	89.84	89.66	0.0017	-0.002
+FXI	us	USD	last	2026-12-23	2026-12-29	31.52	31.21	-0.0062	-0.0098
+INDA	us	USD	last	2026-12-23	2026-12-29	52.26	51.54	-0.0102	-0.0138
+EWY	us	USD	last	2026-12-23	2026-12-29	127.34	124.86	-0.0159	-0.0195
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.

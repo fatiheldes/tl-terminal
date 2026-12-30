@@ -1,21 +1,21 @@
 ## metadata
-window: 2025-12-29 .. 2026-12-29
+window: 2025-12-30 .. 2026-12-30
 base_currency: USD
 fx_series: USD (borsapy/canlidoviz)
 resolved: ARCC=us, OBDC=us, BXSL=us, FSK=fund, MAIN=us, HTGC=us, GBDC=us, PSEC=us, BIZD=us, PSP=us
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-FSK	fund	TRY	nav	2025-12-29	2026-12-28	4.8058	6.9315	0.4423	0.1989
-MAIN	us	USD	last	2025-12-29	2026-12-28	59.75	60.38	0.2157	0.0105
-ARCC	us	USD	last	2025-12-29	2026-12-28	20.17	18.4	0.0975	-0.0878
-BIZD	us	USD	last	2025-12-29	2026-12-28	14.08	12.27	0.0484	-0.1286
-GBDC	us	USD	last	2025-12-29	2026-12-28	13.5	11.71	0.0435	-0.1326
-HTGC	us	USD	last	2025-12-29	2026-12-28	18.73	16.17	0.0386	-0.1367
-PSP	us	USD	last	2025-12-29	2026-12-28	67.57	58.27	0.0374	-0.1376
-OBDC	us	USD	last	2025-12-29	2026-12-28	12.67	10.72	0.0179	-0.1539
-BXSL	us	USD	last	2025-12-29	2026-12-28	27.12	22.31	-0.0103	-0.1774
-PSEC	us	USD	last	2025-12-29	2026-12-28	2.49	1.26	-0.3912	-0.494
+FSK	fund	TRY	nav	2025-12-30	2026-12-29	4.8107	6.9386	0.4423	0.1984
+MAIN	us	USD	last	2025-12-30	2026-12-29	60.18	60.12	0.2024	-0.001
+ARCC	us	USD	last	2025-12-30	2026-12-29	20.29	18.25	0.0826	-0.1005
+GBDC	us	USD	last	2025-12-30	2026-12-29	13.54	11.72	0.0418	-0.1344
+PSP	us	USD	last	2025-12-30	2026-12-29	67.33	57.95	0.0359	-0.1393
+HTGC	us	USD	last	2025-12-30	2026-12-29	18.79	16.13	0.0332	-0.1416
+OBDC	us	USD	last	2025-12-30	2026-12-29	12.76	10.72	0.0112	-0.1599
+BIZD	us	USD	last	2025-12-30	2026-12-29	14.16	11.84	0.0064	-0.1638
+BXSL	us	USD	last	2025-12-30	2026-12-29	27.2	22.37	-0.0101	-0.1776
+PSEC	us	USD	last	2025-12-30	2026-12-29	2.55	1.2	-0.4336	-0.5294
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.
 > Not: FSK: Fund rows are keyed on their valuation date (the previous trading day), not TEFAS's publication date. A fund's freshest NAV always trails the freshest stock close by one trading day.
