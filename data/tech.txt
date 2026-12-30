@@ -1,7 +1,7 @@
 ## metadata
 market: bist
 symbols: XU100, THYAO, GARAN, AKBNK, YKBNK, ASELS, KCHOL, BIMAS, TUPRS, SISE
-timestamp: 2026-12-30T15:29:33.210841
+timestamp: 2026-12-30T17:56:47.710983
 source: mixed
 successful_count: 10
 failed_count: 0
