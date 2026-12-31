@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: USDINR=X, USDPLN=X, USDHUF=X, USDCZK=X, USDKRW=X, USDIDR=X, USDCLP=X, USDCOP=X, EURTRY=X, DX-Y.NYB
-timestamp: 2026-12-29T15:27:23.028608
+timestamp: 2026-12-31T14:55:02.509560
 source: mixed
 successful_count: 2
 failed_count: 8
@@ -9,16 +9,16 @@ tickers: USDINR=X, USDPLN=X, USDHUF=X, USDCZK=X, USDKRW=X, USDIDR=X, USDCLP=X, U
 ## data
 ```tsv
 symbol	period	data	data_points	bar_interval
-USDCZK=X	6mo	[{"date": "2026-07-03", "close": 21.1706}, {"date": "2026-07-10", "close": 21.1915}, {"date": "2026-07-17", "close": 21.143}, {"date": "2026-07-24", "close": 21.2531}, {"date": "2026-07-31", "close": 20.988}, {"date": "2026-08-07", "close": 21.0121}, {"date": "2026-08-14", "close": 20.978}, {"date": "2026-08-21", "close": 20.6355}, {"date": "2026-08-28", "close": 20.6867}, {"date": "2026-09-04", "close": 20.7771}, {"date": "2026-09-11", "close": 20.8729}, {"date": "2026-09-18", "close": 21.172}, {"date": "2026-09-25", "close": 21.4424}, {"date": "2026-10-02", "close": 21.7372}, {"date": "2026-10-09", "close": 21.7296}, {"date": "2026-10-16", "close": 21.692}, {"date": "2026-10-23", "close": 21.6075}, {"date": "2026-10-30", "close": 21.756}, {"date": "2026-11-06", "close": 21.6587}, {"date": "2026-11-13", "close": 22.0398}, {"date": "2026-11-20", "close": 22.257}, {"date": "2026-11-27", "close": 22.246}, {"date": "2026-12-04", "close": 22.49}, {"date": "2026-12-11", "close": 22.7379}, {"date": "2026-12-18", "close": 22.818}, {"date": "2026-12-24", "close": 22.898}, {"date": "2026-12-29", "close": 22.9629}]	27	weekly
-DX-Y.NYB	6mo	[{"date": "2026-07-02", "close": 100.86}, {"date": "2026-07-10", "close": 100.97}, {"date": "2026-07-17", "close": 100.75}, {"date": "2026-07-24", "close": 101.47}, {"date": "2026-07-31", "close": 99.8}, {"date": "2026-08-07", "close": 99.6}, {"date": "2026-08-14", "close": 99.67}, {"date": "2026-08-21", "close": 98.8}, {"date": "2026-08-28", "close": 99.7}, {"date": "2026-09-04", "close": 99.16}, {"date": "2026-09-11", "close": 99.12}, {"date": "2026-09-18", "close": 100.22}, {"date": "2026-09-25", "close": 100.97}, {"date": "2026-10-02", "close": 101.93}, {"date": "2026-10-09", "close": 102.21}, {"date": "2026-10-16", "close": 101.84}, {"date": "2026-10-23", "close": 101.81}, {"date": "2026-10-30", "close": 101.88}, {"date": "2026-11-06", "close": 102.3}, {"date": "2026-11-13", "close": 103.41}, {"date": "2026-11-20", "close": 103.81}, {"date": "2026-11-27", "close": 104.01}, {"date": "2026-12-04", "close": 104.9}, {"date": "2026-12-11", "close": 105.51}, {"date": "2026-12-18", "close": 106.29}, {"date": "2026-12-24", "close": 106.06}, {"date": "2026-12-29", "close": 106.42}]	27	weekly
+EURTRY=X	6mo	[{"date": "2026-07-03", "close": 53.2907}, {"date": "2026-07-10", "close": 53.6943}, {"date": "2026-07-17", "close": 53.8641}, {"date": "2026-07-24", "close": 53.7299}, {"date": "2026-07-31", "close": 54.7134}, {"date": "2026-08-07", "close": 54.8427}, {"date": "2026-08-14", "close": 55.2353}, {"date": "2026-08-21", "close": 56.1606}, {"date": "2026-08-28", "close": 55.9147}, {"date": "2026-09-04", "close": 56.301}, {"date": "2026-09-11", "close": 56.4045}, {"date": "2026-09-18", "close": 55.9096}, {"date": "2026-09-25", "close": 55.6852}, {"date": "2026-10-02", "close": 55.2318}, {"date": "2026-10-09", "close": 55.3236}, {"date": "2026-10-16", "close": 55.5666}, {"date": "2026-10-23", "close": 55.8499}, {"date": "2026-10-30", "close": 55.8569}, {"date": "2026-11-06", "close": 56.3392}, {"date": "2026-11-13", "close": 55.6043}, {"date": "2026-11-20", "close": 55.4925}, {"date": "2026-11-27", "close": 55.7263}, {"date": "2026-12-04", "close": 55.1474}, {"date": "2026-12-11", "close": 55.127}, {"date": "2026-12-18", "close": 55.1897}, {"date": "2026-12-24", "close": 55.0975}, {"date": "2026-12-31", "close": 54.8346}]	27	weekly
+DX-Y.NYB	6mo	[{"date": "2026-07-02", "close": 100.86}, {"date": "2026-07-10", "close": 100.97}, {"date": "2026-07-17", "close": 100.75}, {"date": "2026-07-24", "close": 101.47}, {"date": "2026-07-31", "close": 99.8}, {"date": "2026-08-07", "close": 99.6}, {"date": "2026-08-14", "close": 99.67}, {"date": "2026-08-21", "close": 98.8}, {"date": "2026-08-28", "close": 99.7}, {"date": "2026-09-04", "close": 99.16}, {"date": "2026-09-11", "close": 99.12}, {"date": "2026-09-18", "close": 100.22}, {"date": "2026-09-25", "close": 100.97}, {"date": "2026-10-02", "close": 101.93}, {"date": "2026-10-09", "close": 102.21}, {"date": "2026-10-16", "close": 101.84}, {"date": "2026-10-23", "close": 101.81}, {"date": "2026-10-30", "close": 101.88}, {"date": "2026-11-06", "close": 102.3}, {"date": "2026-11-13", "close": 103.41}, {"date": "2026-11-20", "close": 103.81}, {"date": "2026-11-27", "close": 104.01}, {"date": "2026-12-04", "close": 104.9}, {"date": "2026-12-11", "close": 105.51}, {"date": "2026-12-18", "close": 106.29}, {"date": "2026-12-24", "close": 106.06}, {"date": "2026-12-31", "close": 107.194}]	27	weekly
 ```
 successful_count: 2
 failed_count: 8
 > Not: USDINR=X: No historical data for 'USDINR=X' (us) over 6mo
 > Not: USDPLN=X: No historical data for 'USDPLN=X' (us) over 6mo
 > Not: USDHUF=X: No historical data for 'USDHUF=X' (us) over 6mo
+> Not: USDCZK=X: No historical data for 'USDCZK=X' (us) over 6mo
 > Not: USDKRW=X: No historical data for 'USDKRW=X' (us) over 6mo
 > Not: USDIDR=X: No historical data for 'USDIDR=X' (us) over 6mo
 > Not: USDCLP=X: No historical data for 'USDCLP=X' (us) over 6mo
 > Not: USDCOP=X: No historical data for 'USDCOP=X' (us) over 6mo
-> Not: EURTRY=X: No historical data for 'EURTRY=X' (us) over 6mo

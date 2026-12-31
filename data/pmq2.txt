@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ARCC, OBDC, BXSL, FSK, MAIN, HTGC, GBDC, PSEC, BIZD, PSP
-timestamp: 2026-12-31T14:21:30.317677
+timestamp: 2026-12-31T14:54:08.876923
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
-symbol	name	market	currency	current_price	previous_close	change_percent	volume	market_cap	pe_ratio	pb_ratio	roe	dividend_yield	week_52_high	week_52_low	avg_volume	beta
-ARCC	Ares Capital Corporation	us	USD	17.96	17.9896	-0.16	7332600	12970621053.8908	14.72	0.93	0.0619	10.69	21.14	17.4	4902260	0.636
-OBDC	Blue Owl Capital Corporation	us	USD	10.46	10.4983	-0.36	5885300	5125710074.0131	15.38	0.73	0.0466	12.72	12.79	9.813	4633973	0.67
-BXSL	Blackstone Secured Lending Fund	us	USD	21.94	21.91	0.14	3155700	5118263919.4874	18.28	0.87	0.0457	14.04	27.065	21.5	1868071	0.451
-FSK	FS KKR Capital Corp.	us	USD	10.71	10.6	1.04	4192700	2929535880.7444		0.59	-0.0913	16.43	15.09	9.72	2468003	0.91
-MAIN	Main Street Capital Corporation	us	USD	59.76	59.78	-0.03	451100	5608272837.7616	12.32	1.75	0.1448	7.43	65.23	48.95	494258	0.72
-HTGC	Hercules Capital, Inc.	us	USD	15.92	16.1534	-1.44	1304800	3017616846.7814	8.51	1.28	0.1582	11.81	19.03	13.7	1314350	0.753
-GBDC	Golub Capital BDC, Inc.	us	USD	11.46	11.72	-2.22	2769500	2957967987.7862	30.97	0.82	0.0251	11.52	13.99	11.19	1511157	0.444
-PSEC	Prospect Capital Corporation	us	USD	1.16	1.16	-0	5669600	659882295.2521		0.22	0.012	36.21	3.13	1.03	8039112	0.881
-BIZD	VanEck BDC Income ETF	us	USD	11.68	11.75	-0.6	5779700		12.61			12.65	14.67	11.54	2910465	
-PSP	Invesco Global Listed Private Equity ETF	us	USD	57.5	57.95	-0.78	16900		14.46			5.25	70.49	54.12	38088	
+symbol	name	market	currency	current_price	previous_close	change_percent	volume	week_52_high	week_52_low	market_cap
+		us	USD	17.785	17.98	-1.08	772858	21.14	17.4	
+		us	USD	10.08	10.4682	-3.71	645583	12.79	9.813	
+		us	USD	20.97	21.91	-4.29	345393	27.065	21.5	4891977587.2662
+		us	USD	10.56	10.6	-0.38	182054	15.09	9.72	
+		us	USD	59.335	59.78	-0.74	40259	65.23	48.95	
+		us	USD	15.7633	15.96	-1.23	118280	19.03	13.7	2987914524.9961
+		us	USD	11.425	11.4577	-0.29	281674	13.99	11.19	
+		us	USD	1.14	1.16	-1.72	814876	3.13	1.03	648505024.8223
+		us	USD	11.56	11.75	-1.62	501488	14.67	11.54	
+		us	USD	57.22			1886	70.49	54.12	
 ```

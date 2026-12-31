@@ -1,37 +1,19 @@
 ## metadata
 market: us
 symbols: BDRY, BWET, ZIM, MATX, DAC, SBLK, FRO
-timestamp: 2026-12-29T15:27:20.037563
+timestamp: 2026-12-31T14:55:00.273638
 source: mixed
-successful_count: 1
-failed_count: 6
+successful_count: 2
+failed_count: 5
 tickers: BDRY, BWET, ZIM, MATX, DAC, SBLK, FRO
 ## data
-symbol: BWET
-period: 1y
-### data
 ```tsv
-date	open	high	low	close	volume
-2025-12-31T00:00:00-05:00	20.47	21.03	18.8	19.265	61800
-2026-01-30T00:00:00-05:00	18.97	37.5	18.33	36.71	440600
-2026-02-27T00:00:00-05:00	35.56	60.1	33.26	57.3	997000
-2026-03-31T00:00:00-04:00	73.93	126.46	52.99	98.5	3308100
-2026-04-30T00:00:00-04:00	110.28	179.9	104	163.34	2493400
-2026-05-29T00:00:00-04:00	164.23	216.5	145.5	158.86	2641100
-2026-06-30T00:00:00-04:00	157.22	223.03	127	148.38	3031700
-2026-07-31T00:00:00-04:00	144.59	275	144.59	268.49	3347500
-2026-08-31T00:00:00-04:00	263.9	484.84	251.8	416.72	6509700
-2026-09-30T00:00:00-04:00	437.41	872.14	434.32	803	4397800
-2026-10-30T00:00:00-04:00	801.39	1051.939	786.255	968.92	2104200
-2026-11-30T00:00:00-05:00	900.81	930.125	514.01	846.81	1443100
-2026-12-29T00:00:00-05:00	851.05	860	540	774.9999	800052
+symbol	period	data	data_points	bar_interval
+BDRY	1y	[{"date": "2025-12-31", "close": 8.77}, {"date": "2026-01-30", "close": 11.53}, {"date": "2026-02-27", "close": 12.07}, {"date": "2026-03-31", "close": 9.97}, {"date": "2026-04-30", "close": 11.72}, {"date": "2026-05-29", "close": 12.94}, {"date": "2026-06-30", "close": 11.87}, {"date": "2026-07-31", "close": 13.42}, {"date": "2026-08-31", "close": 15.47}, {"date": "2026-09-30", "close": 14.55}, {"date": "2026-10-30", "close": 12.19}, {"date": "2026-11-30", "close": 13.01}, {"date": "2026-12-31", "close": 15.6}]	13	monthly
+BWET	1y	[{"date": "2025-12-31", "close": 19.265}, {"date": "2026-01-30", "close": 36.71}, {"date": "2026-02-27", "close": 57.3}, {"date": "2026-03-31", "close": 98.5}, {"date": "2026-04-30", "close": 163.34}, {"date": "2026-05-29", "close": 158.86}, {"date": "2026-06-30", "close": 148.38}, {"date": "2026-07-31", "close": 268.49}, {"date": "2026-08-31", "close": 416.72}, {"date": "2026-09-30", "close": 803.0}, {"date": "2026-10-30", "close": 968.92}, {"date": "2026-11-30", "close": 846.81}, {"date": "2026-12-31", "close": 842.65}]	13	monthly
 ```
-data_points: 13
-bar_interval: monthly
-warnings: Resampled from 252 daily bars to 13 monthly bars to bound response size. These are NOT daily candles. For daily bars, request a period of 1mo or shorter, or pass an explicit start_date/end_date range.
-successful_count: 1
-failed_count: 6
-> Not: BDRY: No historical data for 'BDRY' (us) over 1y
+successful_count: 2
+failed_count: 5
 > Not: ZIM: No historical data for 'ZIM' (us) over 1y
 > Not: MATX: No historical data for 'MATX' (us) over 1y
 > Not: DAC: No historical data for 'DAC' (us) over 1y

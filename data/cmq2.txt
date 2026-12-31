@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ZC=F, ZW=F, ZS=F, KC=F, SB=F, CC=F, CT=F, LE=F, ALI=F, TTF=F
-timestamp: 2026-12-31T14:21:01.280562
+timestamp: 2026-12-31T14:53:39.018207
 source: yfinance
 successful_count: 9
 failed_count: 1
 ## data
 ```tsv
-symbol	name	market	currency	current_price	previous_close	change_percent	volume	week_52_high	week_52_low	avg_volume
-ZC=F	ZC=F	us	USX	442.75	444	-0.28	0	544.5	398.5	186140
-ZW=F	ZW=F	us	USX	548.25	551	-0.5	0	775.75	501.5	66112
-ZS=F	ZS=F	us	USX	1272	1260.25	0.93	0	1332.25	1022	115883
-KC=F	KC=F	us	USX	283	275.35	2.78	2860	383.85	242.7	10732
-SB=F	SB=F	us	USX	17.08	16.95	0.77	20753	21.29	13.22	69275
-CC=F	CC=F	us	USD	5178	5305	-2.39	6159	5287	5155	12089
-LE=F	LE=F	us	USX	228.075	226.125	0.86	0	258.725	209.575	9671
-ALI=F	ALI=F	us	USD	2570.75	2571	-0.01	0	4195	2567.25	0
-TTF=F	TTF=F	us	EUR	66.615	63.918	4.22	0	103.944	27.15	201
+symbol	name	market	currency	current_price	volume	week_52_high	week_52_low	previous_close	change_percent
+		us	USX	442.75	0	544.5	398.5		
+		us	USX	548.25	0	775.75	501.5		
+		us	USX	1272	0	1332.25	1022		
+		us	USX	283.85	3332	383.85	242.7	275.35	3.09
+		us	USX	17.14	22724	21.29	13.22	16.95	1.12
+		us	USD	5169	7241	5287	5152	5305	-2.56
+		us	USX	228.075	0	258.725	209.575		
+		us	USD	2570.75	0	4195	2567.25		
+		us	EUR	66.615	0	103.944	27.15		
 ```
-> Not: CT=F: no price published
+> Not: : no price published
