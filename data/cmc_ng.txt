@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: NGG27.NYM, NGH27.NYM, NGJ27.NYM, NGK27.NYM, NGM27.NYM, NGQ27.NYM, NGU27.NYM, NGX27.NYM, NGZ27.NYM, NGG28.NYM
-timestamp: 2026-12-31T15:52:54.342934
+timestamp: 2026-12-31T18:04:53.539680
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	previous_close	change_percent	volume	week_52_high	week_52_low	avg_volume
-NGG27.NYM	Natural Gas Feb 27	us	USD	2.66	2.748	-3.2	0	5.009	2.69	67606
-NGH27.NYM	Natural Gas Mar 27	us	USD	2.097	2.142	-2.1	0	3.864	2.132	53614
-NGJ27.NYM	Natural Gas Apr 27	us	USD	2.106	2.143	-1.73	0	3.43	2.135	34816
-NGK27.NYM	Natural Gas May 27	us	USD	2.194	2.229	-1.57	0	3.426	2.221	20222
-NGM27.NYM	Natural Gas Jun 27	us	USD	2.403	2.435	-1.31	0	3.553	2.421	10587
-NGQ27.NYM	Natural Gas Aug 27	us	USD	2.801	2.836	-1.23	0	3.768	2.817	6454
-NGU27.NYM	Natural Gas Sep 27	us	USD	2.795	2.831	-1.27	0	3.745	2.81	6697
-NGX27.NYM	Natural Gas Nov 27	us	USD	3.172	3.2	-0.88	0	4.062	3.18	6358
-NGZ27.NYM	Natural Gas Dec 27	us	USD	3.869			0	4.769	3.836	
-NGG28.NYM	Natural Gas Feb 28	us	USD	3.966	3.99	-0.6	0	4.493	3.89	2252
+NGG27.NYM	Natural Gas Feb 27	us	USD	2.674	2.748	-2.69	0	5.009	2.69	67606
+NGH27.NYM	Natural Gas Mar 27	us	USD	2.106	2.142	-1.68	0	3.864	2.132	53614
+NGJ27.NYM	Natural Gas Apr 27	us	USD	2.111	2.143	-1.49	0	3.43	2.135	34816
+NGK27.NYM	Natural Gas May 27	us	USD	2.196	2.229	-1.48	0	3.426	2.221	20222
+NGM27.NYM	Natural Gas Jun 27	us	USD	2.404	2.435	-1.27	0	3.553	2.421	10587
+NGQ27.NYM	Natural Gas Aug 27	us	USD	2.806	2.836	-1.06	0	3.768	2.817	6454
+NGU27.NYM	Natural Gas Sep 27	us	USD	2.799	2.831	-1.13	0	3.745	2.81	6697
+NGX27.NYM	Natural Gas Nov 27	us	USD	3.179	3.2	-0.66	0	4.062	3.18	6358
+NGZ27.NYM	Natural Gas Dec 27	us	USD	3.878	3.897	-0.49	0	4.769	3.836	6178
+NGG28.NYM	Natural Gas Feb 28	us	USD	3.972	3.99	-0.45	0	4.493	3.89	2252
 ```

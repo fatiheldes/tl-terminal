@@ -2,7 +2,7 @@
 market: fx
 symbols: calendar
 source: doviz.com
-timestamp: 2026-12-31T15:51:50.320677
+timestamp: 2026-12-31T18:04:31.912503
 period: this_week
 start_date: 2026-12-28
 end_date: 2027-01-03
