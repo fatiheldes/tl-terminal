@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: CLG27.NYM, CLH27.NYM, CLJ27.NYM, CLK27.NYM, CLM27.NYM, CLN27.NYM, CLV27.NYM, CLF28.NYM, CLN28.NYM
-timestamp: 2026-12-31T21:20:30.780653
+timestamp: 2026-12-31T22:05:42.984947
 source: yfinance
 successful_count: 9
 failed_count: 0

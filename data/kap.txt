@@ -1,6 +1,6 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2027-01-01 00:19 Istanbul
+updated: 2027-01-01 01:05 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
