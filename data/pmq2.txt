@@ -1,21 +1,21 @@
 ## metadata
 market: us
 symbols: ARCC, OBDC, BXSL, FSK, MAIN, HTGC, GBDC, PSEC, BIZD, PSP
-timestamp: 2026-12-31T14:54:08.876923
+timestamp: 2026-12-31T15:56:16.964612
 source: yfinance
 successful_count: 10
 failed_count: 0
 ## data
 ```tsv
-symbol	name	market	currency	current_price	previous_close	change_percent	volume	week_52_high	week_52_low	market_cap
-		us	USD	17.785	17.98	-1.08	772858	21.14	17.4	
-		us	USD	10.08	10.4682	-3.71	645583	12.79	9.813	
-		us	USD	20.97	21.91	-4.29	345393	27.065	21.5	4891977587.2662
-		us	USD	10.56	10.6	-0.38	182054	15.09	9.72	
-		us	USD	59.335	59.78	-0.74	40259	65.23	48.95	
-		us	USD	15.7633	15.96	-1.23	118280	19.03	13.7	2987914524.9961
-		us	USD	11.425	11.4577	-0.29	281674	13.99	11.19	
-		us	USD	1.14	1.16	-1.72	814876	3.13	1.03	648505024.8223
-		us	USD	11.56	11.75	-1.62	501488	14.67	11.54	
-		us	USD	57.22			1886	70.49	54.12	
+symbol	name	market	currency	current_price	previous_close	change_percent	volume	market_cap	pe_ratio	pb_ratio	roe	dividend_yield	week_52_high	week_52_low	avg_volume	beta
+ARCC	Ares Capital Corporation	us	USD	17.815	17.98	-0.92	1543773	12865903829.6887	14.6	0.92	0.0619	10.69	21.14	17.4	4902260	0.636
+OBDC	Blue Owl Capital Corporation	us	USD	10.1208	10.4682	-3.32	1784986	4959492009.7263	14.88	0.71	0.0466	12.72	12.79	9.813	4633973	0.67
+BXSL	Blackstone Secured Lending Fund	us	USD	20.915	21.91	-4.54	1236875	4879147308.8534	17.43	0.83	0.0457	14.04	27.065	21.5	1868071	0.451
+FSK	FS KKR Capital Corp.	us	USD	10.57	10.6	-0.28	547357	2891241200.2944		0.58	-0.0913	16.43	15.09	9.72	2468003	0.91
+MAIN	Main Street Capital Corporation	us	USD	59.36	59.78	-0.7	105272	5570734411.3594	12.24	1.73	0.1448	7.43	65.23	48.95	494258	0.72
+HTGC	Hercules Capital, Inc.	us	USD	15.815	15.96	-0.91	365736	2997714129.2022	8.46	1.27	0.1582	11.81	19.03	13.7	1314350	0.753
+GBDC	Golub Capital BDC, Inc.	us	USD	11.48	11.4577	0.19	823914	2963130107.5655	31.03	0.82	0.0251	11.52	13.99	11.19	1511157	0.444
+PSEC	Prospect Capital Corporation	us	USD	1.1315	1.16	-2.46	1838407	643669691.6711		0.21	0.012	36.21	3.13	1.03	8039112	0.881
+BIZD	VanEck BDC Income ETF	us	USD	11.575	11.75	-1.49	1254053		12.5			12.65	14.67	11.54	2910465	
+PSP	Invesco Global Listed Private Equity ETF	us	USD	56.875	57.49	-1.07	4174		14.3			5.25	70.49	54.12	38088	
 ```
