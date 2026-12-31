@@ -2,16 +2,16 @@
 market: fx
 symbols: calendar
 source: doviz.com
-timestamp: 2026-12-31T18:04:31.912503
+timestamp: 2026-12-31T21:20:17.551038
 period: this_week
 start_date: 2026-12-28
 end_date: 2027-01-03
 ## events
-```tsv
-date	time	country	event	importance	actual	previous
-2026-12-30	10:00	TR	İşsizlik Oranı	high	%9,3	%8,4
-2026-12-31	04:30	CN	NBS İmalat PMI	high	49,5	49,4
-2026-12-31	10:00	TR	Dış Ticaret Dengesi (Final)	high	-10,42	-6,71
-```
-> Not: 63 events below importance='high' are not shown; pass importance='low' to include them.
-> Not: The source currently covers 2026-12-01 to 2026-12-31; nothing outside it is included.
+date: 2027-01-01
+time: 11:00
+country: TR
+event: Dış Ticaret Dengesi (Öncü)
+importance: high
+previous: -10,4
+> Not: 5 events below importance='high' are not shown; pass importance='low' to include them.
+> Not: The source currently covers 2027-01-01 to 2027-01-21; nothing outside it is included.
