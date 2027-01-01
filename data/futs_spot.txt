@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^NDX
-timestamp: 2027-01-01T15:59:02.742172
+timestamp: 2027-01-01T18:28:11.099845
 source: yfinance
 successful_count: 1
 failed_count: 0

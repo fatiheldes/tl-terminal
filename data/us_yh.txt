@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^IRX, ^FVX, ^TNX, ^TYX
-timestamp: 2027-01-01T15:20:40.738704
+timestamp: 2027-01-01T18:29:39.409864
 source: mixed
 successful_count: 4
 failed_count: 0
