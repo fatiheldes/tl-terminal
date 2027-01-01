@@ -1,6 +1,6 @@
 ## metadata
 source: Google Haberler aramasıyla KAP açıklamalarını konu alan haberler (başlıklar yayımlandığı gibi)
-updated: 2027-01-01 18:18 Istanbul
+updated: 2027-01-01 18:58 Istanbul
 ## data
 ```tsv
 date	time	code	type	summary	source	url
@@ -14,6 +14,7 @@ date	time	code	type	summary	source	url
 2026-12-31	03:21	EKGYO	Yeni iş	Emlak Konut, Edremit Eminpaşa ihalesi 2. oturum sonucunu KAP’a bildirdi..	EmlakDream	https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnhaRGVpeFlkUUhRTkhWVEljZmRVdnlGLTZEWG5hTHBTWWxxcHBMVS1VQjdrb0lKYzJZMmM0RnVGamZVSUxkRkRaMm9ITFZ3cFJjRzhwLTJkMlhYUWhkMVQ2Xy1HWmFqOGxYQnhUaDJzMExuNUlZTHlFWGZQak1heVd4RlJEWG9HdE5RQjVkZThIT0VLdmZsTmN3WU0?oc=5
 2026-12-30	21:30	HEKTS	Diğer	OYAK'tan HEKTS Payları İçin KAP'a Yeni Alım Satım Bildirimi	Dosya Haber	https://news.google.com/rss/articles/CBMinwFBVV95cUxONWpFM0x2a1E2V1JmSjBHalJiWnEzUGhyZlFYWkhCbzJ3UWhEa2hWTGtFVEw4UkdxaFB4THBqbDZZdGhFWFVFSEVwUzlIV2ZmZTJTSjRZejl2RGptNkp1bmxYVFp6cC0xTFlxNEk4eDFNNUZCRkg5YnZKcFdSbzBCdUhtdC1qelF3UC1RMnA4eXJ0dERPVG9McVFKU3dVTU0?oc=5
 2026-12-30	18:29	ZRGYO	Finansman	***ZRGYO*** ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. (İhraç Tavanına İlişkin Bildirim)	CNN Türk Finans	https://news.google.com/rss/articles/CBMikAFBVV95cUxNREd5aGJHOV9YQ2FFb2JkTmNpZEE2d3pUWjJnWEl6SU9EclF3dlNmVDI3QmF0U1MxMlNrbWNYenJGM21Ka3RQOUk2bjdoMDhHWmt0TDVrS0cwZ1ZNZW91X1hDZkVZT0lOLWltR3ZTUGpMT1c2ei1TemdaTm1CTXhIc1ctdkNtajhkREVPaktCVzU?oc=5
+2026-12-30	15:30	ENERY	Özel durum	***ENERY*** ENERYA ENERJİ A.Ş. (Özel Durum Açıklaması)	CNN Türk Finans	https://news.google.com/rss/articles/CBMijgFBVV95cUxPNkhKNUJ5U05GTmJtSVhteXVua1A0elp4VC1GbEl2R3psODE2ckFpbWJpMEoxcE1ZWHJ4QXhaUlZNb05Jc0xWNkl3ZEtUbWNFTmRzaUk0YTIyTGx3bHFlMlRjVEdyVUd0ZjhORm5NRE10bXFkRExQcWVrX3U5amRKcTBRci1GUnhmYjV3VmJR?oc=5
 2026-12-30	14:25	ISMEN	Finansman	***ISMEN* *IYM*** İŞ YATIRIM MENKUL DEĞERLER A.Ş. (Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren))	Bigpara	https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaFBYQVJVcFRvRERlNUZmZmJ1VV9TT2RXb2lYTDh0NTRGMkxyUi1CQW9ManJJakRTbXg0WFlzUTRvcWstckstOG5BVHpucDVHOEpZNkFnNlJkUGRtTHlBYUhWSmI2QUsxWkxSbXZQQVlGdXJrUTNwd1hHVFlJZUdZdUpHU24wclREYnFPa2w0MmxtcmdiS0VyZ29hZjczWXNNZ3hZeDRwOU1KQQ?oc=5
 2026-12-29	19:27	TSKB	Özel durum	***TSGYO*** TSKB GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. (Özel Durum Açıklaması)	CNN Türk Finans	https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlB4N0NfV2RRLXVVN2UwREg2UzBjZ3dKLXlVSjFMMDF2LXJQczV3aTRXSC1tVlBKRzVDbTB5Z29wX1pjTkN3bDhzcERoNlV5bnNnN1hjaHJTQXU2cVl3RHp1UWRqMHlVSGZrMk5mQ1o0c243dlJ6ZlJKLUtJdDdRN1FJRXZydTdkVlI0WWhZZw?oc=5
 2026-12-29	18:15	OTKAR	Sermaye	Otokar (OTKAR) Sermaye Artırımı Fon Kullanım Raporunu KAP’a Sundu	Finans Hattı	https://news.google.com/rss/articles/CBMikAFBVV95cUxQaUtGVWlOMUZxS0RySnZEcE4zc0tRRkZPZVRHdkVtVDRpdHREX3h4ZWZwMEU3Z2UwcTQwdXdvcHA1LXp0R3IzbDJRQWtxOUoyejFzRUctV2lBX3lqbHRtaVVFYVVjUHRzbnZaYzhJRkhGWGhDYTI2ZXh4SkxFeG9KWllrcnhpaGU3ODVKSzY5d1U?oc=5
