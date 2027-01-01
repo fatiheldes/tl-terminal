@@ -1,10 +1,10 @@
 ## metadata
 market: bist
 symbols: ISGYO, TRGYO, ZRGYO, OZKGY, ISGSY, GOZDE, HDFGS, VERTU, KLGYO, SNGYO
-timestamp: 2027-01-01T18:30:06.208268
+timestamp: 2027-01-01T21:40:54.714477
 source: borsapy
-successful_count: 9
-failed_count: 1
+successful_count: 10
+failed_count: 0
 ## data
 ```tsv
 symbol	name	market	currency	current_price	previous_close	change_percent	volume	market_cap	pb_ratio	dividend_yield	week_52_high	week_52_low	pe_ratio
@@ -17,5 +17,5 @@ GOZDE	GÖZDE GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.	bist	TRY	18.79	17.4
 HDFGS	HEDEF GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.	bist	TRY	1.18	1.2	-1.67	115024119	1333400000	0.3		4.2	0.81	5.6
 VERTU	VERUSATURK GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.	bist	TRY	28.22	26.7	5.69	671018	1467400000	0.3		49.06	19.5	
 KLGYO	KİLER GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	bist	TRY	3.4	3.4	0	3732807	4743000000	0.2		8.3	2.87	
+SNGYO	SİNPAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.	bist	TRY	2.44	2.4	1.67	25114236	9760000000	0.2		5.45	1.97	
 ```
-> Not: SNGYO: API Error: Failed to fetch quote for SNGYO: [Errno 104] Connection reset by peer

@@ -1,18 +1,18 @@
 ## metadata
 market: fx
 symbols: USD, EUR, GBP, CHF, JPY, gram-altin, BRENT
-timestamp: 2027-01-01T18:28:05.550934
+timestamp: 2027-01-01T21:39:57.116990
 source: borsapy
 successful_count: 1
 failed_count: 0
 ## rates
 ```tsv
 symbol	name	last	currency	as_of
-USD	ABD Doları / US Dollar	51.8326	TRY	2026-12-31
-EUR	Euro / Avro	54.659	TRY	2026-12-31
-GBP	İngiliz Sterlini / British Pound	65.7797	TRY	2026-12-31
-CHF	İsviçre Frangı / Swiss Franc	59.2722	TRY	2026-12-31
-JPY	Japon Yeni / Japanese Yen	31.8561	TRY	2026-12-31
-gram-altin	Gram Altın / Gold per gram	5951.06	TRY	2026-12-31
-BRENT	Brent Petrol / Brent crude oil	90.11	USD	2026-12-31
+USD	ABD Doları / US Dollar	51.8418	TRY	2027-01-01
+EUR	Euro / Avro	55.2974	TRY	2027-01-01
+GBP	İngiliz Sterlini / British Pound	65.8342	TRY	2027-01-01
+CHF	İsviçre Frangı / Swiss Franc	59.3767	TRY	2027-01-01
+JPY	Japon Yeni / Japanese Yen	31.8727	TRY	2027-01-01
+gram-altin	Gram Altın / Gold per gram	5963.956	TRY	2027-01-01
+BRENT	Brent Petrol / Brent crude oil	90.31	USD	2027-01-01
 ```

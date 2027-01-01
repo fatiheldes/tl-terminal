@@ -2,7 +2,7 @@
 market: fx
 symbols: calendar
 source: doviz.com
-timestamp: 2027-01-01T18:28:34.563015
+timestamp: 2027-01-01T21:40:14.216989
 period: this_week
 start_date: 2026-12-28
 end_date: 2027-01-03
@@ -15,4 +15,4 @@ event: Dış Ticaret Dengesi (Öncü)
 importance: high
 previous: -10,4
 > Not: 2 events below importance='high' are not shown; pass importance='low' to include them.
-> Not: The source currently covers 2027-01-01 to 2027-01-21; nothing outside it is included.
+> Not: The source currently covers 2027-01-01 to 2027-01-22; nothing outside it is included.
