@@ -1,8 +1,7 @@
-Bugünün tarihi: 31-12-2026
+Bugünün tarihi: 01-01-2027
 
 | Tarih | TP_BISPOLFAIZ_TUR | TP_BISPOLFAIZ_USA | TP_BISPOLFAIZ_XM | TP_BISPOLFAIZ_GBR | TP_BISPOLFAIZ_JPN | TP_BISPOLFAIZ_CHN | TP_BISPOLFAIZ_BRA | TP_BISPOLFAIZ_MEX |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2025-10 | 39.5 | 3.875 | 2 | 4 | 0.5 | 3 | 15 | 7.5 |
 | 2025-11 | 39.5 | 3.875 | 2 | 4 | 0.5 | 3 | 15 | 7.25 |
 | 2025-12 | 38 | 3.625 | 2 | 3.75 | 0.75 | 3 | 15 | 7 |
 | 2026-1 | 37 | 3.625 | 2 | 3.75 | 0.75 | 3 | 15 | 7 |
@@ -17,4 +16,4 @@ Bugünün tarihi: 31-12-2026
 | 2026-10 | 36 | 3.875 | 2.5 | 3.75 | 1.25 | 3 | 13.75 | 6.5 |
 | 2026-11 | 36 | 3.875 | 2.5 | 4 | 1.25 | 3 | 13.75 | 6.25 |
 
-(14 satır.)
+(13 satır.)

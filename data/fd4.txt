@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: TCD
-timestamp: 2026-12-31T14:55:14.216667
+timestamp: 2027-01-01T15:21:54.627722
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -13,7 +13,7 @@ price: 43.3727
 total_assets: 1012354357.39
 investor_count: 9660
 daily_return: 0.1612
-weekly_return: 4.14
+weekly_return: 3.01
 return_1m: 3.9964
 return_3m: -6.1541
 return_6m: -9.3278

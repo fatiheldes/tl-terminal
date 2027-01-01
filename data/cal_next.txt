@@ -1,8 +1,18 @@
 ## metadata
 market: fx
 symbols: calendar
-source: borsapy
-timestamp: 2026-12-28T21:19:50.911169
+source: doviz.com
+timestamp: 2027-01-01T15:19:46.796935
 period: next_week
+start_date: 2027-01-04
+end_date: 2027-01-10
 country_filter: TR
-> Not: No events returned. This may be a data-source problem rather than a genuinely empty calendar, so do not report it as 'no events scheduled'. Note that importance defaults to 'high': pass importance='low' to widen the search before concluding anything.
+## events
+```tsv
+date	time	country	event	importance	previous
+2027-01-04	10:00	TR	Çekirdek Enflasyon Oranı (Aylık)	high	%0,9
+2027-01-04	10:00	TR	Enflasyon Oranı (Aylık)	high	%1,11
+2027-01-04	10:00	TR	Enflasyon Oranı (Yıllık)	high	%30,08
+2027-01-08	10:00	TR	Sanayi Üretimi (Yıllık)	high	%2,6
+```
+> Not: 6 events below importance='high' are not shown; pass importance='low' to include them.

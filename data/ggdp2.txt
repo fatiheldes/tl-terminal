@@ -1,8 +1,7 @@
-Bugünün tarihi: 31-12-2026
+Bugünün tarihi: 01-01-2027
 
 | Tarih | TP_IMFGDPUSDN_TUR |
 | --- | --- |
-| 2024 | 1358.251 |
 | 2025 | 1597.301 |
 
-(2 satır.)
+(1 satır.)

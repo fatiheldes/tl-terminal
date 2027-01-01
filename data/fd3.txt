@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: GTA
-timestamp: 2026-12-31T14:55:13.486572
+timestamp: 2027-01-01T15:21:53.520981
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -13,7 +13,7 @@ price: 1.3993
 total_assets: 19537217203.78
 investor_count: 68095
 daily_return: -1.7969
-weekly_return: -1.68
+weekly_return: -2.61
 return_1m: -2.4638
 return_3m: -9.5748
 return_6m: -3.5132

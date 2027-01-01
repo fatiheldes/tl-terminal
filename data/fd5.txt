@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: IPV
-timestamp: 2026-12-31T14:55:14.629667
+timestamp: 2027-01-01T15:21:55.079840
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -13,7 +13,7 @@ price: 83.4603
 total_assets: 2454913264.98
 investor_count: 11761
 daily_return: 0.0533
-weekly_return: 0.49
+weekly_return: 0.45
 return_1m: 1.4411
 return_3m: 5.6517
 return_6m: 10.4515

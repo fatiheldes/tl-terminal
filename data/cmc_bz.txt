@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: BZJ27.NYM, BZK27.NYM, BZM27.NYM, BZN27.NYM, BZQ27.NYM, BZU27.NYM, BZZ27.NYM, BZH28.NYM, BZH29.NYM
-timestamp: 2027-01-01T14:52:39.195363
+timestamp: 2027-01-01T15:20:04.353382
 source: yfinance
 successful_count: 9
 failed_count: 1

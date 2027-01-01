@@ -1,20 +1,20 @@
 ## metadata
-window: 2025-12-31 .. 2026-12-31
+window: 2026-01-01 .. 2027-01-01
 base_currency: USD
 fx_series: USD (borsapy/canlidoviz)
 resolved: BX=us, KKR=us, APO=us, ARES=us, CG=us, TPG=us, BAM=us, OWL=us, III.L=us, PGHN.SW=us
 ## comparison
 ```tsv
 asset	market	currency	price_basis	start_date	end_date	start_price	end_price	return_try	return_usd
-BAM	us	USD	last	2025-12-31	2026-12-30	52.39	51.65	0.1865	-0.0141
-III.L	us	USD	last	2025-12-31	2026-12-30	3263	2695	-0.006	-0.1741
-APO	us	USD	last	2025-12-31	2026-12-30	144.76	114.14	-0.0511	-0.2115
-ARES	us	USD	last	2025-12-31	2026-12-30	161.63	127.3	-0.0521	-0.2124
-BX	us	USD	last	2025-12-31	2026-12-30	154.14	113.42	-0.1144	-0.2642
-TPG	us	USD	last	2025-12-31	2026-12-30	63.84	46.61	-0.1213	-0.2699
-KKR	us	USD	last	2025-12-31	2026-12-30	127.48	91.36	-0.1375	-0.2833
-OWL	us	USD	last	2025-12-31	2026-12-30	14.94	9.27	-0.2533	-0.3795
-CG	us	USD	last	2025-12-31	2026-12-30	59.11	36.3	-0.2609	-0.3859
+BAM	us	USD	last	2026-01-02	2026-12-31	53.45	50.65	0.1415	-0.0524
+III.L	us	USD	last	2026-01-02	2026-12-31	3210	2657	-0.0029	-0.1723
+APO	us	USD	last	2026-01-02	2026-12-31	146.61	112.75	-0.0736	-0.231
+ARES	us	USD	last	2026-01-02	2026-12-31	166.33	126.26	-0.0856	-0.2409
+BX	us	USD	last	2026-01-02	2026-12-31	158.8	111.44	-0.1547	-0.2982
+KKR	us	USD	last	2026-01-02	2026-12-31	128.9	90	-0.1589	-0.3018
+TPG	us	USD	last	2026-01-02	2026-12-31	65.75	45.71	-0.1626	-0.3048
+OWL	us	USD	last	2026-01-02	2026-12-31	15.31	9.14	-0.2809	-0.403
+CG	us	USD	last	2026-01-02	2026-12-31	60.86	35.62	-0.295	-0.4147
 PGHN.SW	us	USD	last	2026-01-05	2026-12-30	1030	592.6	-0.3085	-0.4247
 ```
 > Not: Returns are PRICE returns and exclude dividends. Splits are adjusted.

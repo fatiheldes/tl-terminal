@@ -1,7 +1,7 @@
 ## metadata
 market: fund
 symbols: TI2
-timestamp: 2026-12-31T14:55:12.327080
+timestamp: 2027-01-01T15:21:51.392881
 source: borsapy
 successful_count: 1
 failed_count: 0
@@ -13,7 +13,7 @@ price: 0.1114
 total_assets: 2589914794.42
 investor_count: 17874
 daily_return: 0.489
-weekly_return: 5.56
+weekly_return: 4.18
 return_1m: 4.0527
 return_3m: -7.2692
 return_6m: -14.0098
