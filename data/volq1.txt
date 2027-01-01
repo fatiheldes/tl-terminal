@@ -1,7 +1,7 @@
 ## metadata
 market: us
 symbols: ^VIX9D, ^VIX, ^VIX3M, ^VIX6M, ^VIX1Y, ^VVIX, ^SKEW, ^MOVE, ^VXN, ^VXD
-timestamp: 2026-12-31T22:05:10.157639
+timestamp: 2027-01-01T14:51:31.892247
 source: yfinance
 successful_count: 10
 failed_count: 0
@@ -14,8 +14,8 @@ symbol	name	market	currency	current_price	previous_close	change_percent	volume	w
 ^VIX6M	CBOE S&P 500 6 Month Volatility	us	USD	21.93	21.35	2.72	0	31.3	19.57	0
 ^VIX1Y	Cboe S&P 500 One Year Volatilit	us	USD	22.77	22.5	1.2	0	32.08	21.24	0
 ^VVIX	CBOE VIX VOLATILITY INDEX	us	USD	88.19	85.45	3.21	0	146.55	75.95	0
-^SKEW	CBOE SKEW INDEX	us	USD	149.14	149.14	0	0	168.59	126.41	0
-^MOVE	Northern Trust iBoxx 5-Year Tar	us	USD	100.2939	89.7153	11.79	0	115.02	55.77	0
+^SKEW	CBOE SKEW INDEX	us	USD	148.2	149.14	-0.63	0	168.59	126.41	0
+^MOVE	Northern Trust iBoxx 5-Year Tar	us	USD	100.29	89.7153	11.79	0	115.02	55.77	0
 ^VXN	CBOE NASDAQ 100 Voltility	us	USD	23.6	22.98	2.7	0	48.74	18.82	0
 ^VXD	DJIA VOLATILITY	us	USD	15.15	14.4	5.21	0	42.71	2.43	0
 ```
